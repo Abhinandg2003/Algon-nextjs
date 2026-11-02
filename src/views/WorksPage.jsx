@@ -49,7 +49,7 @@ const FEATURED = [
     stat: "50+",
     statLabel: "Modules",
     bg: "linear-gradient(135deg, #01040d 0%, #020517 50%, #010107 100%)",
-    image: "/images/clients/gallery/hms/herohid.jpg",
+    image: "/images/clients/gallery/hms/thumbnail.jpg",
   },
 
   {
@@ -312,6 +312,11 @@ function PortfolioHeroCarousel() {
 
   return (
     <section data-navbar="light" className="flex h-[100svh] flex-col bg-[#050508] text-white">
+
+    <div className="absolute inset-0 w-full">
+
+      <img src="/images/hero-glass-stripes.jpg" className="w-full object-cover" alt="" />
+    </div>
       {/* Row 1: heading (same size/weight as the About hero) */}
       <div className="flex flex-1 items-end justify-center px-[5vw] pb-[6vh] pt-[72px]">
         <h1 className="text-center text-[clamp(40px,4.4vw,60px)] font-extralight leading-[1.05] tracking-[-0.02em]">
@@ -377,10 +382,25 @@ const HERO_BUBBLES = [
   { project: 5, side: "r", pos: "middle", dur: 5.9, delay: -1.8, amp: 10 },
 ];
 
+// Bubbles (and their hover pills) are hidden for now — set to true to bring
+// them back. The heading and buttons stay either way.
+const SHOW_BUBBLES = false;
+
 function PortfolioHeroBubbles() {
   return (
     <section data-navbar="light" className="relative flex h-[100svh] items-center justify-center overflow-hidden bg-[#050508] text-white">
-      {HERO_BUBBLES.map((b) => {
+      {/* Background image, behind everything else in the hero */}
+      <img
+        src="/images/hero-glass-stripes.jpg"
+        alt=""
+        aria-hidden="true"
+        fetchPriority="high"
+        decoding="async"
+        className="pointer-events-none absolute inset-0 h-full w-full object-cover"
+      />
+      {/* 30% dark overlay over the image, under the text */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[#050508]/50" />
+      {SHOW_BUBBLES && HERO_BUBBLES.map((b) => {
         const p = HERO_PROJECTS[b.project];
         const base = `/images/clients/gallery/${p.folder}/thumbnail`;
         return (
