@@ -242,10 +242,10 @@ useEffect(() => {
         if (current.id === "Case Studies") {
             return (
                 <>
-                    <h2 className="text-[54px] font-medium tracking-[0.04em] mb-6">
+                    <h2 className="text-[54px] font-extralight tracking-[0.04em] mb-6">
                         {current.heading}
                     </h2>
-                    <p className="text-white max-w-[720px] text-[18px] leading-loose mb-10">
+                    <p className="text-white max-w-[720px] font-extralight text-[18px] leading-loose mb-10">
                         {current.desc}
                     </p>
 
@@ -269,7 +269,7 @@ useEffect(() => {
                                     <p className="mb-2 text-[11px] uppercase tracking-[0.1em] text-white/50">
                                         {study.category}
                                     </p>
-                                    <h3 className="text-[20px] leading-tight tracking-wide font-medium text-white">
+                                    <h3 className="text-[20px] leading-tight tracking-wide font-light text-white">
                                         {study.title}
                                     </h3>
                                 </div>
@@ -283,10 +283,10 @@ useEffect(() => {
         if (current.id === "Careers") {
             return (
                 <>
-                    <h2 className="text-[54px] font-medium tracking-[0.04em] mb-6">
+                    <h2 className="text-[54px] font-extralight tracking-[0.04em] mb-6">
                         {current.heading}
                     </h2>
-                    <p className="text-white max-w-[720px] text-[18px] leading-loose mb-8">
+                    <p className="text-white font-light max-w-[720px] text-[18px] leading-loose mb-8">
                         {current.desc}
                     </p>
                     <div className="mb-10 grid max-w-[720px] grid-cols-2 gap-x-10 gap-y-4">
@@ -296,7 +296,7 @@ useEffect(() => {
                             "Hospital systems, AI automation, and web and SaaS platforms",
                             "Small team culture with space to learn, ship, and lead",
                         ].map((point) => (
-                            <div key={point} className="flex gap-3 text-[15px] leading-relaxed text-white">
+                            <div key={point} className="flex gap-3 text-[16px] font-light leading-relaxed text-white">
                                 <span className="mt-[9px] h-1.5 w-1.5 flex-shrink-0 rounded-full bg-white" />
                                 <span>{point}</span>
                             </div>
@@ -315,10 +315,10 @@ useEffect(() => {
         if (current.id === "insights") {
             return (
                 <>
-                    <h2 className="text-[54px] font-medium tracking-[0.04em] mb-6">
+                    <h2 className="text-[54px] font-extralight tracking-[0.04em] mb-6">
                         {current.heading}
                     </h2>
-                    <p className="text-white max-w-[720px] text-[18px] leading-loose mb-10">
+                    <p className="text-white max-w-[720px] font-light text-[18px] leading-loose mb-10">
                         {current.desc}
                     </p>
 
@@ -333,10 +333,10 @@ useEffect(() => {
                                     className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                                 />
                             </div>
-                            <p className="mb-3 text-[11px] uppercase tracking-[0.2em] text-white/75">
+                            <p className="mb-3 text-[11px] uppercase tracking-[0.1em] text-white/75">
                                 {latestBlog.category} / {latestBlog.readTime}
                             </p>
-                            <h3 className="text-[28px] leading-tight tracking-wide text-white">
+                            <h3 className="text-[28px] leading-tight font-light tracking-wide text-white">
                                 {latestBlog.title}
                             </h3>
                         </Link>
@@ -349,10 +349,10 @@ useEffect(() => {
                                     className="group border-b border-white/15 py-5 transition-colors duration-300"
                                 >
                                     <div className="transition-transform duration-300 ease-out will-change-transform group-hover:translate-x-2">
-                                        <p className="mb-1 text-[10px] uppercase tracking-[0.22em] text-white/70">
+                                        <p className="mb-1 text-[12px] uppercase tracking-[0.1em] font-light text-white/80">
                                             {post.category} / {post.date}
                                         </p>
-                                        <h3 className="text-[20px] leading-snug text-white/85 transition-colors duration-300 tracking-wide group-hover:text-white">
+                                        <h3 className="text-[20px] leading-snug font-light text-white/85 transition-colors duration-300 tracking-wide group-hover:text-white">
                                             {post.title}
                                         </h3>
                                     </div>
@@ -367,11 +367,11 @@ useEffect(() => {
         if (current.id === "contact") {
             return (
                 <>
-                    <h2 className="text-[54px] font-medium tracking-[0.04em] mb-6">
+                    <h2 className="text-[54px] font-extralight tracking-[0.04em] mb-6">
                         {current.heading}
                     </h2>
 
-                    <p className="text-white max-w-[720px] text-[18px] leading-loose mb-10">
+                    <p className="text-white max-w-[720px] text-[18px] font-light leading-loose mb-10">
                         {current.desc}
                     </p>
 
@@ -388,7 +388,7 @@ useEffect(() => {
                                 ].map((service) => (
                                     <span
                                         key={service}
-                                        className="rounded-full px-4 py-2 text-[15px] text-white"
+                                        className="rounded-full px-4 py-2 text-[16px] font-light text-white"
                                     >
                                         {service}
                                     </span>
@@ -423,11 +423,11 @@ useEffect(() => {
 
         return (
             <>
-                <h2 className="text-[54px] font-medium tracking-[0.04em] mb-6">
+                <h2 className="text-[54px] font-extralight tracking-[0.04em] mb-6">
                     {current.heading}
                 </h2>
 
-                <p className="text-white max-w-[720px] text-[18px] leading-loose mb-10">
+                <p className="text-white font-light max-w-[720px] text-[18px] leading-loose mb-10">
                     {current.desc}
                 </p>
 
@@ -435,8 +435,8 @@ useEffect(() => {
                     <div className="grid grid-cols-3 gap-10 mb-12">
                         {current.stats.map(([num, label]) => (
                             <div key={label}>
-                                <div className="text-[50px] font-semibold">{num}</div>
-                                <div className="text-[16px] text-white ">
+                                <div className="text-[50px] font-extralight">{num}</div>
+                                <div className="text-[16px] font-light text-white ">
                                     {label}
                                 </div>
                             </div>
@@ -664,7 +664,7 @@ useEffect(() => {
 
                             key={item.id}
                                 onMouseEnter={() => setActive(item.id)}
-                                className={`text-[36px] tracking-[0.05em] transition ${active === item.id ? "text-white" : "text-white/35"
+                                className={`text-[36px] tracking-[0.05em] font-light transition ${active === item.id ? "text-white" : "text-white/35"
                                     } hover:text-white`}
                             >
                                 {item.title}
