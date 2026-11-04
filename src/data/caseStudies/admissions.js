@@ -123,7 +123,7 @@ const admissions = [
     thumbnail: `${IMG}/mockup.webp`,
     heroImage: `${IMG}/hero.webp`,
     mockup: `${IMG}/mockup.webp`, // detail-page hero, same as the first study
-    commonImg: `${IMG}/thumbnail.webp`,
+    commonImg: `${IMG}/common.webp`,
     gallery: [`${IMG}/2.webp`, `${IMG}/4.webp`, `${IMG}/6.webp`, `${IMG}/9.webp`],
 
     overview:

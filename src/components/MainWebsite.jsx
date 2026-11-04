@@ -596,7 +596,7 @@ const SERVICES_PC = [
     accent: "#666",
     bg: "#0f0f14",
     pic: "/images/medical.jpg",
-    picsticky: "/images/hms.webp",
+    picsticky: "/images/abs-1.webp",
   },
   {
     id: "02",
@@ -605,7 +605,7 @@ const SERVICES_PC = [
     accent: "#666",
     bg: "#0f0f14",
     pic: "/images/algon-ai.jpg",
-    picsticky: "/images/ai-auto.webp",
+    picsticky: "/images/abs-3.webp",
   },
   {
     id: "03",
@@ -614,7 +614,7 @@ const SERVICES_PC = [
     accent: "#666",
     bg: "#0f0f14",
     pic: "/images/managed5.jpg",
-    picsticky: "/images/mes.webp",
+    picsticky: "/images/abs-5.webp",
   },
   {
     id: "04",
@@ -623,7 +623,7 @@ const SERVICES_PC = [
     accent: "#666",
     bg: "#0f0f14",
     pic: "/images/100x.jpg",
-    picsticky: "/images/webnsaas.webp",
+    picsticky: "/images/abs-6.webp",
   },
 
 ];

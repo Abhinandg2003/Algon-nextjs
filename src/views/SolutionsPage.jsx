@@ -581,7 +581,7 @@ const SOLUTIONS = [
     accent3: "#ddd",
 
     pic: "/images/stickers/softwareduo.webp",
-    picsticky: "/images/services/ai-development/rag-development-services/service-6.webp",
+    picsticky: "/images/abs-1.webp",
 
     gradient: "/images/stickers/gradientblue1.webp",
   },
@@ -614,7 +614,7 @@ const SOLUTIONS = [
     accent3: "#34d399",
 
     pic: "/images/stickers/webmobileduo.webp",
-    picsticky: "/images/services/ai-development/rag-development-services/service-5.webp",
+    picsticky: "/images/abs-2.webp",
 
     gradient: "/images/stickers/gradientgreen.webp",
   },
@@ -647,7 +647,7 @@ const SOLUTIONS = [
     accent3: "#fbbf24",
 
     pic: "/images/stickers/blockchainduo.webp",
-    picsticky: "/images/services/ai-development/rag-development-services/service-4.webp",
+    picsticky: "/images/abs-3.webp",
 
     gradient: "/images/stickers/gradientred.webp",
   },
@@ -680,7 +680,7 @@ const SOLUTIONS = [
     accent3: "#c084fc",
 
     pic: "/images/stickers/algon-ai.webp",
-    picsticky: "/images/services/ai-development/llm-development-services/service-1.webp",
+    picsticky: "/images/abs-4.webp",
 
     gradient: "/images/stickers/gradientpurple.webp",
   },

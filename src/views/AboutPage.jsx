@@ -447,7 +447,7 @@ function StorySection() {
         <div className="ab-story-head">
           <p className="ab-eyebrow">Our story</p>
 
-          <h2 className="ab-section-title">
+          <h2 className="ab-section-title !font-light">
             Three years of <br /> building obsessively.
             <br />
             {/* <span

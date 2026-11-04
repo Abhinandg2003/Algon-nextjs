@@ -5,8 +5,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useRouter } from "next/navigation";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import animationData from "@/assets/Bulb.json";
-import Lottie from "@/components/LottieClient";
+import Link from "next/link";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -15,68 +14,47 @@ const CATEGORIES = ["All", "Design", "Development", "Marketing", "AI & Automatio
 import { POSTS } from "@/data/blogPosts";
 export { POSTS };
 
+// Same layout and style as the /portfolio hero: full-screen background image
+// with a dark overlay, centred heading and two pill buttons.
 function BlogHero() {
-  const heroRef = useRef();
-  const line1Ref = useRef();
-  const line2Ref = useRef();
-  const marqRef = useRef();
-
-  useEffect(() => {
-    const ctx = gsap.context(() => {
-      let x = 0;
-      let raf;
-      const track = marqRef.current;
-      const run = () => {
-        x -= 0.55;
-        if (track && Math.abs(x) >= track.scrollWidth / 2) x = 0;
-        if (track) track.style.transform = `translateX(${x}px)`;
-        raf = requestAnimationFrame(run);
-      };
-      raf = requestAnimationFrame(run);
-
-      gsap.set([line1Ref.current, line2Ref.current], { autoAlpha: 0, y: 60 });
-      const tl = gsap.timeline({ delay: 0.1 });
-      tl
-        .to(line1Ref.current, { autoAlpha: 1, y: 0, duration: 0.9, ease: "power4.out" }, 0.1)
-        .to(line2Ref.current, { autoAlpha: 1, y: 0, duration: 0.9, ease: "power4.out" }, 0.22);
-
-      return () => cancelAnimationFrame(raf);
-    }, heroRef);
-    return () => ctx.revert();
-  }, []);
-
   return (
-    <section ref={heroRef} className="bl-hero flex-col justify-center">
-      {/* <div className="ab-grid-neon" /> */}
-      <div className="ab-grain" />
-      
-      <div className="bl-hero-ghost" aria-hidden="true">BLOG</div>
+    <section data-navbar="light" className="relative flex h-[100svh] items-center justify-center overflow-hidden bg-[#050508] text-white">
+      {/* Background image, behind everything else in the hero */}
+      <img
+        src="/images/spark-glass-stripes.jpg"
+        alt=""
+        aria-hidden="true"
+        fetchPriority="high"
+        decoding="async"
+        className="pointer-events-none absolute inset-0 h-full w-full object-cover"
+      />
+      {/* Dark overlay over the image, under the text */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[#050508]/50" />
 
-      <div className="grid grid-cols-1 md:grid-cols-2 ">
-        <div className="pt-[10px] md:pt-[60px] mt-10 pl-[0vw] md:pl-[8vw] max-w-[900px] h-[40vh] md:h-[80vh]">
-          <h1 ref={line1Ref} className="bl-hero-h1 text-[#265eed]  text-center md:text-start">Insights,<br /> <span className="text-white">ideas &</span></h1>
-          <h1 ref={line2Ref} className="bl-hero-h11 text-center md:text-start">stories.</h1>
-        </div>
-        <div className="flex relative w-[100vw] md:w-[550px] h-[40vh] md:h-[550px] justify-center">
-          <Lottie className="flex justify-center" animationData={animationData} />
+      {/* Centre: heading + CTAs */}
+      <div className="relative z-10 flex max-w-[90vw] flex-col items-center px-4 text-center md:max-w-[min(48vw,780px)]">
+        <h1 className="text-[clamp(34px,3.6vw,56px)] font-extralight leading-[1.08] tracking-[-0.02em]">
+          Insights, ideas & stories.
+        </h1>
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
+          {/* "#bl-insights" smooth-scrolls (SmoothAnchors) to the posts right after the hero */}
+          <a
+            href="#bl-insights"
+            className="rounded-full border border-white bg-white px-7 py-3 text-[15px] font-medium text-[#050508] transition-colors duration-[400ms] ease-out hover:bg-transparent hover:text-white"
+          >
+            Read the insights
+          </a>
+          <Link
+            href="/contact"
+            className="rounded-full border border-white bg-transparent px-7 py-3 text-[15px] font-medium text-white transition-colors duration-[400ms] ease-out hover:bg-white hover:text-[#050508]"
+          >
+            Contact us
+          </Link>
         </div>
       </div>
-
-      {/* <div className="ab-marq-wrap">
-        <div ref={marqRef} className="ab-marq-track">
-          {[...Array(4)].map((_, g) =>
-            ["Design", "Development", "AI & Automation", "Marketing", "Startups", "Kerala", "Real Work", "No Fluff"].map((s, i) => (
-              <span key={`${g}-${i}`} className="ab-marq-item">
-                {s}<span className="ab-marq-dot">◆</span>
-              </span>
-            ))
-          )}
-        </div>
-      </div> */}
     </section>
   );
 }
-
 function FeaturedPost({ post, onRead }) {
   const ref = useRef();
   useEffect(() => {
@@ -98,7 +76,7 @@ function FeaturedPost({ post, onRead }) {
           <span className="bl-cat-pill" >{post.category}</span>
           <span className="bl-featured-badge">Featured</span>
         </div>
-        <h2 className="bl-featured-title">{post.title}</h2>
+        <h2 className="bl-featured-title !font-light">{post.title}</h2>
         <p className="bl-featured-excerpt">{post.excerpt}</p>
         <div className="bl-featured-meta">
           <div className="bl-author-row">
@@ -144,7 +122,7 @@ function BlogCard({ post, index, onRead }) {
         <span className="bl-cat-pill bl-cat-pill--card" style={{ "--cat": post.accent }}>{post.category}</span>
       </div>
       <div className="bl-card-body">
-        <h3 className="bl-card-title">{post.title}</h3>
+        <h3 className="bl-card-title !font-light ">{post.title}</h3>
         <p className="bl-card-excerpt">{post.excerpt}</p>
         <div className="bl-card-footer">
           <div className="bl-author-row bl-author-row--sm">
@@ -194,7 +172,7 @@ function BlogGrid({ onRead }) {
       <div className="bl-section-inner">
         <div ref={headRef} className="bl-section-head">
           {/* <p className="ab-eyebrow">All posts</p> */}
-          <h2 className="ab-section-title">From the studio.</h2>
+          <h2 className="ab-section-title !font-extralight">From the studio.</h2>
         </div>
 
         {featured && <FeaturedPost post={featured} onRead={onRead} />}
@@ -391,11 +369,11 @@ export default function BlogsPage() {
         }
         .bl-card-body { padding:28px 24px 24px; display:flex; flex-direction:column; flex:1; }
         .bl-card-title {
-          font-size:clamp(15px,1.4vw,22px); font-weight:400; line-height:1.3;
+          font-size:clamp(16px,1.5vw,24px); font-weight:400; line-height:1.3;
           letter-spacing:0.005em; color:#fff; margin:0 0 12px;
         }
         .bl-card-excerpt {
-          font-size:14px; line-height:1.72; font-weight:300;
+          font-size:16px; line-height:1.72; font-weight:300;
           color:rgba(255,255,255,0.8); margin:0 0 auto; flex:1;
           display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;
         }
@@ -447,6 +425,8 @@ export default function BlogsPage() {
       <div style={{ background: "#050508", color: "#fff", minHeight: "100vh" }}>
         <Navbar />
         <BlogHero />
+        {/* Target of the hero's "Read the insights" button */}
+        <div id="bl-insights" />
         <BlogGrid onRead={handleRead} />
         <Footer />
       </div>

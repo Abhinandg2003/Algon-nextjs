@@ -155,7 +155,7 @@ const catalogue = [
     thumbnail: `${G}/common.webp`,
     heroImage: `${G}/mockup.webp`,
     mockup: `${G}/mockup.webp`, // detail-page hero, same as the first study
-    commonImg: `${G}/thumbnail.webp`,
+    commonImg: `${G}/common.webp`,
     gallery: [`${G}/8.webp`, `${G}/9.webp`, `${G}/10.webp`, `${G}/11.webp`, `${G}/12.webp`],
     overview:
       "With the product catalogue in place (Part 1), the site needed to stay current without developer involvement, report on what visitors actually did, and be readable by search engines. We set up editorial workflows for blogs and career listings, an analytics and Google Tag Manager layer that tracks the actions that matter to a sales-led business, and the domain, security and on-page SEO groundwork the whole site depends on.",
