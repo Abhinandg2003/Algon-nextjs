@@ -829,7 +829,7 @@ solid rgba(5,5,8,.08);  overflow:hidden;
 .cs-card-footer { padding:20px 0px 22px;  }
 .cs-card-category { font-size:13px;  color:rgba(5,5,8,.8); margin-bottom:7px; font-weight:400; }
 .cs-card-title { font-size:clamp(18px,1.8vw,28px); font-weight:400; letter-spacing:.03em; color:#050508; margin-bottom:8px; line-height:1.2; }
-.cs-card-tagline { font-size:13px; font-weight:4300; line-height:1.6; color:rgba(5,5,8,.8); margin-bottom:14px; }
+.cs-card-tagline { font-size:14px; font-weight:4300; line-height:1.6; color:rgba(5,5,8,.8); margin-bottom:14px; }
 .cs-card-meta-row { display:flex; align-items:center; justify-content:space-between; }
 .cs-card-tags { display:flex; gap:6px; flex-wrap:wrap; }
 .cs-card-tag { font-size:9px; letter-spacing:.14em; text-transform:uppercase; color:rgba(5,5,8,.3); border:1px solid rgba(5,5,8,.1); padding:3px 8px; }

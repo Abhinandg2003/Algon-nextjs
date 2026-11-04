@@ -64,7 +64,7 @@ export default function ScrollRevealText() {
         >
           <p className="text-center max-w-7xl px-[8vw] text-[clamp(24px,3.8vw,40px)] font-thin robotofont leading-[1.25] tracking-tight">
             {/* Mobile / tablet: plain static text, no per-letter spans */}
-            <span className="lg:hidden font-light text-white/90">{TEXT}</span>
+            <span className="lg:hidden font-extralight text-white">{TEXT}</span>
 
             {/* Desktop: per-letter spans for the scroll-reveal animation */}
             <span className="hidden lg:inline">

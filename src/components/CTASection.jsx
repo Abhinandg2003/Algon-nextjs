@@ -241,10 +241,14 @@ export default function CTASection() {
         .cta-email:hover { color: rgba(0,0,0,1); }
 
         @media (max-width: 768px) {
-          .cta-section { padding: 80px 0vw 80px; height:auto }
+          .cta-section { padding: 10px 0vw 10px; height:auto; justify-content:flex-start; }
           .cta-bottom  { display: none; flex-direction: column; align-items: flex-start; gap: 28px; }
           .cta-orb-1   { width: 90vw; height: 90vw; right: -20%; bottom: -20%; }
           .cta-orb-2   { width: 60vw; height: 60vw; }
+          /* Phones: the Lottie column is hidden, so keep the text in the same
+             90vw column as the sections above, left-aligned */
+          .cta-section > .cta-inner { max-width: 90vw; margin: 0 auto; }
+          .cta-section .cta-inner { text-align: left; justify-items: start; }
         }
       `}</style>
 

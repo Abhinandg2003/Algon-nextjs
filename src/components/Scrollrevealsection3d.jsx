@@ -408,7 +408,7 @@ function MobileRow({ panel, index }) {
           {/* Text */}
           <div className="absolute flex-col inset-x-0 bottom-0 z-30 p-6">
             <Icon className="w-[50px] h-[50px] text-white mb-4" />
-            <h2 className="text-white text-2xl md:text-3xl font-normal leading-tight tracking-wide">
+            <h2 className="text-white text-2xl md:text-3xl font-light leading-tight tracking-wide">
               {panel.headline}
             </h2>
           </div>
@@ -427,7 +427,7 @@ function MobileSection() {
         alt=""
         className="absolute top-0 left-0 w-full pointer-events-none select-none z-0"
       /> */}
-      <h2 className="text-black robotofont text-[45px] font-normal text-center mb-5">
+      <h2 className="text-black robotofont text-[45px] font-extralight text-center mb-5">
         Why choose us?
       </h2>
 
