@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { memo, useEffect, useRef, useState } from "react";
 import "../footer.css";
 import { Instagram, InstagramIcon, Phone } from "lucide-react";
@@ -300,10 +300,10 @@ export default function Footer() {
             </Link>
           </div>
 
-          <p className="mb-6 font-Displayfont hidden md:block text-[clamp(28px,3.5vw,68px)] text-right font-normal leading-[1.1] tracking-[-0.02em] text-[#fcfcf7]">
+          <p className="mb-6 font-Displayfont hidden md:block text-[clamp(28px,3.5vw,68px)] text-right font-extralight leading-[1.1] tracking-[-0.02em] text-[#fcfcf7]">
             We design
             <br />
-            <span className="mb-6 font-Displayfont text-[clamp(28px,3.5vw,48px)] text-right font-normal leading-[1.1] tracking-[-0.02em] text-[#fcfcf7]">
+            <span className="mb-6 font-Displayfont text-[clamp(28px,3.5vw,48px)] text-right font-extralight leading-[1.1] tracking-[-0.02em] text-[#fcfcf7]">
               beyond screens.
             </span>
           </p>

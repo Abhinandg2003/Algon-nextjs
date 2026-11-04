@@ -21,6 +21,8 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import FAQ_Section from "../components/ui/FAQ";
 import Link from "next/link";
+import HeroBanner from "../components/servicepage/heroes/HeroBanner";
+import "../components/servicepage/servicepage.css";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -182,6 +184,47 @@ const SOURCES = ["LinkedIn", "Google Search", "Referral", "Twitter / X", "Instag
 /* ─────────────────────────────────────────────────────────────────────────────
    1. HERO
 ──────────────────────────────────────────────────────────────────────────── */
+// Hero: the same banner hero every service page uses (HeroBanner + its
+// styles in servicepage.css) — full-width image that fades up and settles
+// from 130% height on load, heading bottom-left over a light corner shade.
+// Placeholder image until there's a careers photo.
+const CAREERS_HERO_IMAGE = "/images/services/ai-development/ai-agent-development/hero.webp";
+
+function CareersHeroBanner() {
+  return (
+    // .svp provides the service-page colour + spacing variables
+    <div className="svp">
+      <HeroBanner heading="Build the future with us." hero={{ imageAlt: "" }} image={CAREERS_HERO_IMAGE} />
+    </div>
+  );
+}
+
+// Stats strip (moved out of the old hero; shown right before the FAQ)
+function CareersStats() {
+  return (
+    <section className="px-[7vw] py-16 md:py-24" data-navbar="light">
+      <div className="grid grid-cols-2 md:grid-cols-4">
+        {[
+          { num: String(POSITIONS.length), label: "Open roles", labelLines: ["Open", "Roles"] },
+          { num: "3", label: "Years building", labelLines: ["Years", "Building"] },
+          { num: "48+", label: "Projects shipped", labelLines: ["Projects", "Shipped"] },
+          { num: "100%", label: "Remote-friendly", labelLines: ["Remote", "Friendly"] },
+        ].map((s) => (
+          <div key={s.label} className="cr-stat flex justify-center">
+            <span className="cr-stat-num">{s.num}</span>
+            <span className="cr-stat-label">
+              {s.labelLines.map((line) => (
+                <span key={line}>{line}</span>
+              ))}
+            </span>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+// Previous hero (big heading + "See open roles" button + stats), not used
 function CareersHero({ onExplore }) {
   const heroRef = useRef();
   const line1Ref = useRef();
@@ -396,10 +439,10 @@ function OpenPositions({ onApply, sectionRef }) {
 
       <div className="cr-positions-inner">
         <div className="cr-positions-head">
-          <h2 className="ab-section-title">
+          <h2 className="ab-section-title !font-extralight">
             Open roles. <br />Real ownership.
           </h2>
-          <p className="cr-positions-sub">
+          <p className="cr-positions-sub !text-white !font-extralight">
             Click any role to read the full brief, then hit Apply — we review every application personally.
           </p>
         </div>
@@ -412,7 +455,7 @@ function OpenPositions({ onApply, sectionRef }) {
           </div>
         ) : (
           <div className="cr-positions-empty">
-            <p className="cr-positions-empty-text">
+            <p className="cr-positions-empty-text !text-white !font-extralight">
               No open positions available right now.
               <br />
               Please check back soon — we're always growing.
@@ -919,7 +962,7 @@ export default function CareersPage() {
         .cr-positions-inner { position:relative; z-index:1; }
         .cr-positions-head { margin-bottom:60px; max-width:640px; }
         .cr-positions-sub {
-          font-size:18px; line-height:1.78; font-weight:300;
+          font-size:20px; line-height:1.78; font-weight:300;
           color:rgba(255,255,255,0.6); max-width:50ch; margin:16px 0 0;
         }
         .cr-positions-list { display:flex; flex-direction:column; }
@@ -1232,7 +1275,8 @@ export default function CareersPage() {
 
       <div style={{ background: "#050508", color: "#fff", minHeight: "100vh" }}>
         <Navbar />
-        <CareersHero onExplore={handleExplore} />
+        <CareersHeroBanner />
+        {/* <CareersHero onExplore={handleExplore} /> */}
         <OpenPositions onApply={handleApply} sectionRef={positionsRef} />
         {/* <WhyJoin /> */}
         {POSITIONS?.length > 0 && (
@@ -1241,6 +1285,7 @@ export default function CareersPage() {
     formRef={formScrollRef}
   />
 )}
+        {/* <CareersStats /> */}
         <FAQ_Section/>
         <Footer />
       </div>

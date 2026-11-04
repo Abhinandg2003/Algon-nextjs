@@ -1028,51 +1028,11 @@ function FeaturedReel() {
 /* ─────────────────────────────────────────────────────────────────────────────
    PROJECT GRID
 ──────────────────────────────────────────────────────────────────────────── */
-function GridCard({ proj, index }) {
-  const cardRef = useRef();
-  const glowRef = useRef();
-  const [hovered, setHovered] = useState(false);
-
-  const onMouseMove = (e) => {
-    const card = cardRef.current;
-    if (!card) return;
-    const rect = card.getBoundingClientRect();
-    const cx = rect.left + rect.width / 2;
-    const cy = rect.top + rect.height / 2;
-    const dx = (e.clientX - cx) / (rect.width / 2);
-    const dy = (e.clientY - cy) / (rect.height / 2);
-    gsap.to(card, {
-      rotateY: dx * 10,
-      rotateX: -dy * 10,
-      duration: 0.35,
-      ease: "power2.out",
-      transformPerspective: 900,
-    });
-    if (glowRef.current) {
-      glowRef.current.style.left = `${e.clientX - rect.left}px`;
-      glowRef.current.style.top = `${e.clientY - rect.top}px`;
-    }
-  };
-  const onMouseLeave = () => {
-    gsap.to(cardRef.current, {
-      rotateY: 0,
-      rotateX: 0,
-      duration: 0.6,
-      ease: "elastic.out(1,0.4)",
-    });
-    setHovered(false);
-  };
-
+// Simple card: no 3D tilt or glow; the only hover effect is a black border
+// (see .pf-grid-card in the styles).
+function GridCard({ proj }) {
   return (
-    <div
-      ref={cardRef}
-      className="pf-grid-card"
-      style={{ "--accent": proj.accent }}
-      onMouseMove={onMouseMove}
-      onMouseLeave={onMouseLeave}
-      onMouseEnter={() => setHovered(true)}
-    >
-      <div ref={glowRef} className="pf-gc-glow" />
+    <div className="pf-grid-card" style={{ "--accent": proj.accent }}>
 
       {/* Neon corner bracket TL */}
       {/* <div className="pf-gc-bracket pf-gc-bracket--tl" /> */}
@@ -1188,7 +1148,7 @@ function ProjectGrid() {
         <div className="pf-grid">
           {GRID_PROJECTS.map((proj, i) => (
             <div key={proj.id} ref={(el) => (cardsRef.current[i] = el)}>
-              <GridCard proj={proj} index={i} />
+              <GridCard proj={proj} />
             </div>
           ))}
         </div>
@@ -1987,8 +1947,13 @@ export default function PortfolioPage() {
         .pf-grid-section .pf-section-title,
         .pf-grid-section .pf-gc-cat,
         .pf-grid-section .pf-gc-title { color: #050508; }
-        .pf-grid-section .pf-grid-card { background: #f0f0eb; }
-        .pf-grid-section .pf-grid-card:hover { background: #e7e7e1; }
+        /* Simple card: transparent 1px border that turns black on hover
+           (border is always there, so nothing shifts) */
+        .pf-grid-section .pf-grid-card {
+          background: #f0f0eb; border: 1px solid transparent;
+          transform-style: flat; transition: border-color 0.3s ease-out;
+        }
+        .pf-grid-section .pf-grid-card:hover { background: #f0f0eb; border-color: #05050840; }
         .pf-grid-section .pf-tag { color: rgba(5,5,8,0.85); border-color: rgba(5,5,8,0.4); }
 
         /* ── APPROACH ─────────────────────────────────────────── */

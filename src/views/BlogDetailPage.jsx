@@ -93,7 +93,7 @@ export default function BlogDetailPage() {
           background:#fcfcf7; border-radius:999px; padding:4px 12px;
         }
         .bd-date, .bd-read-time {
-          font-size:12px; letter-spacing:0.1em; color:rgba(255,255,255,0.8);
+          font-size:14px; letter-spacing:0.05em;font-weight:300; color:rgba(255,255,255,0.8);
           
         }
         .bd-sep { color:rgba(255,255,255,0.2); font-size:10px; }
@@ -186,7 +186,7 @@ export default function BlogDetailPage() {
             </div>
 
             {/* Title */}
-            <h1 className="bd-title bd-animate">{post.title}</h1>
+            <h1 className="bd-title bd-animate !font-extralight">{post.title}</h1>
 
             {/* Author */}
             <div className="bd-author-row bd-animate">

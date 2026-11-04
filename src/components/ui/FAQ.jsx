@@ -123,7 +123,7 @@ export default function FAQ_Section() {
         <div className="sl-faq-inner">
           <div className="sl-faq-layout">
             <div ref={headRef} className="sl-faq-head">
-              <h2 className="sl-title">
+              <h2 className="sl-title !font-light">
                 Questions answered.
                 <br />
               </h2>
