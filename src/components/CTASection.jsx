@@ -247,7 +247,7 @@ export default function CTASection() {
           .cta-orb-2   { width: 60vw; height: 60vw; }
           /* Phones: the Lottie column is hidden, so keep the text in the same
              90vw column as the sections above, left-aligned */
-          .cta-section > .cta-inner { max-width: 90vw; margin: 0 auto; }
+          .cta-section > .cta-inner { max-width: 85vw; margin: 0 auto; }
           .cta-section .cta-inner { text-align: left; justify-items: start; }
         }
       `}</style>
