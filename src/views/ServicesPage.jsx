@@ -653,7 +653,7 @@ const PROCESS = [
     accent: "linear-gradient(135deg, #265eed, #265eed)",
     accentcolor: "#265eed",
     label: "Architect",
-    desc: "Design the system — tech stack, structure, and delivery plan.",
+    desc: "Design the system: tech stack, structure, and delivery plan.",
     svg: '<path d="M1.73398 19.5954H19.6022V7.44323H21.3355V21.3276H21.3345V21.3288H0.00117188V21.3276H0.000651042V7.44323H1.73398V19.5954ZM13.9198 11.6996V13.6271L7.50273 17.332L7.41576 17.1814V15.3807L12.1225 12.6634L7.41576 9.94596V8.14531L7.50273 7.99479L13.9198 11.6996ZM7.07005 3.99583H14.269V1.73359H16.0023V3.99583H21.3345V5.72917H0V3.99583H5.33672V1.73359H7.07005V3.99583ZM14.2661 1.73333H7.0694V0H14.2661V1.73333Z" fill="currentColor"></path>',
   },
   {

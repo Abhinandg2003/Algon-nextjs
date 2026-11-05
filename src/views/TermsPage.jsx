@@ -382,7 +382,7 @@ export default function TermsOfService() {
         <p className="tos-footer-note">
           Questions about these Terms? Write to us at{" "}
           <a href="mailto:support@algonsolutions.com">support@algonsolutions.com</a>
-          {" "}— we'll respond within 2 business days.
+          . We'll respond within 2 business days.
         </p>
 
         <Footer />

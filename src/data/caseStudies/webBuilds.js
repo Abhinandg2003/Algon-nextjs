@@ -1,7 +1,7 @@
 import I from "./_icons.js"
 
 // See ../caseStudiesData.js for the entry shape.
-const VERIFY_SCREENSHOTS = "Check screenshots for the client's name/logo — blur or replace before publishing"
+const VERIFY_SCREENSHOTS = "Check screenshots for the client's name/logo: blur or replace before publishing"
 
 const webBuilds = [
   /* ── 1. Real-estate lead website ─────────────────────────────────────── */
@@ -53,7 +53,7 @@ const webBuilds = [
       "One-week deadline to go live",
     ],
     pillars: [
-      { num: "01", title: "Portfolio Architecture", text: "Project pages structured around what buyers compare — location, configuration, amenities and imagery — in a reusable page template." },
+      { num: "01", title: "Portfolio Architecture", text: "Project pages structured around what buyers compare (location, configuration, amenities and imagery) in a reusable page template." },
       { num: "02", title: "Responsive Engineering", text: "A mobile-first layout on a fluid grid that holds up from small phones to wide desktops, with touch-friendly navigation and galleries." },
       { num: "03", title: "Enquiry Capture", text: "Contact and enquiry forms placed at natural decision points, with validation and spam protection so every submission is worth a call back." },
       { num: "04", title: "Search Foundations", text: "Semantic HTML, meta data, sitemap and structured data so the developer and its projects can be discovered and correctly understood by search engines." },
@@ -77,18 +77,18 @@ const webBuilds = [
       { value: "24", suffix: "/7", label: "Enquiry capture" },
     ],
     testimonial: {
-      text: "They didn't just build a website — they built a sales tool. Our site visits went from 12 a month to 44 the month after launch.",
+      text: "They didn't just build a website, they built a sales tool. Our site visits went from 12 a month to 44 the month after launch.",
       author: "Sales director",
       role: "The developer",
     },
     _verify: [
       VERIFY_SCREENSHOTS,
-      "Client location given as Kerala — confirm",
+      "Client location given as Kerala: confirm",
       "Confirm schema.org structured data, XML sitemap and meta data were implemented",
       "Confirm form validation (client and server side) and spam protection were in place",
       "Confirm responsive, compressed and lazy-loaded imagery",
       "Confirm enquiry forms were placed on every project page",
-      "Testimonial quote trimmed (opening sentence naming the industry removed) — confirm the client is happy with anonymised use",
+      "Testimonial quote trimmed (opening sentence naming the industry removed): confirm the client is happy with anonymised use",
     ],
   },
 
@@ -126,11 +126,11 @@ const webBuilds = [
       "/images/clients/gallery/sneek/6.webp",
     ],
     overview:
-      "An early-stage fashion label wanted to sell online without rebuilding its store every time the catalogue grew. Over eight weeks we engineered a Shopify storefront from the ground up — theme, collection architecture, product templates, order and product management, performance tuning and analytics — so the label launched with sales infrastructure that was ready to scale rather than a one-off website.",
+      "An early-stage fashion label wanted to sell online without rebuilding its store every time the catalogue grew. Over eight weeks we engineered a Shopify storefront from the ground up: theme, collection architecture, product templates, order and product management, performance tuning and analytics, so the label launched with sales infrastructure that was ready to scale rather than a one-off website.",
     challenge:
-      "The label had no ecommerce infrastructure: no storefront, no product data model and no way to process or track orders online. Fashion catalogues are awkward to model — sizes, colourways, drops and seasonal collections multiply quickly — and image-heavy product pages are easy to make slow. Without measurement in place, the team would also be guessing which products and pages actually sold.",
+      "The label had no ecommerce infrastructure: no storefront, no product data model and no way to process or track orders online. Fashion catalogues are awkward to model (sizes, colourways, drops and seasonal collections multiply quickly), and image-heavy product pages are easy to make slow. Without measurement in place, the team would also be guessing which products and pages actually sold.",
     solution:
-      "We customised a Shopify theme in Liquid with reusable sections, so the team can assemble collection and landing pages without touching code. Products were modelled with variants for size and colour and metafields for fabric, fit and care details, feeding consistent product templates and filterable collections. Imagery was served responsively and lazy-loaded against a performance budget aimed at healthy Core Web Vitals, and GA4 ecommerce events — product views, add-to-cart, checkout steps and purchases — were instrumented alongside on-page SEO foundations.",
+      "We customised a Shopify theme in Liquid with reusable sections, so the team can assemble collection and landing pages without touching code. Products were modelled with variants for size and colour and metafields for fabric, fit and care details, feeding consistent product templates and filterable collections. Imagery was served responsively and lazy-loaded against a performance budget aimed at healthy Core Web Vitals, and GA4 ecommerce events (product views, add-to-cart, checkout steps and purchases) were instrumented alongside on-page SEO foundations.",
     statpoints: [
       "No ecommerce infrastructure",
       "No storefront or product data model",
@@ -173,8 +173,8 @@ const webBuilds = [
       "Confirm collection filtering was implemented",
       "Confirm GA4 was used and which ecommerce events were tracked (view, add-to-cart, checkout, purchase)",
       "Confirm a performance budget / Core Web Vitals work and lazy-loaded responsive imagery",
-      "Stat '4 funnel stages tracked' is assumed — confirm or replace",
-      "Testimonial edited from the original (branding wording removed, 'brand' changed to 'store') — confirm with the client or omit",
+      "Stat '4 funnel stages tracked' is assumed: confirm or replace",
+      "Testimonial edited from the original (branding wording removed, 'brand' changed to 'store'): confirm with the client or omit",
     ],
   },
 
@@ -214,7 +214,7 @@ const webBuilds = [
       "/images/clients/gallery/corewood/8.webp",
     ],
     overview:
-      "A furniture maker with strong craftsmanship and no web presence needed to be findable — quickly. In three days we built and launched a mobile-optimised website with clear calls to action, on-page SEO and a Google Business Profile, giving local buyers a fast, credible place to see the work and get in touch.",
+      "A furniture maker with strong craftsmanship and no web presence needed to be findable, quickly. In three days we built and launched a mobile-optimised website with clear calls to action, on-page SEO and a Google Business Profile, giving local buyers a fast, credible place to see the work and get in touch.",
     challenge:
       "The business had no website, no search presence and no structured way for prospective customers to make contact. Most of its audience would arrive on a phone, often on patchy mobile data, searching for furniture nearby. The build had to be fast to ship and fast to load, without cutting corners on how it would be found.",
     solution:
@@ -235,7 +235,7 @@ const webBuilds = [
       { phase: "Phase 01", title: "Rapid Scoping", desc: "Agreed pages, content and calls to action up front, and set a performance budget to build against.", icon: I.plan },
       { phase: "Phase 02", title: "Mobile-first Build", desc: "Built responsive layouts from the smallest screen up, with optimised imagery and lazy loading.", icon: I.screen },
       { phase: "Phase 03", title: "Local SEO Setup", desc: "Added on-page SEO and structured data, and set up the Google Business Profile linked to the site.", icon: I.integrate },
-      { phase: "Phase 04", title: "Launch", desc: "Device testing, performance checks and go-live — all within three days.", icon: I.launch },
+      { phase: "Phase 04", title: "Launch", desc: "Device testing, performance checks and go-live, all within three days.", icon: I.launch },
     ],
     results: [
       { metric: "Website", before: "None", after: "Live and mobile-optimised", delta: "Launched in 3 days" },
@@ -250,12 +250,12 @@ const webBuilds = [
     ],
     _verify: [
       VERIFY_SCREENSHOTS,
-      "Client location given as Kerala — confirm",
+      "Client location given as Kerala: confirm",
       "Confirm a performance budget, modern image formats and lazy loading were used",
       "Confirm schema.org LocalBusiness structured data was added",
       "Confirm tap-to-call and WhatsApp calls to action (or adjust to what was built)",
       "Confirm the Google Business Profile was verified and linked to the site",
-      "No testimonial used — the original quote was about branding",
+      "No testimonial used: the original quote was about branding",
     ],
   },
 
@@ -302,7 +302,7 @@ const webBuilds = [
     challenge:
       "Enquiries were inconsistent in quality, calls to action were easy to miss, and the forms asked for too much in the wrong order. Nothing was measured end to end, so the studio couldn't tell which pages produced enquiries, where visitors dropped off, or what each lead was costing. Decisions about the site were made on instinct.",
     solution:
-      "We restructured key pages around a clear visual hierarchy, with prominent, consistent calls to action leading to shorter forms that qualify the enquiry — project type, scope and timeline — with inline validation and spam protection. Using Google Tag Manager, every CTA click, form start, form submission and thank-you view was tracked as a GA4 conversion event, mapping the funnel stage by stage. Lead volume and acquisition spend were combined into cost-per-lead reporting dashboards, giving the studio a regular, evidence-based view of what was working.",
+      "We restructured key pages around a clear visual hierarchy, with prominent, consistent calls to action leading to shorter forms that qualify the enquiry (project type, scope and timeline), with inline validation and spam protection. Using Google Tag Manager, every CTA click, form start, form submission and thank-you view was tracked as a GA4 conversion event, mapping the funnel stage by stage. Lead volume and acquisition spend were combined into cost-per-lead reporting dashboards, giving the studio a regular, evidence-based view of what was working.",
     statpoints: [
       "Inconsistent lead quality",
       "Weak, easy-to-miss calls to action",
@@ -335,14 +335,14 @@ const webBuilds = [
     ],
     _verify: [
       VERIFY_SCREENSHOTS,
-      "Client location given as Kerala — confirm",
-      "The 1,000+ leads came largely via paid campaigns run at the time; presented here only as leads captured and tracked through the optimised site/forms — confirm this framing is acceptable",
-      "'Cost per lead reduced' comes from the original study, which attributed it to ad campaigns — confirm it can stand as a site/measurement result",
+      "Client location given as Kerala: confirm",
+      "The 1,000+ leads came largely via paid campaigns run at the time; presented here only as leads captured and tracked through the optimised site/forms: confirm this framing is acceptable",
+      "'Cost per lead reduced' comes from the original study, which attributed it to ad campaigns: confirm it can stand as a site/measurement result",
       "Confirm Google Tag Manager and GA4 were used, and the tracked events (CTA click, form start, submission, thank-you view)",
       "Confirm qualifying form fields (project type, scope, timeline), inline validation and spam protection",
       "Confirm the tool used for reporting dashboards",
-      "Stat '4 funnel stages tracked' is assumed — confirm or replace",
-      "No testimonial used — the original quote was about ads and content",
+      "Stat '4 funnel stages tracked' is assumed: confirm or replace",
+      "No testimonial used: the original quote was about ads and content",
     ],
   },
 
@@ -405,10 +405,10 @@ const webBuilds = [
       { phase: "Phase 04", title: "Launch", desc: "Cross-device checks and go-live, with the site ready to take enquiries from candidates across India and the Gulf.", icon: I.launch },
     ],
     results: [
-      { metric: "Service pages", before: "—", after: "7 focused pages", delta: "One per path" },
-      { metric: "Ways to get in touch", before: "—", after: "WhatsApp, call and CV upload", delta: "On every page" },
-      { metric: "Enquiry details", before: "—", after: "Type, qualification, experience, passport", delta: "Captured up front" },
-      { metric: "Search foundations", before: "—", after: "Structured and indexable", delta: "SEO in place" },
+      { metric: "Service pages", before: "N/A", after: "7 focused pages", delta: "One per path" },
+      { metric: "Ways to get in touch", before: "N/A", after: "WhatsApp, call and CV upload", delta: "On every page" },
+      { metric: "Enquiry details", before: "N/A", after: "Type, qualification, experience, passport", delta: "Captured up front" },
+      { metric: "Search foundations", before: "N/A", after: "Structured and indexable", delta: "SEO in place" },
     ],
     stats: [
       { value: "7", suffix: "", label: "Focused pages" },
@@ -419,11 +419,11 @@ const webBuilds = [
     _verify: [
       VERIFY_SCREENSHOTS,
       "Confirm Algon designed and built this site, and the client is happy to be listed (the ↗ button names them)",
-      "Year set to 2026 and duration left blank — confirm both",
-      "Results have no 'before' values (shown as —) — add real before/after numbers (visits, enquiries) if available",
-      "Gallery uses the site's own photos, not screenshots — replace with page screenshots for a stronger showcase",
+      "Year set to 2026 and duration left blank: confirm both",
+      "Results have no 'before' values (shown as N/A): add real before/after numbers (visits, enquiries) if available",
+      "Gallery uses the site's own photos, not screenshots: replace with page screenshots for a stronger showcase",
       "Confirm the stack (Next.js on Vercel, as the live site shows) and the SEO work listed",
-      "No testimonial — add one if the client provides it",
+      "No testimonial: add one if the client provides it",
     ],
   },
 ]

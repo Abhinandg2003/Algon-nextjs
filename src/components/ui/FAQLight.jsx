@@ -28,7 +28,7 @@ const FAQ = [
   },
   {
     q: "Do you work with early-stage startups?",
-    a: "Yes—we are highly experienced in MVP development for pre-seed and seed-stage founders. We're comfortable working with evolving requirements and help define the technical architecture just as much as we build it.",
+    a: "Yes, we are highly experienced in MVP development for pre-seed and seed-stage founders. We're comfortable working with evolving requirements and help define the technical architecture just as much as we build it.",
   },
   {
     q: "How do you handle IP and data confidentiality?",
@@ -128,7 +128,7 @@ export default function FAQ_Sectionlight() {
                 <br />
               </h2>
               <p className="sl-faq-light-sub">
-                Still have questions? Email us at support@algonsolutions.com — we
+                Still have questions? Email us at support@algonsolutions.com and we
                 reply within 24 hours.
               </p>
             </div>

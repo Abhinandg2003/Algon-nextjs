@@ -148,7 +148,7 @@ const VideoCard = memo(function VideoCard({ item, cardWidth }) {
       {/* thumbnail (first frame) — native lazy-loading, decoded off the main thread */}
       <img
         src={item.thumbnail}
-        alt={`${item.name}, ${item.role} — video testimonial`}
+        alt={`${item.name}, ${item.role}, video testimonial`}
         loading="lazy"
         decoding="async"
         className="absolute inset-0 h-full w-full object-cover transition-[opacity,filter] duration-500 ease-out"

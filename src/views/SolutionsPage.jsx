@@ -752,7 +752,7 @@ const HOW_STEPS = [
   {
     n: "02",
     title: "Architecture",
-    desc: "We design the full technical blueprint — stack, data model, integrations — before building anything. No surprises downstream.",
+    desc: "We design the full technical blueprint (stack, data model, integrations) before building anything. No surprises downstream.",
   },
   {
     n: "03",
@@ -767,7 +767,7 @@ const HOW_STEPS = [
   {
     n: "05",
     title: "Growth",
-    desc: "We stay on. Monitor, iterate, and build the next phase. The relationship doesn't end at launch — it starts there.",
+    desc: "We stay on. Monitor, iterate, and build the next phase. The relationship doesn't end at launch. It starts there.",
   },
 ];
 

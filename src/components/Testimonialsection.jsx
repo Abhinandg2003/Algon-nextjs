@@ -359,7 +359,7 @@ export default function TestimonialSection() {
           if (progFillRef.current)
             gsap.set(progFillRef.current, { scaleX: self.progress });
           if (indexLblRef.current)
-            indexLblRef.current.textContent = `0${idx + 1} — 03`;
+            indexLblRef.current.textContent = `0${idx + 1} / 03`;
         },
       },
     });
@@ -584,7 +584,7 @@ export default function TestimonialSection() {
           </div>
 
           <span ref={indexLblRef} className="ts-idx">
-            01 — 03
+            01 / 03
           </span>
 
           <div className="ts-inner">

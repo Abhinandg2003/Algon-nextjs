@@ -4,7 +4,7 @@ import I from "./_icons.js"
 const G = "/images/clients/gallery/visat"
 const SERIES = { key: "campus-platform", name: "Campus Digital Platform", total: 3 }
 const CLIENT = "A multi-department college group, Kerala"
-const SCREENSHOT_CHECK = "Check screenshots for the client's name/logo — blur or replace before publishing"
+const SCREENSHOT_CHECK = "Check screenshots for the client's name/logo: blur or replace before publishing"
 
 const campusPlatform = [
   /* ── Part 1 — AI teacher agents ─────────────────────────────────────────── */
@@ -12,7 +12,7 @@ const campusPlatform = [
     id: "campus-ai-teacher-agents",
     href: "https://visat.in/", // live site: shows the ↗ button on the detail page
     series: { ...SERIES, part: 1 },
-    title: "Campus Platform — AI Teacher Agents",
+    title: "Campus Platform: AI Teacher Agents",
     tagline: "One AI teaching assistant per department, grounded in that department's own material.",
     category: "AI & Automation · AI Agents",
     client: CLIENT,
@@ -34,7 +34,7 @@ const campusPlatform = [
     commonImg: `${G}/common.webp`,
     gallery: [`${G}/1.webp`, `${G}/2.webp`, `${G}/3.webp`],
     overview:
-      "A college group with several departments wanted prospective and current students to get department-specific answers online, at any hour, without every question landing in a faculty inbox. Algon built a set of AI teacher agents — one per department — each presented as a member of that department's faculty and answering in its voice. The agents sit inside the wider campus platform, alongside the department pages they draw on.",
+      "A college group with several departments wanted prospective and current students to get department-specific answers online, at any hour, without every question landing in a faculty inbox. Algon built a set of AI teacher agents, one per department, each presented as a member of that department's faculty and answering in its voice. The agents sit inside the wider campus platform, alongside the department pages they draw on.",
     challenge:
       "Student questions are highly department-specific: a query about lab schedules in one stream has a different answer, and a different tone, from the same question in another. A single general-purpose chatbot would blur those boundaries and, left ungrounded, would invent course details. The institution also needed to know what students were actually asking, and to be sure that anything sensitive or out of scope reached a person rather than a guess.",
     solution:
@@ -91,7 +91,7 @@ const campusPlatform = [
     id: "campus-360-virtual-tour",
     href: "https://visat.in/", // live site: shows the ↗ button on the detail page
     series: { ...SERIES, part: 2 },
-    title: "Campus Platform — 360° Virtual Tour",
+    title: "Campus Platform: 360° Virtual Tour",
     tagline: "Walk the campus from a phone: linked 360° panoramas with hotspot navigation.",
     category: "Web & SaaS · Interactive Platform",
     client: CLIENT,
@@ -115,9 +115,9 @@ const campusPlatform = [
     overview:
       "For many applicants the first visit to a campus is online, often from another district or state. Algon built an immersive 360° campus view into the institution's platform, letting visitors move between buildings, labs and common spaces as if walking through them. The tour is part of the same responsive site, so it works on a phone as well as on a desktop.",
     challenge:
-      "Photo galleries flatten a campus: they show rooms but not how places connect, and they give no sense of scale. Full 360° imagery solves that but is heavy — high-resolution panoramas can stall a page on a mobile connection and drain a phone's battery if rendered carelessly. The tour had to feel immediate on mid-range Android devices without compromising the rest of the site's load time.",
+      "Photo galleries flatten a campus: they show rooms but not how places connect, and they give no sense of scale. Full 360° imagery solves that but is heavy: high-resolution panoramas can stall a page on a mobile connection and drain a phone's battery if rendered carelessly. The tour had to feel immediate on mid-range Android devices without compromising the rest of the site's load time.",
     solution:
-      "Campus locations were captured as equirectangular 360° panoramas and rendered in a WebGL panorama viewer, with hotspots placed in each scene to link to neighbouring locations and to the relevant department pages. Images load progressively — a low-resolution preview first, sharper tiles as the visitor looks around — and scenes are lazy-loaded only when a hotspot is approached, keeping the initial page within a fixed performance budget. On mobile the view responds to the device's gyroscope, so visitors can look around by moving their phone, with touch-drag as a fallback.",
+      "Campus locations were captured as equirectangular 360° panoramas and rendered in a WebGL panorama viewer, with hotspots placed in each scene to link to neighbouring locations and to the relevant department pages. Images load progressively (a low-resolution preview first, sharper tiles as the visitor looks around), and scenes are lazy-loaded only when a hotspot is approached, keeping the initial page within a fixed performance budget. On mobile the view responds to the device's gyroscope, so visitors can look around by moving their phone, with touch-drag as a fallback.",
     statpoints: [
       "Static photos gave no sense of the campus layout",
       "Remote applicants could not visit in person",
@@ -167,7 +167,7 @@ const campusPlatform = [
     id: "campus-cms-seo-platform",
     href: "https://visat.in/", // live site: shows the ↗ button on the detail page
     series: { ...SERIES, part: 3 },
-    title: "Campus Platform — CMS & SEO",
+    title: "Campus Platform: CMS & SEO",
     tagline: "A structured, multi-department CMS with search visibility built into every page.",
     category: "Web & SaaS · CMS Platform",
     client: CLIENT,
@@ -194,7 +194,7 @@ const campusPlatform = [
     challenge:
       "The institution had no detailed digital presence and low search visibility. Each department needed its own programmes, faculty and facilities pages, but content had to stay consistent across departments and be editable by staff without developer help. Without structured content and technical SEO, new pages would not be indexed well, and department material could not be reused by the AI agents.",
     solution:
-      "Algon built a Node.js-backed site with full CMS integration and a structured content model per department — programmes, faculty, facilities and services as typed fields rather than free-form pages — so templates render every department consistently. Role-based editing lets department staff update their own section while administrators control site-wide content. Each page ships with schema.org structured data (EducationalOrganization, Course), canonical URLs and an auto-generated XML sitemap, and templates were tuned for Core Web Vitals through image optimisation, deferred scripts and lean HTML and CSS.",
+      "Algon built a Node.js-backed site with full CMS integration and a structured content model per department (programmes, faculty, facilities and services as typed fields rather than free-form pages), so templates render every department consistently. Role-based editing lets department staff update their own section while administrators control site-wide content. Each page ships with schema.org structured data (EducationalOrganization, Course), canonical URLs and an auto-generated XML sitemap, and templates were tuned for Core Web Vitals through image optimisation, deferred scripts and lean HTML and CSS.",
     statpoints: [
       "No detailed online presence for departments",
       "Low search visibility",

@@ -5,8 +5,8 @@ const G = "/images/clients/gallery/drisya"
 
 const SERIES = { key: "catalogue-platform", name: "Product Catalogue Platform", total: 2 }
 const CLIENT = "A tiles, marble & sanitaryware retailer, Kerala"
-const SCREENSHOT_CHECK = "Check screenshots for the client's name/logo — blur or replace before publishing"
-const IMAGE_FOLDER_CHECK = "Image folder path still carries the client's name — rename the folder before publishing"
+const SCREENSHOT_CHECK = "Check screenshots for the client's name/logo: blur or replace before publishing"
+const IMAGE_FOLDER_CHECK = "Image folder path still carries the client's name: rename the folder before publishing"
 
 const TESTIMONIAL = {
   text: "We can now manage our entire product catalogue and content easily. The new website made a huge difference to our visibility.",
@@ -20,7 +20,7 @@ const catalogue = [
     id: "product-catalogue-cms",
     href: "https://drisyamarble.com/", // live site: shows the ↗ button on the detail page
     series: { ...SERIES, part: 1 },
-    title: "Catalogue Platform — Structured Product Catalogue",
+    title: "Catalogue Platform: Structured Product Catalogue",
     tagline: "A normalised, CMS-managed catalogue of 50+ surfaces and fittings that buyers can filter, compare and enquire on.",
     category: "Web & SaaS · CMS Platform",
     client: CLIENT,
@@ -45,11 +45,11 @@ const catalogue = [
     overview:
       "A B2B and retail supplier of tiles, marble and sanitaryware needed its range online as a real catalogue rather than a set of brochure pages. We designed the product content model, the taxonomy that sits on top of it and the templates that render it, then wired the whole catalogue into a CMS so the team could add and edit products without a developer. This part covers the catalogue itself; Part 2 covers content operations, analytics and search visibility.",
     challenge:
-      "Stone and tile products vary along many dimensions at once — material, finish, size, thickness, application — and that information lived in price lists, supplier sheets and staff memory rather than in one place. Without consistent attributes there was no way to offer meaningful filters, product pages could not be generated from a template, and every catalogue change depended on someone editing a page by hand. Large, high-resolution product photography also had to load quickly on mobile connections without losing the surface detail buyers judge a slab by.",
+      "Stone and tile products vary along many dimensions at once (material, finish, size, thickness, application), and that information lived in price lists, supplier sheets and staff memory rather than in one place. Without consistent attributes there was no way to offer meaningful filters, product pages could not be generated from a template, and every catalogue change depended on someone editing a page by hand. Large, high-resolution product photography also had to load quickly on mobile connections without losing the surface detail buyers judge a slab by.",
     solution:
-      "We modelled each product as structured content with normalised attributes — category, material, finish, size and application held as controlled reference values rather than free text — so the same data drives listings, filters and detail pages. A faceted taxonomy lets buyers narrow 50+ products by any combination of attributes, with clean, human-readable slugs for every category and product. Product detail templates pull specifications, imagery and related items from the model, images are served as responsive WebP srcsets with lazy loading below the fold, and every product carries an enquiry action that pre-fills the product reference so sales receives context, not just a name and number.",
+      "We modelled each product as structured content with normalised attributes (category, material, finish, size and application held as controlled reference values rather than free text), so the same data drives listings, filters and detail pages. A faceted taxonomy lets buyers narrow 50+ products by any combination of attributes, with clean, human-readable slugs for every category and product. Product detail templates pull specifications, imagery and related items from the model, images are served as responsive WebP srcsets with lazy loading below the fold, and every product carries an enquiry action that pre-fills the product reference so sales receives context, not just a name and number.",
     statpoints: [
-      "No single source of product data — specs scattered across lists and sheets",
+      "No single source of product data, specs scattered across lists and sheets",
       "No way for buyers to filter by finish, size or application",
       "Every product change needed a developer",
       "Heavy product photography slowed pages on mobile",
@@ -136,7 +136,7 @@ const catalogue = [
     id: "catalogue-content-ops-analytics",
     href: "https://drisyamarble.com/", // live site: shows the ↗ button on the detail page
     series: { ...SERIES, part: 2 },
-    title: "Catalogue Platform — Content Operations & Measurement",
+    title: "Catalogue Platform: Content Operations & Measurement",
     tagline: "Editor workflows, event tracking and technical SEO that keep the catalogue current, measurable and findable.",
     category: "Web & SaaS · Content & Analytics",
     client: CLIENT,
@@ -178,7 +178,7 @@ const catalogue = [
       {
         num: "02",
         title: "Reusable Content Blocks",
-        text: "A set of composable blocks — text, image, gallery, call-to-action, job details — that editors assemble into pages without breaking the layout.",
+        text: "A set of composable blocks (text, image, gallery, call-to-action, job details) that editors assemble into pages without breaking the layout.",
       },
       {
         num: "03",

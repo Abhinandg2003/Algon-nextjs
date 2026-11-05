@@ -953,7 +953,7 @@ function FeaturedReel() {
                   <Link href={`/work/${proj.id}`} aria-label={`${proj.title} case study`}>
                     <img
                       src={proj.image}
-                      alt={`${proj.title} — ${proj.category}`}
+                      alt={`${proj.title}, ${proj.category}`}
                       className="pf-panel-img"
                       loading="lazy"
                       decoding="async"
@@ -1055,7 +1055,7 @@ function GridCard({ proj }) {
         </svg>
         <div className="pf-gc-year">{proj.year}</div> */}
         <Link href={proj.href} aria-label={`${proj.title} case study`}>
-          <img src={proj.pic} alt={`${proj.title} — ${proj.cat}`} loading="lazy" decoding="async" />{" "}
+          <img src={proj.pic} alt={`${proj.title}, ${proj.cat}`} loading="lazy" decoding="async" />{" "}
         </Link>
         {/* <div
           className="pf-panel-img-overlay"
@@ -1209,7 +1209,7 @@ function ApproachStrip() {
             {
               n: "01",
               t: "Scope ruthlessly",
-              d: "We define what success looks like before touching code. Scope creep is a choice — we don't make it.",
+              d: "We define what success looks like before touching code. Scope creep is a choice, and we don't make it.",
             },
             {
               n: "02",

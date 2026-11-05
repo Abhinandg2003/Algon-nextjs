@@ -16,7 +16,7 @@ export default function CaseStudyProof({ tone, id, eyebrow = "Proof", title = "W
         <div className="relative aspect-[16/10] overflow-hidden lg:aspect-auto lg:min-h-[420px]">
           <img
             src={study.thumbnail || study.heroImage}
-            alt={`${study.title} — ${study.category}`}
+            alt={`${study.title}, ${study.category}`}
             className="svp-proof-img absolute inset-0"
             loading="lazy"
             decoding="async"

@@ -501,7 +501,7 @@ function ProjectCard({ study }) {
       onMouseLeave={onLeave}
     >
       <div className="cs-card-img-wrap">
-        <img ref={imgRef} src={study.thumbnail} alt={`${study.title} — ${study.category} case study`} className="cs-card-img" loading="lazy" decoding="async" onError={webpToJpg} />
+        <img ref={imgRef} src={study.thumbnail} alt={`${study.title}, ${study.category} case study`} className="cs-card-img" loading="lazy" decoding="async" onError={webpToJpg} />
 
       </div>
 

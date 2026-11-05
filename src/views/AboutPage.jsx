@@ -396,6 +396,7 @@ function StorySection() {
   const wrapRef = useRef();
   const stickyRef = useRef();
   const trackRef = useRef();
+  const barRef = useRef();
   const [activeIdx, setActiveIdx] = useState(0);
 
   useEffect(() => {
@@ -421,6 +422,11 @@ function StorySection() {
           const idx = Math.min(total - 1, Math.floor(self.progress * total));
 
           setActiveIdx(idx);
+
+          // Dots slide along the line with the scroll (leftwards going down)
+          if (barRef.current) {
+            barRef.current.style.backgroundPositionX = `${-self.scroll() * 0.1}px`;
+          }
 
           if (trackRef.current) {
             const visible = getVisibleCards();
@@ -468,6 +474,7 @@ function StorySection() {
         {/* Progress */}
         <div className="ab-story-progress">
           <div
+            ref={barRef}
             className="ab-story-bar"
             style={{
               width: `${((activeIdx + 1) / TIMELINE.length) * 100}%`,
@@ -640,7 +647,7 @@ function VisionMission() {
             </span>
             <p ref={vRef} className="ab-vm-text !text-center">
               To be the most trusted digital partner for ambitious companies
-              building the next generation of technology — where every product
+              building the next generation of technology, where every product
               we touch becomes a benchmark for its category.
             </p>
           </div>
@@ -666,7 +673,7 @@ function VisionMission() {
               Mission
             </span>
             <p ref={mRef} className="ab-vm-text !text-center">
-              To build digital products that move people — literally and
+              To build digital products that move people, literally and
               figuratively. We combine engineering precision with creative
               obsession to deliver systems that are beautiful, fast, and built
               to last.
@@ -698,7 +705,7 @@ function VisionMission() {
             </span>
             <p ref={pRef} className="ab-vm-text !text-center">
               Technology should feel inevitable. When it's done right, users
-              don't think about the product — they just experience it. Our
+              don't think about the product. They just experience it. Our
               purpose is to reach that invisible threshold on every project we
               take on.
             </p>
@@ -761,7 +768,7 @@ const VALUES = [
     id: "04",
     title: "Deep collaboration",
     icon: "⊕",
-    desc: "The best work happens when client and studio think as one team. We don't work for you — we work with you.",
+    desc: "The best work happens when client and studio think as one team. We don't work for you. We work with you.",
     accent: "#fff",
     svg: `<path d="M9.18359 11.5713L9.18366 13.4717L15.1679 14.8226L15.1678 12.9222L9.18359 11.5713Z" fill="currentColor"></path><path d="M9.18359 18.0723L9.18366 16.1719L15.1679 14.821L15.1678 16.7214L9.18359 18.0723Z" fill="currentColor"></path><path d="M11.0879 16.1865L9.18752 16.1866L7.83661 22.1708L9.73698 22.1708L11.0879 16.1865Z" fill="currentColor"></path><path d="M4.58594 16.1865L6.48631 16.1866L7.83721 22.1708L5.93684 22.1708L4.58594 16.1865Z" fill="currentColor"></path><path d="M6.4873 18.0801L6.48724 16.1797L0.503003 14.8288L0.503067 16.7292L6.4873 18.0801Z" fill="currentColor"></path><path d="M6.4873 11.5781L6.48724 13.4785L0.503002 14.8294L0.503067 12.929L6.4873 11.5781Z" fill="currentColor"></path><path d="M4.58301 13.4756L6.48338 13.4755L7.83428 7.49128L5.93392 7.49135L4.58301 13.4756Z" fill="currentColor"></path><path d="M11.085 13.4756L9.18459 13.4755L7.83369 7.49128L9.73406 7.49135L11.085 13.4756Z" fill="currentColor"></path><path d="M13.9482 6.91016L15.8486 6.91022L17.1864 10.8747L15.286 10.8747L13.9482 6.91016Z" fill="currentColor"></path><path d="M20.4248 6.91016L18.5244 6.91022L17.1867 10.8747L19.087 10.8747L20.4248 6.91016Z" fill="currentColor"></path><path d="M18.5332 8.80762L18.5333 6.90725L22.4978 5.56949L22.4977 7.46986L18.5332 8.80762Z" fill="currentColor"></path><path d="M18.5332 2.33301L18.5333 4.23338L22.4978 5.57114L22.4977 3.67076L18.5332 2.33301Z" fill="currentColor"></path><path d="M20.4297 4.23145L18.5293 4.23138L17.1916 0.266876L19.0919 0.26694L20.4297 4.23145Z" fill="currentColor"></path><path d="M13.9541 4.23145L15.8545 4.23138L17.1922 0.266876L15.2919 0.26694L13.9541 4.23145Z" fill="currentColor"></path><path d="M15.8447 2.33398L15.8447 4.23436L11.8802 5.57211L11.8802 3.67174L15.8447 2.33398Z" fill="currentColor"></path><path d="M15.8447 8.80859L15.8447 6.90822L11.8802 5.57047L11.8802 7.47084L15.8447 8.80859Z" fill="currentColor"></path>`,
   },
@@ -1262,7 +1269,7 @@ function NumbersSection() {
 const CULTURE_ITEMS = [
   {
     title: "Remote-first, always",
-    desc: "We've been fully remote since day one. Our team spans time zones and cultures — the only thing that matters is the quality of the work, not where you sit.",
+    desc: "We've been fully remote since day one. Our team spans time zones and cultures, and the only thing that matters is the quality of the work, not where you sit.",
     detail:
       "Async-first communication. Tools built around deep work. Flexible hours around client commitments.",
     accent: "#298dff",
@@ -1276,7 +1283,7 @@ const CULTURE_ITEMS = [
   },
   {
     title: "Relentless learning",
-    desc: "The tech landscape evolves weekly. We invest in continuous education — from conference tickets to dedicated learning time every sprint.",
+    desc: "The tech landscape evolves weekly. We invest in continuous education, from conference tickets to dedicated learning time every sprint.",
     detail:
       "Weekly knowledge shares. Budget for courses and tools. A culture where 'I don't know, let me find out' is celebrated.",
     accent: "#298dff",
@@ -1673,19 +1680,22 @@ export default function AboutPage() {
   z-index: 2;
 
   width: 100%;
-  height: 1px;
+  height: 2px;
   background: rgba(255,255,255,0.08);
 
   margin-bottom: 54px;
 }
 
+/* Dotted bright-blue line: 2px dots every 8px. StorySection moves the dots
+   (background-position-x) as the page scrolls. */
 .ab-story-bar {
   position: relative;
   height: 100%;
   width: 0%;
 
-  background: #265eed; /* brand blue */
-  box-shadow: 0 0 10px rgba(38,94,237,0.45);
+  background-image: linear-gradient(to right, #fcfcf7 2px, transparent 2px);
+  background-size: 8px 2px;
+  background-repeat: repeat-x;
 
   transition: width 0.35s ease;
 }
@@ -1698,6 +1708,7 @@ export default function AboutPage() {
   right: 0;
   width: 10px;
   height: 10px;
+  border-radius: 2px; /* rounded-sm */
   background: #fcfcf7;
   transform: translate(50%, -50%);
 }

@@ -114,7 +114,7 @@ const FAQS = [
   },
   {
     q: "Do you work with early-stage startups?",
-    a: "Yes — some of our best work has been with pre-seed and seed companies. We're experienced at moving fast with limited resources without compromising on quality.",
+    a: "Yes, some of our best work has been with pre-seed and seed companies. We're experienced at moving fast with limited resources without compromising on quality.",
   },
   {
     q: "Can we see a portfolio or case studies?",
@@ -122,11 +122,11 @@ const FAQS = [
   },
   {
     q: "What does your typical engagement look like?",
-    a: "Most projects run 3–6 months for an MVP, with ongoing retainer options thereafter. We embed closely with your team — weekly check-ins, async Slack updates, and full visibility into delivery.",
+    a: "Most projects run 3–6 months for an MVP, with ongoing retainer options thereafter. We embed closely with your team: weekly check-ins, async Slack updates, and full visibility into delivery.",
   },
   {
     q: "Do you sign NDAs?",
-    a: "Yes, always — before any material information is shared. We treat your idea with the same care we'd want for our own.",
+    a: "Yes, always, before any material information is shared. We treat your idea with the same care we'd want for our own.",
   },
 ];
 
@@ -215,7 +215,7 @@ function ContactHero() {
           </h1>
           <p ref={subRef} className="ct-hero-sub">
             We take on a select number of new projects each quarter. Tell us
-            what you're working on — we'll come back within 24 hours.
+            what you're working on and we'll come back within 24 hours.
           </p>
         </div>
         <div className="h-full w-full ">
@@ -494,7 +494,7 @@ function ContactForm() {
           <input
             type="hidden"
             name="subject"
-            value="New project inquiry — Algon"
+            value="New project inquiry: Algon"
           />
 
           {/* Row 1 */}

@@ -35,7 +35,7 @@ export const metadata = {
   },
   appleWebApp: { capable: true, statusBarStyle: "black" },
   openGraph: {
-    title: "Algon Solutions — The Operational Layer of Your Business",
+    title: "Algon Solutions | The Operational Layer of Your Business",
     description:
       "Hospital management systems, clinic automation, AI and workflow automation, managed engineering teams, and web and SaaS platforms, built around how your organisation actually runs.",
     type: "website",
@@ -44,7 +44,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Algon Solutions — Hospital Systems, AI & Engineering Teams",
+    title: "Algon Solutions | Hospital Systems, AI & Engineering Teams",
     description:
       "Hospital operating systems, clinic automation, AI and workflow automation, and dedicated engineering teams. Kochi, India, serving the USA, India and the UAE.",
     images: ["/og-image.webp"],

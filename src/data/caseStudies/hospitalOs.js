@@ -16,7 +16,7 @@ const TESTIMONIAL = {
 
 const COMMON_VERIFY = [
   "Confirm the hospital is in Kerala before publishing the location",
-  "Check screenshots for the client's name/logo — blur or replace before publishing",
+  "Check screenshots for the client's name/logo: blur or replace before publishing",
   "Confirm the client is happy for the anonymised testimonial to be reused across the series",
 ]
 
@@ -37,7 +37,7 @@ const hospitalOs = [
     id: "hospital-os-patient-records-opd",
     series: { ...SERIES, part: 1 },
     ...shared,
-    title: "Hospital OS — Patient Records & OPD",
+    title: "Hospital OS: Patient Records & OPD",
     tagline: "One patient identity, one record and one outpatient flow, from the front desk to the consultation room.",
     services: [
       "Unified Patient Registry",
@@ -51,7 +51,7 @@ const hospitalOs = [
     accent: "#298dff",
     gallery: [`${IMG}/1.webp`, `${IMG}/2.webp`, `${IMG}/3.webp`],
     overview:
-      "Part 1 of a 50+ module Hospital Operating System built for a psychiatric and mental-healthcare hospital. This part is the foundation every other module depends on: a single patient registry keyed on a unique hospital identifier (UHID), and the outpatient department (OPD) workflow that moves a patient from registration to booked slot, queue token, consultation and prescription. Everything downstream — admissions, pharmacy, laboratory and billing — reads from and writes to this one record.",
+      "Part 1 of a 50+ module Hospital Operating System built for a psychiatric and mental-healthcare hospital. This part is the foundation every other module depends on: a single patient registry keyed on a unique hospital identifier (UHID), and the outpatient department (OPD) workflow that moves a patient from registration to booked slot, queue token, consultation and prescription. Everything downstream (admissions, pharmacy, laboratory and billing) reads from and writes to this one record.",
     challenge:
       "Appointments, patient files and consultation notes were kept manually and offline. The same patient could exist as several paper files with slightly different details, front-desk staff had no live view of which doctor was running late, and a psychiatrist's notes, prescriptions and referrals sat in folders that could not follow the patient to the next visit. For long-term mental-health care, where continuity across months of follow-ups matters, a fragmented history was a clinical risk as well as an operational one.",
     solution:
@@ -66,12 +66,12 @@ const hospitalOs = [
       { num: "01", title: "One Patient, One Record", text: "Every patient gets a UHID at registration. Visits, notes, orders and documents attach to it, so the full history follows the patient across departments and years of follow-up." },
       { num: "02", title: "Predictable Front Desk", text: "Doctor-wise slot calendars, walk-ins and booked appointments share one queue with token numbers, so staff can see who is waiting, who is in consultation and who is next." },
       { num: "03", title: "Structured Consultations", text: "Clinicians record history, diagnosis, prescriptions and investigation orders in structured fields designed for psychiatric follow-ups, not loose paper notes." },
-      { num: "04", title: "Built to Connect", text: "Prescriptions, lab orders and referrals are stored as typed records exposed through REST APIs, ready for pharmacy, laboratory and billing to consume — and for HL7/FHIR-ready exchange later." },
+      { num: "04", title: "Built to Connect", text: "Prescriptions, lab orders and referrals are stored as typed records exposed through REST APIs, ready for pharmacy, laboratory and billing to consume, and for HL7/FHIR-ready exchange later." },
     ],
     stepsData: [
       { phase: "Phase 01", title: "Registry & Data Model", desc: "Mapped every way a patient enters the hospital and designed the normalised patient, visit and encounter tables around a single UHID, with duplicate detection and controlled record merging.", icon: I.data },
       { phase: "Phase 02", title: "Appointments & Queue Engine", desc: "Built doctor-wise slot templates, walk-in handling and a token queue whose status changes are pushed to front-desk and doctor screens as consultations start and close.", icon: I.flow },
-      { phase: "Phase 03", title: "OPD Consultation Workspace", desc: "Delivered the React consultation screen — visit history, notes, diagnosis, prescriptions and investigation orders — with server-side validation on every clinical field.", icon: I.screen },
+      { phase: "Phase 03", title: "OPD Consultation Workspace", desc: "Delivered the React consultation screen (visit history, notes, diagnosis, prescriptions and investigation orders) with server-side validation on every clinical field.", icon: I.screen },
       { phase: "Phase 04", title: "Orders, Referrals & Handover", desc: "Exposed prescriptions, orders and referrals as structured records over REST APIs so the pharmacy, lab and billing modules receive them without re-typing.", icon: I.integrate },
     ],
     results: [
@@ -104,7 +104,7 @@ const hospitalOs = [
     series: { ...SERIES, part: 2 },
     ...shared,
     thumbnail: `${IMG}/service-2.webp`, // own card image on the case studies page
-    title: "Hospital OS — Inpatient, Pharmacy & Laboratory",
+    title: "Hospital OS: Inpatient, Pharmacy & Laboratory",
     tagline: "Admissions, beds, ward rounds, dispensing and lab results, all moving on the same patient record.",
     services: [
       "IPD Admission & Discharge",
@@ -118,7 +118,7 @@ const hospitalOs = [
     accent: "#2f7bf5",
     gallery: [`${IMG}/4.webp`, `${IMG}/5.webp`, `${IMG}/6.webp`],
     overview:
-      "Part 2 of the Hospital Operating System covers the clinical operations behind the consultation room: inpatient admissions, bed and ward management, nursing work, the pharmacy and the laboratory. For a mental-health hospital with residential patients, these modules carry the highest day-to-day volume and the least tolerance for error — a missed dose, a wrong batch or a lost result has a direct effect on care.",
+      "Part 2 of the Hospital Operating System covers the clinical operations behind the consultation room: inpatient admissions, bed and ward management, nursing work, the pharmacy and the laboratory. For a mental-health hospital with residential patients, these modules carry the highest day-to-day volume and the least tolerance for error: a missed dose, a wrong batch or a lost result has a direct effect on care.",
     challenge:
       "Bed availability lived in a register and in people's heads. Medication charts, nursing handovers and pharmacy stock were tracked on paper, so the pharmacy could not see what had been prescribed until a slip arrived, near-expiry stock was found by chance, and lab results came back on paper to be filed by hand. Nobody had a single, current picture of who was admitted, where, and on what medication.",
     solution:
@@ -170,7 +170,7 @@ const hospitalOs = [
     series: { ...SERIES, part: 3 },
     ...shared,
     thumbnail: `${IMG}/service-4.webp`, // own card image on the case studies page
-    title: "Hospital OS — Billing, Admin & Analytics",
+    title: "Hospital OS: Billing, Admin & Analytics",
     tagline: "Charges captured where care happens, access controlled by role, and the whole hospital on one dashboard.",
     services: [
       "Charge Capture at Source",
@@ -187,9 +187,9 @@ const hospitalOs = [
     overview:
       "Part 3 of the Hospital Operating System is the layer that lets management run the hospital rather than chase it: billing driven by the clinical modules, an admin console that controls who can see and do what, immutable audit trails, and dashboards that show occupancy, revenue and delays as they happen.",
     challenge:
-      "Bills were assembled at the end of a visit or stay from paper slips, so consultations, medicines and tests could be missed or double-counted. There was no structured way to limit who could see sensitive psychiatric records, no record of who changed what, and owners had to ask around — or wait for month-end — to know how full the wards were or how the hospital was performing.",
+      "Bills were assembled at the end of a visit or stay from paper slips, so consultations, medicines and tests could be missed or double-counted. There was no structured way to limit who could see sensitive psychiatric records, no record of who changed what, and owners had to ask around (or wait for month-end) to know how full the wards were or how the hospital was performing.",
     solution:
-      "Every billable event — a consultation, a dispensed medicine, a lab test, a bed-day — raises a charge line at the moment it happens, so the invoice is built continuously instead of reconstructed at discharge. Billing endpoints are idempotent, so a retried request cannot create a duplicate charge, and treatment packages can be applied across an episode. Access runs on role-based access control (RBAC) with JWT-authenticated sessions, sensitive clinical data is restricted to the roles that need it, and every create, update and cancellation is written to an append-only audit log. Management dashboards query the same PostgreSQL data to show occupancy, revenue, pending bills and waiting-time delays without a separate reporting process.",
+      "Every billable event (a consultation, a dispensed medicine, a lab test, a bed-day) raises a charge line at the moment it happens, so the invoice is built continuously instead of reconstructed at discharge. Billing endpoints are idempotent, so a retried request cannot create a duplicate charge, and treatment packages can be applied across an episode. Access runs on role-based access control (RBAC) with JWT-authenticated sessions, sensitive clinical data is restricted to the roles that need it, and every create, update and cancellation is written to an append-only audit log. Management dashboards query the same PostgreSQL data to show occupancy, revenue, pending bills and waiting-time delays without a separate reporting process.",
     statpoints: [
       "Bills compiled by hand from paper slips at discharge",
       "Missed or duplicated charges with no way to trace them",
@@ -198,7 +198,7 @@ const hospitalOs = [
     ],
     pillars: [
       { num: "01", title: "Charges at Source", text: "Consultations, medicines, tests and bed-days raise charge lines as they happen, so the bill is always current and nothing depends on paper slips reaching the counter." },
-      { num: "02", title: "Billing You Can Trust", text: "Idempotent billing operations, packages, discounts and cancellations with reasons — every figure traceable back to the clinical event that created it." },
+      { num: "02", title: "Billing You Can Trust", text: "Idempotent billing operations, packages, discounts and cancellations with reasons, every figure traceable back to the clinical event that created it." },
       { num: "03", title: "Access by Role, Logged by Default", text: "RBAC limits each role to what it needs, and an append-only audit trail records who viewed or changed what, following a HIPAA-aligned design built to support DPDP obligations." },
       { num: "04", title: "Management at a Glance", text: "Real-time dashboards for occupancy, revenue, pending bills and OPD delays, built on the same data the departments work from." },
     ],
@@ -239,7 +239,7 @@ const hospitalOs = [
     series: { ...SERIES, part: 4 },
     ...shared,
     thumbnail: `${IMG}/service-6.webp`, // own card image on the case studies page
-    title: "Hospital OS — Patient Portal & AI",
+    title: "Hospital OS: Patient Portal & AI",
     tagline: "A calm public front door with 24/7 booking, wired straight into the hospital's own system, plus AI where it saves clinicians time.",
     services: [
       "Patient-Facing Website",
@@ -257,7 +257,7 @@ const hospitalOs = [
     challenge:
       "Booking an appointment meant phoning during working hours, and the hospital had little online presence a family could rely on when researching care. Any requests that did arrive had to be copied into the paper diary by hand. Inside the hospital, clinicians spent time writing up and re-reading long histories that the new system now held in structured form.",
     solution:
-      "We built a responsive patient-facing website with a deliberately calm visual language and clear paths to services, doctors and booking. The booking flow reads live slot availability from the OPD scheduling engine through the same REST APIs the front desk uses, so an online booking appears in the doctor's calendar and queue immediately — no copying, no double-booking. Confirmations and reminders go out automatically. Inside the HMS, AI integration supports staff with tasks such as summarising patient history before a consultation, with clinicians always reviewing the output and the final record remaining theirs.",
+      "We built a responsive patient-facing website with a deliberately calm visual language and clear paths to services, doctors and booking. The booking flow reads live slot availability from the OPD scheduling engine through the same REST APIs the front desk uses, so an online booking appears in the doctor's calendar and queue immediately, with no copying, no double-booking. Confirmations and reminders go out automatically. Inside the HMS, AI integration supports staff with tasks such as summarising patient history before a consultation, with clinicians always reviewing the output and the final record remaining theirs.",
     statpoints: [
       "Appointments only possible by phone during working hours",
       "Little trustworthy online presence for patients and families",

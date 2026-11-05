@@ -49,7 +49,7 @@ export default function ServiceHub({ type }) {
         heading={`${menu.label} services`}
         hero={{ ...copy, secondaryCta: "See all services" }}
       />
-      {banner && <MediaBand image={banner} alt={`${menu.label} services — Algon Solutions`} />}
+      {banner && <MediaBand image={banner} alt={`${menu.label} services | Algon Solutions`} />}
       {menu.groups.map((g, i) => (
         <CardGrid
           key={g.title}

@@ -5,7 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const TEXT = "We deliver future-ready solutions today, ensuring top-quality, reliability, and long-term value—so your business can grow now and stay ahead tomorrow."
+const TEXT = "We deliver future-ready solutions today, ensuring top-quality, reliability, and long-term value, so your business can grow now and stay ahead tomorrow."
 
 // Breakpoint above which the scroll-reveal effect is enabled.
 const DESKTOP_QUERY = '(min-width: 1024px)'

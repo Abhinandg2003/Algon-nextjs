@@ -100,7 +100,7 @@ export default function ServicePage({ type, slug }) {
   //   blocks.push(Object.assign(() => <StatsStrip key="stats" items={page.stats} tone="light" />, { untoned: true }))
   if (banner)
     blocks.push(
-      Object.assign(() => <MediaBand key="band" image={banner} alt={`${name} — Algon Solutions`} caption={page.media?.caption} />, {
+      Object.assign(() => <MediaBand key="band" image={banner} alt={`${name} | Algon Solutions`} caption={page.media?.caption} />, {
         untoned: true,
       })
     )

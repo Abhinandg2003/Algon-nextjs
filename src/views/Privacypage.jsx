@@ -14,7 +14,7 @@ const SECTIONS = [
     content: [
       {
         subtitle: "Information you provide",
-        body: "When you contact us, fill out a form, or engage our services, we collect information you voluntarily provide — including your name, email address, company name, and any project details you share with us.",
+        body: "When you contact us, fill out a form, or engage our services, we collect information you voluntarily provide, including your name, email address, company name, and any project details you share with us.",
       },
       {
         subtitle: "Information collected automatically",
@@ -54,7 +54,7 @@ const SECTIONS = [
       },
       {
         subtitle: "Service providers",
-        body: "We may share information with trusted third-party service providers who assist us in operating our website and delivering our services — such as hosting providers, analytics platforms, and project management tools. These providers are contractually obligated to handle your data securely.",
+        body: "We may share information with trusted third-party service providers who assist us in operating our website and delivering our services, such as hosting providers, analytics platforms, and project management tools. These providers are contractually obligated to handle your data securely.",
       },
       {
         subtitle: "Legal requirements",
@@ -338,7 +338,7 @@ export default function PrivacyPolicy() {
           <h1 className="pp-page-title pp-header-el">Privacy<br />Policy</h1>
           <p className="pp-page-sub pp-header-el">
             This policy explains what information we collect, why we collect it,
-            and how we use and protect it. We believe in clarity — no legal
+            and how we use and protect it. We believe in clarity: no legal
             gymnastics, no hidden clauses.
           </p>
         </header>
@@ -352,7 +352,7 @@ export default function PrivacyPolicy() {
         <p className="pp-footer-note">
           Questions about this policy? Write to us at{" "}
           <a href="mailto:support@algonsolutions.com">support@algonsolutions.com</a>
-          {" "}— we'll respond within 2 business days.
+          . We'll respond within 2 business days.
         </p>
 
         <Footer />

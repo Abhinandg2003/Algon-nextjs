@@ -22,7 +22,7 @@ gsap.registerPlugin(ScrollTrigger)
 const DOT_SIZE = 2;               // px — dot size, and the width of the line
 const DOT_GAP = 12;               // px from one dot to the next
 const DOT_COLOR = "#fcfcf7";
-const SQUARE_SIZE = 10;           // px — the white square
+const SQUARE_SIZE = 12;           // px — the white square
 const LINE_COLOR = "#265eed";     // brand blue
 const LINE_MAX = 180;             // px — longest the line gets
 const SPEED_FOR_MAX = 2500;       // px/s of scrolling that gives LINE_MAX
@@ -236,7 +236,7 @@ export default function StickyOverviewPC({ items, heading }) {
                 top end (scrolling down) or bottom end (scrolling up) */}
             <span
               ref={squareRef}
-              className="absolute left-1/2 top-1/2 bg-[#fcfcf7]"
+              className="absolute left-1/2 top-1/2 rounded-sm bg-[#fcfcf7]"
               style={{ width: SQUARE_SIZE, height: SQUARE_SIZE }}
             />
           </div>

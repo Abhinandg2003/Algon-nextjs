@@ -151,13 +151,13 @@ const PERKS = [
   },
   {
     label: "Ownership",
-    detail: "Your fingerprints are on the work — no cog-in-machine projects.",
+    detail: "Your fingerprints are on the work. No cog-in-machine projects.",
     accent: "#298dff",
     icon: `<polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`,
   },
   {
     label: "Growth budget",
-    detail: "Courses, conferences, books — we invest in your development.",
+    detail: "Courses, conferences, books: we invest in your development.",
     accent: "#298dff",
     icon: `<polyline points="23 6 13.5 15.5 8.5 10.5 1 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><polyline points="17 6 23 6 23 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`,
   },
@@ -169,7 +169,7 @@ const PERKS = [
   },
   {
     label: "Real projects",
-    detail: "Startups, SaaS, and brands with ambition — never boring.",
+    detail: "Startups, SaaS, and brands with ambition. Never boring.",
     accent: "#298dff",
     icon: `<rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/>`,
   },
@@ -443,7 +443,7 @@ function OpenPositions({ onApply, sectionRef }) {
             Open roles. <br />Real ownership.
           </h2>
           <p className="cr-positions-sub !text-white !font-extralight">
-            Click any role to read the full brief, then hit Apply — we review every application personally.
+            Click any role to read the full brief, then hit Apply. We review every application personally.
           </p>
         </div>
 
@@ -458,7 +458,7 @@ function OpenPositions({ onApply, sectionRef }) {
             <p className="cr-positions-empty-text !text-white !font-extralight">
               No open positions available right now.
               <br />
-              Please check back soon — we're always growing.
+              Please check back soon, we're always growing.
             </p>
           </div>
         )}
@@ -615,7 +615,7 @@ function ApplicationForm({ defaultRole, formRef: scrollRef }) {
     const data = new FormData();
     Object.entries(form).forEach(([k, v]) => data.append(k, v));
     data.append("access_key", WEB3FORMS_ACCESS_KEY);
-    data.append("subject", `New career application — ${form.role} from ${form.name}`);
+    data.append("subject", `New career application: ${form.role} from ${form.name}`);
     try {
       const res = await fetch("https://api.web3forms.com/submit", { method: "POST", body: data });
       const result = await res.json();
@@ -644,13 +644,13 @@ function ApplicationForm({ defaultRole, formRef: scrollRef }) {
             Tell us about<br />yourself.
           </h2>
           <p className="ct-form-hint">
-            No automated filtering — every application is read by a real person. Be genuine, be specific.
+            No automated filtering. Every application is read by a real person. Be genuine, be specific.
           </p>
           <div className="ct-form-badges">
             {[
               { label: "Response within 48h", accent: "#4a6fff" },
               { label: "Friendly first interview", accent: "#00d4aa" },
-              { label: "No ghosting — ever", accent: "#f59e0b" },
+              { label: "No ghosting, ever", accent: "#f59e0b" },
             ].map((b) => (
               <div key={b.label} className="ct-badge" style={{ "--badge": b.accent }}>
                 <span className="ct-badge-dot" />
@@ -670,7 +670,7 @@ function ApplicationForm({ defaultRole, formRef: scrollRef }) {
         <form ref={formRef} className="ct-form-right" onSubmit={handleSubmit}
           action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value={WEB3FORMS_ACCESS_KEY} />
-          <input type="hidden" name="subject" value="New career application — Algon" />
+          <input type="hidden" name="subject" value="New career application: Algon" />
 
           {/* Row 1 */}
           <div className="ct-row">
@@ -722,7 +722,7 @@ function ApplicationForm({ defaultRole, formRef: scrollRef }) {
           {/* Cover note */}
           <Field label="Cover Note" required>
             <Textarea name="message"
-              placeholder="Tell us why you want to join Algon, what you'd bring to the team, and link to any relevant work you're proud of. Keep it real — no boilerplate."
+              placeholder="Tell us why you want to join Algon, what you'd bring to the team, and link to any relevant work you're proud of. Keep it real, no boilerplate."
               required rows={6} value={form.message} onChange={set("message")} />
           </Field>
 

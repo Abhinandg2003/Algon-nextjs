@@ -22,7 +22,7 @@ export default function HeroImage({ heading, hero, image }) {
         <div className="svp-hero-media relative w-full max-w-[720px] lg:max-w-none aspect-[4/3] max-h-[60vh] lg:aspect-[4/5] lg:max-h-[72vh]">
           <img
             src={image}
-            alt={imageAlt || `${heading} — Algon Solutions`}
+            alt={imageAlt || `${heading} | Algon Solutions`}
             className="absolute inset-0 h-full w-full object-cover"
             fetchPriority="high"
             decoding="async"

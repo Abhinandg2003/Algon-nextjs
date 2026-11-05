@@ -32,7 +32,7 @@ const PANELS = [
   },
   {
     headline: "Software that feels inevitable.",
-    para: "Thoughtfully engineered products that are fast, scalable, and effortless to use—built to become an extension of your business.",
+    para: "Thoughtfully engineered products that are fast, scalable, and effortless to use, built to become an extension of your business.",
     btn: "See what's possible",
     img: "/images/col2.jpg",
     icon: Smartphone,
@@ -493,13 +493,13 @@ export default function ScrollRevealSection() {
 }
         .srv-headline {
           
-          font-size: clamp(42px, 5.5vw, 60px); line-height: 0.96;
+          font-size: clamp(42px, 5.5vw, 60px); line-height: 0.96; 
           color: #000000; margin: 0 0 clamp(24px, 3vh, 44px) 0;
-          will-change: opacity, transform; font-weight:300; font-family: var(--font-roboto);
+          will-change: opacity, transform; font-weight:300;
         }
         .srv-para {
-          font-weight: 400; color: rgba(0,0,0,0.8);
-          font-size: clamp(16px, 1.4vw, 16px);
+          font-weight: 300; color: rgba(0,0,0,0.8);
+          font-size: clamp(16px, 1.4vw, 18px);
           will-change: opacity, transform;
           margin-bottom: clamp(20px, 2.5vh, 32px);
         }

@@ -291,7 +291,7 @@ function DetailHero({ study }) {
         <img
           ref={imgRef}
           src={study.mockup}
-          alt={`${study.title} — ${study.category}`}
+          alt={`${study.title}, ${study.category}`}
           className="csd-hero-img"
           fetchPriority="high"
           onError={(e) => {
@@ -340,7 +340,7 @@ function DetailHero({ study }) {
           ))}
           {/* Other parts of the same build */}
           {study.series && (
-            <nav aria-label={`${study.series.name} — all parts`} className="csd-meta-item">
+            <nav aria-label={`${study.series.name}: all parts`} className="csd-meta-item">
               <span className="csd-meta-label">All parts</span>
               <span className="csd-meta-val" style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
                 {seriesParts(study).map((p) =>
@@ -610,7 +610,7 @@ function ProblemSection({ study }) {
             {/* Floating problem stat */}
             <div className="csd-problem-float">
               <span className="csd-float-num" style={{ color: study.accent }}>
-                {study.results[0]?.before || "—"}
+                {study.results[0]?.before || "N/A"}
               </span>
               <span className="csd-float-label">{study.results[0]?.metric || "Initial state"}</span>
               <span style={{ fontSize: 15,fontFamily:"Displayfont",letterSpacing:".03em",  color: "rgba(5,5,8,.5)", }}>Before</span>
@@ -630,7 +630,7 @@ function StrategySection({ study }) {
   const pillars = [
     { num: "A", title: "Audit & Discover", text: "Deep-dive into the existing system, user behaviour, and competitive landscape to find the real friction points." },
     { num: "B", title: "Design & Prototype", text: "Rapid iteration cycles with high-fidelity prototypes validated against real users before a single line of production code." },
-    { num: "C", title: "Build & Integrate", text: "Engineering that matches the ambition of the design — performant, accessible, and ready to scale." },
+    { num: "C", title: "Build & Integrate", text: "Engineering that matches the ambition of the design: performant, accessible, and ready to scale." },
     { num: "D", title: "Launch & Optimise", text: "Staged rollout with analytics instrumentation, feedback loops, and iterative refinement post-launch." },
   ];
 
@@ -687,7 +687,7 @@ function StrategySection({ study }) {
             <div className="csd-strategy-diagram" style={{ display: "inline-block" }}>
               {/* <StrategyDiagram accent={study.accent} /> */}
 
-              <img className="rounded-[10px]" src={study.heroImage} alt={`${study.title} — ${study.category}`} loading="lazy" decoding="async" />
+              <img className="rounded-[10px]" src={study.heroImage} alt={`${study.title}, ${study.category}`} loading="lazy" decoding="async" />
             </div>
           </div>
           <div className="csd-pillars">
@@ -1270,7 +1270,7 @@ function CTASection({ study, currentId }) {
         </Link>
 
         <div className="h-full w-full rounded-[10px] object-cover overflow-hidden">
-          <img className="hover:scale-105 transition-all duration-300 h-full w-full object-cover overflow-hidden" src={next.thumbnail} alt={`${next.title} — next case study`} loading="lazy" decoding="async" />
+          <img className="hover:scale-105 transition-all duration-300 h-full w-full object-cover overflow-hidden" src={next.thumbnail} alt={`${next.title}, next case study`} loading="lazy" decoding="async" />
         </div>
 
 

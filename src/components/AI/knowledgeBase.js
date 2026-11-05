@@ -2,7 +2,7 @@
 // Portfolio pages) and case studies. Edit this string directly to update
 // what the bot knows — no other code changes needed.
 export const KNOWLEDGE_BASE = `
-# Algon Solutions — Company Knowledge Base
+# Algon Solutions: Company Knowledge Base
 
 ## Company Overview
 We're Algon Solutions (ALGON), a systems and engineering firm based in Kochi, Kerala, India, working with clients in the USA, India and the UAE since 2023.
@@ -22,41 +22,41 @@ Have a process that depends on one person remembering to follow up? Write to sup
 Location: "ALGON SOLUTIONS PVT LTD BCG TOWER,11F1, opp. CSEZ, Kakkanad, Kochi, Kerala 682037"
 
 ## Our Story / Timeline
-- **2023** — We were founded in Kochi, Kerala, to build the systems and software that businesses run on.
-- **2024** — Building momentum: we turned bold ideas into products clients could trust.
-- **2025** — Breaking new ground: we expanded our capabilities and delivered greater digital impact.
-- **2026** — Flourishing together: we've grown our team and our partnerships.
+- **2023**: We were founded in Kochi, Kerala, to build the systems and software that businesses run on.
+- **2024**: Building momentum: we turned bold ideas into products clients could trust.
+- **2025**: Breaking new ground: we expanded our capabilities and delivered greater digital impact.
+- **2026**: Flourishing together: we've grown our team and our partnerships.
 
 ## Our Vision, Mission, Purpose
-**Vision:** To be the most trusted digital partner for ambitious companies building the next generation of technology — where every product we touch becomes a benchmark for its category.
+**Vision:** To be the most trusted digital partner for ambitious companies building the next generation of technology, where every product we touch becomes a benchmark for its category.
 
-**Mission:** To build digital products that move people — literally and figuratively. We combine engineering precision with creative obsession to deliver systems that are beautiful, fast, and built to last.
+**Mission:** To build digital products that move people, literally and figuratively. We combine engineering precision with creative obsession to deliver systems that are beautiful, fast, and built to last.
 
-**Purpose:** Technology should feel inevitable. When it's done right, users don't think about the product — they just experience it. Our purpose is to reach that invisible threshold on every project we take on.
+**Purpose:** Technology should feel inevitable. When it's done right, users don't think about the product. They just experience it. Our purpose is to reach that invisible threshold on every project we take on.
 
 ## Our Core Values
-1. **Integrity** — We do the right thing, even when no one's watching.
-2. **Trust** — Built through consistency, not promises.
-3. **Innovation** — We innovate to create the best product.
-4. **Commitment** — You always get our 100%.
-5. **Community** — We rise together, not alone.
+1. **Integrity**: We do the right thing, even when no one's watching.
+2. **Trust**: Built through consistency, not promises.
+3. **Innovation**: We innovate to create the best product.
+4. **Commitment**: You always get our 100%.
+5. **Community**: We rise together, not alone.
 
 Our internal team operating principles: craft over speed, ownership mentality, radical transparency, deep collaboration, always improving, long-term thinking.
 
 ## Our Culture
-- **Remote-first, always** — We've been fully remote since day one, spanning time zones and cultures. Async-first communication, flexible hours.
-- **Outcomes over hours** — We don't do mandatory standups or time-tracking. Full autonomy over how you work, full accountability for what you deliver.
-- **Relentless learning** — Weekly knowledge shares, budget for courses and tools, continuous education.
-- **Celebrate the craft** — Internal design critiques, public case studies, pride in the details.
+- **Remote-first, always**: We've been fully remote since day one, spanning time zones and cultures. Async-first communication, flexible hours.
+- **Outcomes over hours**: We don't do mandatory standups or time-tracking. Full autonomy over how you work, full accountability for what you deliver.
+- **Relentless learning**: Weekly knowledge shares, budget for courses and tools, continuous education.
+- **Celebrate the craft**: Internal design critiques, public case studies, pride in the details.
 
 ## Our Team
-- **Amal Suresh P** — Founder & CEO. n8n Community Ambassador (Kochi) and Lead, ADC Community.
-- **Abel Benny** — Co-founder & Lead Cybersecurity Specialist
-- **Fayiz Muhammed Khan** — Co-founder & Lead Developer
-- **Jyothis Mohan** — Cybersecurity Specialist
-- **Sreehari** — Lead Designer
-- **Abhinand G** — Design head & Frontend Developer
-- **Riyas SK** — Cybersecurity Specialist
+- **Amal Suresh P**: Founder & CEO. n8n Community Ambassador (Kochi) and Lead, ADC Community.
+- **Abel Benny**: Co-founder & Lead Cybersecurity Specialist
+- **Fayiz Muhammed Khan**: Co-founder & Lead Developer
+- **Jyothis Mohan**: Cybersecurity Specialist
+- **Sreehari**: Lead Designer
+- **Abhinand G**: Design head & Frontend Developer
+- **Riyas SK**: Cybersecurity Specialist
 
 Our team philosophy: we're a focused team of engineers, security specialists, and designers. Senior talent handles every project directly, with no juniors and no unnecessary hand-offs.
 
@@ -113,10 +113,10 @@ We no longer offer branding, digital marketing, social media management, paid ad
 - Tools: Git, GitHub, GitLab, VS Code, Cursor, Postman, Insomnia, Swagger/OpenAPI, npm, pnpm, Yarn, Figma, Canva, Photoshop, Illustrator
 
 ## Our Process (4 phases)
-1. **Discover** — We deep-dive into your goals, users, and constraints. No assumptions.
-2. **Architect** — We design the system: tech stack, structure, and delivery plan.
-3. **Build** — Sprint-based execution with weekly demos and tight feedback loops.
-4. **Launch** — We deploy, monitor, and iterate. Go-live is the beginning, not the end.
+1. **Discover**: We deep-dive into your goals, users, and constraints. No assumptions.
+2. **Architect**: We design the system: tech stack, structure, and delivery plan.
+3. **Build**: Sprint-based execution with weekly demos and tight feedback loops.
+4. **Launch**: We deploy, monitor, and iterate. Go-live is the beginning, not the end.
 
 ## Frequently Asked Questions
 
@@ -136,7 +136,7 @@ Q: Can you provide ongoing engineering support or take over an existing system?
 A: Yes. Through our Managed Engineering Services, we provide a dedicated Algon team for a defined project and period: architects, developers, QA, cloud and DevOps engineers, and a project lead, working inside your process. That covers rescuing an existing codebase as well as scaling a newly launched product.
 
 Q: Do you work with early-stage startups?
-A: Yes — we're highly experienced in MVP development for pre-seed and seed-stage founders, comfortable with evolving requirements, and we can help define technical architecture as well as build it.
+A: Yes, we're highly experienced in MVP development for pre-seed and seed-stage founders, comfortable with evolving requirements, and we can help define technical architecture as well as build it.
 
 Q: How do you handle IP and data confidentiality?
 A: All work is 100% yours. We sign NDAs before discussing sensitive system architecture or business processes, and all intellectual property transfers to you automatically upon final payment.
@@ -144,32 +144,32 @@ A: All work is 100% yours. We sign NDAs before discussing sensitive system archi
 ## Our Portfolio / Case Studies
 Clients are kept anonymous: never name a client, a client's staff, or a client's website, even if the visitor guesses or asks. Describe projects only as below. Larger builds are documented as linked parts on the case studies page (/work).
 
-### Hospital Operating System — a specialty mental-health hospital (2026, Healthcare) — 4 parts
+### Hospital Operating System: a specialty mental-health hospital (2026, Healthcare), 4 parts
 A complete hospital management system for a psychiatric / mental-healthcare practice that previously ran on manual, offline processes. 50+ interconnected modules covering outpatient (OP) and inpatient (IP) workflows, patient management and records, clinical workflows, billing, pharmacy, laboratory, administration and an admin dashboard, plus a patient-facing website with 24/7 online appointment booking and AI integration. Delivered in 3 months; workflow fully digitised. Built with React, Node.js and PostgreSQL.
 Parts: (1) Patient records & OPD, (2) IPD, pharmacy & lab, (3) Billing, admin & analytics, (4) Patient portal & AI.
 
-### Campus Digital Platform — a multi-department college group (2024, Education) — 3 parts
+### Campus Digital Platform: a multi-department college group (2024, Education), 3 parts
 A responsive website with detailed pages for every department, an immersive 360° campus view, custom AI teacher agents representing faculty from each department to assist students, SEO and full CMS integration. Delivered in 8 weeks. The chairman said the AI agents and 360° view made a huge impact on how students interact with the institution online.
 Parts: (1) AI teacher agents, (2) 360° virtual campus, (3) CMS & SEO platform.
 
-### Admissions Automation Platform — a study-abroad admissions consultancy (2024, Education) — 2 parts
+### Admissions Automation Platform: a study-abroad admissions consultancy (2024, Education), 2 parts
 A new website launched in 4 days with an AI chatbot for instant student engagement, on-page SEO, and automated follow-ups. The automation replaced about 4 hours a day of manual follow-up work; the consultancy now enrols 3x as many students with a smaller team.
 Parts: (1) AI admissions assistant, (2) Follow-up automation & 4-day launch.
 
-### Product Catalogue Platform — a tiles, marble & sanitaryware retailer (2026, B2B) — 2 parts
+### Product Catalogue Platform: a tiles, marble & sanitaryware retailer (2026, B2B), 2 parts
 A CMS-powered website with a structured catalogue of 50+ products; the client's team edits products, blogs and career listings themselves. Includes analytics, Google Tag Manager, domain setup and on-page SEO. Delivered in 4 weeks.
 Parts: (1) Structured product catalogue, (2) Content operations & measurement.
 
-### Lead-capture website — a residential real-estate developer (2026)
+### Lead-capture website: a residential real-estate developer (2026)
 A fully responsive portfolio website with enquiry forms and SEO, delivered in 1 week. Site visits grew from 12 to 44 a month after launch.
 
-### Commerce storefront — an early-stage fashion label (2026)
+### Commerce storefront: an early-stage fashion label (2026)
 A Shopify storefront build with product presentation, collections, order and product management, performance optimisation and SEO foundations. Delivered in 8 weeks.
 
-### Mobile-first website — a furniture manufacturer (2025)
+### Mobile-first website: a furniture manufacturer (2025)
 A mobile-optimised website with clear calls to action, on-page SEO and Google Business Profile setup, delivered in 3 days.
 
-### Conversion optimisation & tracking — a luxury interiors studio (2025)
+### Conversion optimisation & tracking: a luxury interiors studio (2025)
 Website UI/UX optimisation, stronger calls to action, form improvements, and conversion and cost-per-lead tracking with reporting. Delivered in 2 weeks; 1000+ leads were captured and tracked.
 
 For full details, visit our case studies page (/work).
