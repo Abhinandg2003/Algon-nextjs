@@ -1,0 +1,24 @@
+# Algon Solutions
+
+> Algon Solutions is a systems and engineering firm founded in 2023 in Kochi, India. It builds hospital management systems, clinic automation, AI and workflow automation, managed engineering teams, and web and SaaS platforms for clients in the USA, India and the UAE. Healthcare is its priority sector.
+
+## Services
+
+- [Healthcare](https://www.algonsolutions.com/healthcare): hospital management and hospital operating systems (front desk, OPD, IPD, nursing, pharmacy, OT, billing, discharge), clinic automation, patient engagement and healthcare AI.
+- [AI Development](https://www.algonsolutions.com/ai-development): AI strategy and builds, machine learning, AI agents, workflow automation, LLM and RAG development.
+- [Product Engineering](https://www.algonsolutions.com/product-engineering): MVP and product development, application modernization, dedicated and managed engineering teams, web application, frontend, full-stack and CMS development.
+- [All services](https://www.algonsolutions.com/services)
+
+## Company
+
+- [About us](https://www.algonsolutions.com/about-us)
+- [Solutions](https://www.algonsolutions.com/solutions)
+- [Case studies](https://www.algonsolutions.com/work)
+- [Portfolio](https://www.algonsolutions.com/portfolio)
+- [Insights](https://www.algonsolutions.com/blogs)
+- [Careers](https://www.algonsolutions.com/careers)
+- [Contact](https://www.algonsolutions.com/contact): support@algonsolutions.com, +91 73060 60741, BCG Tower, 11F1, opp. CSEZ, Kakkanad, Kochi, Kerala 682037, India
+
+## Full page list
+
+- [Sitemap](https://www.algonsolutions.com/sitemap.xml)

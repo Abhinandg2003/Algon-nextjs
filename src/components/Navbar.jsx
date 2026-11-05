@@ -242,9 +242,9 @@ useEffect(() => {
         if (current.id === "Case Studies") {
             return (
                 <>
-                    <h2 className="text-[54px] font-extralight tracking-[0.04em] mb-6">
+                    <p className="text-[54px] font-extralight leading-[0.95] tracking-[0.04em] mb-6">
                         {current.heading}
-                    </h2>
+                    </p>
                     <p className="text-white max-w-[720px] font-extralight text-[18px] leading-loose mb-10">
                         {current.desc}
                     </p>
@@ -283,9 +283,9 @@ useEffect(() => {
         if (current.id === "Careers") {
             return (
                 <>
-                    <h2 className="text-[54px] font-extralight tracking-[0.04em] mb-6">
+                    <p className="text-[54px] font-extralight leading-[0.95] tracking-[0.04em] mb-6">
                         {current.heading}
-                    </h2>
+                    </p>
                     <p className="text-white font-light max-w-[720px] text-[18px] leading-loose mb-8">
                         {current.desc}
                     </p>
@@ -315,9 +315,9 @@ useEffect(() => {
         if (current.id === "insights") {
             return (
                 <>
-                    <h2 className="text-[54px] font-extralight tracking-[0.04em] mb-6">
+                    <p className="text-[54px] font-extralight leading-[0.95] tracking-[0.04em] mb-6">
                         {current.heading}
-                    </h2>
+                    </p>
                     <p className="text-white max-w-[720px] font-light text-[18px] leading-loose mb-10">
                         {current.desc}
                     </p>
@@ -367,9 +367,9 @@ useEffect(() => {
         if (current.id === "contact") {
             return (
                 <>
-                    <h2 className="text-[54px] font-extralight tracking-[0.04em] mb-6">
+                    <p className="text-[54px] font-extralight leading-[0.95] tracking-[0.04em] mb-6">
                         {current.heading}
-                    </h2>
+                    </p>
 
                     <p className="text-white max-w-[720px] text-[18px] font-light leading-loose mb-10">
                         {current.desc}
@@ -423,9 +423,9 @@ useEffect(() => {
 
         return (
             <>
-                <h2 className="text-[54px] font-extralight tracking-[0.04em] mb-6">
+                <p className="text-[54px] font-extralight leading-[0.95] tracking-[0.04em] mb-6">
                     {current.heading}
-                </h2>
+                </p>
 
                 <p className="text-white font-light max-w-[720px] text-[18px] leading-loose mb-10">
                     {current.desc}

@@ -243,12 +243,13 @@ const VideoCard = memo(function VideoCard({ item, cardWidth }) {
       {/* bottom content: stat, quote, name/role */}
       <div className="absolute inset-x-0 bottom-0 z-[5] md:pb-6 pb-2 pl-6 ">
         <div className="mb-4 flex-col items-baseline gap-4">
-          <h1 className="text-[40px] robotofont font-bold font- leading-none tracking-tight mb-2 text-white">
+          {/* Stat value + label: plain text, not headings (they repeated as extra <h1>s) */}
+          <p className="text-[40px] robotofont font-bold font- leading-none tracking-tight mb-2 text-white">
             {item.statValue}
-          </h1>
-          <h3 className="text-xl robotofont font-medium mt-2 tracking-normal  text-white">
+          </p>
+          <p className="text-xl robotofont font-medium mt-2 tracking-normal  text-white">
             {item.statLabel}
-          </h3>
+          </p>
         </div>
         <p className="mb-4 max-w-[85%] hidden md:block text-xl robotofont leading- text-white">
           &ldquo;{item.quote}&rdquo;

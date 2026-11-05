@@ -21,7 +21,7 @@ import { getServicePage } from "@/data/servicePages"
 import { bannerImage, showcaseImages } from "@/lib/serviceImages"
 import { pickHeroVariant } from "@/lib/heroVariant"
 
-const SITE_URL = "https://algonsolutions.com"
+import { SITE_URL } from "@/lib/site"
 const RELATED_ICON = { healthcare: "Stethoscope", "ai-development": "Sparkles", "product-engineering": "Layers" }
 
 // Resolve "type/slug" references into link cards.

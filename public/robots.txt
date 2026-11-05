@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://algonsolutions.com/sitemap.xml
