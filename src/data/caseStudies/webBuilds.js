@@ -345,6 +345,87 @@ const webBuilds = [
       "No testimonial used — the original quote was about ads and content",
     ],
   },
+
+  /* ── 5. Careers & admissions consultancy website ─────────────────────── */
+  // Written from what the live site shows (crawled 2026-11-05). Project facts
+  // the site can't confirm (year, duration, before/after) are in _verify.
+  {
+    id: "careers-admissions-website",
+    href: "https://www.futuremapcareer.com/", // live site: shows the ↗ button on the detail page
+    title: "A Careers and Admissions Website That Turns Visitors Into Conversations",
+    tagline: "A seven-page site for Gulf healthcare jobs, exam training and admissions, built to get candidates talking on WhatsApp.",
+    category: "Web & SaaS · Lead Generation Website",
+    client: "A careers and admissions consultancy, Kerala",
+    year: "2026",
+    duration: "",
+    services: [
+      "Website Design & Development",
+      "Next.js Front-end Engineering",
+      "WhatsApp & Call Lead Capture",
+      "CV Upload & Enquiry Form",
+      "On-page SEO",
+      "Structured Data",
+    ],
+    tags: ["Careers", "Admissions", "Lead Capture", "SEO", "Next.js"],
+    accent: "#298dff",
+    thumbnail: "/images/clients/gallery/futuremap/hero.webp",
+    heroImage: "/images/clients/gallery/futuremap/thumbnail.webp",
+    mockup: "/images/clients/gallery/futuremap/hero.webp",
+    commonImg: "/images/clients/gallery/futuremap/common.webp",
+    gallery: [
+      "/images/clients/gallery/futuremap/1.webp",
+      "/images/clients/gallery/futuremap/2.webp",
+      "/images/clients/gallery/futuremap/3.webp",
+      "/images/clients/gallery/futuremap/4.webp",
+      "/images/clients/gallery/futuremap/5.webp",
+
+    ],
+    overview:
+      "A Kerala consultancy places healthcare professionals in jobs across six Gulf countries, trains candidates for Prometric and licensing exams, and guides students into courses in India and abroad. We built its website around one goal: getting the right candidate into a conversation quickly. Seven focused pages cover jobs abroad, exam training, admissions and the team behind them, with WhatsApp, call and CV-upload options on every page.",
+    challenge:
+      "The consultancy offers four quite different services to very different people: nurses looking for Gulf jobs, candidates preparing for exams, and students choosing a course. Each needed to find their path fast and trust what they found, because overseas placement is an area where people are wary of hidden fees and unlicensed agents. Most of these visitors browse on their phones and prefer to talk on WhatsApp rather than fill in long forms.",
+    solution:
+      "We gave each service its own page and kept the copy short and plain, with the trust points repeated where doubt is highest: licensed recruitment partners, no fees for a job offer, and one person to talk to. The roles the consultancy recruits for and the six destination countries are laid out visually, so a candidate can see at a glance whether there's a fit. Every page ends in the same next step: chat on WhatsApp, call, or send a CV through a short form that captures the enquiry type, qualification, experience and passport status. The site runs on Next.js, with meta data, social share images, a sitemap, robots rules and schema.org structured data describing the business as an employment agency.",
+    statpoints: [
+      "Four services for very different audiences",
+      "Visitors wary of hidden fees and unlicensed agents",
+      "Mostly mobile visitors who prefer WhatsApp",
+      "Enquiries needed the right details up front",
+    ],
+    pillars: [
+      { num: "01", title: "One Page per Path", text: "Jobs abroad, exam training, admissions and services each get a focused page, so every visitor lands on what applies to them." },
+      { num: "02", title: "Trust Built In", text: "Licensed partners, no fees for a job offer and a single point of contact are stated plainly, on the pages where candidates decide." },
+      { num: "03", title: "Conversation-first Capture", text: "WhatsApp and call buttons throughout, plus a short CV-upload form that asks for qualification, experience and passport status." },
+      { num: "04", title: "Search Foundations", text: "Meta data, share images, sitemap, robots rules and employment-agency structured data, so the business is found and correctly understood." },
+    ],
+    stepsData: [
+      { phase: "Phase 01", title: "Structure", desc: "Mapped the four services and their audiences into a seven-page site, with one clear next step on every page.", icon: I.plan },
+      { phase: "Phase 02", title: "Design & Build", desc: "Built a mobile-first Next.js site with visual role and country sections, short copy and the trust points placed where doubt is highest.", icon: I.screen },
+      { phase: "Phase 03", title: "Lead Capture & SEO", desc: "Wired WhatsApp and call actions and the CV-upload enquiry form, and added meta data, share images, sitemap and structured data.", icon: I.integrate },
+      { phase: "Phase 04", title: "Launch", desc: "Cross-device checks and go-live, with the site ready to take enquiries from candidates across India and the Gulf.", icon: I.launch },
+    ],
+    results: [
+      { metric: "Service pages", before: "—", after: "7 focused pages", delta: "One per path" },
+      { metric: "Ways to get in touch", before: "—", after: "WhatsApp, call and CV upload", delta: "On every page" },
+      { metric: "Enquiry details", before: "—", after: "Type, qualification, experience, passport", delta: "Captured up front" },
+      { metric: "Search foundations", before: "—", after: "Structured and indexable", delta: "SEO in place" },
+    ],
+    stats: [
+      { value: "7", suffix: "", label: "Focused pages" },
+      { value: "6", suffix: "", label: "Gulf countries covered" },
+      { value: "3", suffix: "", label: "Ways to reach the team" },
+      { value: "24", suffix: "/7", label: "CV and enquiry capture" },
+    ],
+    _verify: [
+      VERIFY_SCREENSHOTS,
+      "Confirm Algon designed and built this site, and the client is happy to be listed (the ↗ button names them)",
+      "Year set to 2026 and duration left blank — confirm both",
+      "Results have no 'before' values (shown as —) — add real before/after numbers (visits, enquiries) if available",
+      "Gallery uses the site's own photos, not screenshots — replace with page screenshots for a stronger showcase",
+      "Confirm the stack (Next.js on Vercel, as the live site shows) and the SEO work listed",
+      "No testimonial — add one if the client provides it",
+    ],
+  },
 ]
 
 export default webBuilds
