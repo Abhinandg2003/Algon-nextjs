@@ -16,9 +16,11 @@ export default function sitemap() {
 
   const lastModified = new Date()
   return [
-    ...pages,
-    ...services,
-    ...CASE_STUDIES.map((c) => `work/${c.id}`),
-    ...POSTS.map((p) => `blogs/${p.id}`),
-  ].map((path) => ({ url: `${SITE_URL}/${path}`, lastModified }))
+    ...[...pages, ...services, ...CASE_STUDIES.map((c) => `work/${c.id}`)].map((path) => ({
+      url: `${SITE_URL}/${path}`,
+      lastModified,
+    })),
+    // Posts carry their own publish date
+    ...POSTS.map((p) => ({ url: `${SITE_URL}/blogs/${p.slug}`, lastModified: new Date(p.date) })),
+  ]
 }

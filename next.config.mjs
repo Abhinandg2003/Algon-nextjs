@@ -18,6 +18,9 @@ const nextConfig = {
         corewood: "furniture-mobile-first-website",
         "qot-interiors": "interiors-conversion-tracking",
       }).map(([from, to]) => ({ source: `/work/${from}`, destination: `/work/${to}`, permanent: true })),
+      // Blog posts used numeric URLs (/blogs/1 …); those placeholder posts
+      // were replaced, so old links land on the blog index.
+      { source: "/blogs/:id(\\d+)", destination: "/blogs", permanent: true },
     ];
   },
 };

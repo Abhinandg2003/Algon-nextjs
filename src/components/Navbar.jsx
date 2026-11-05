@@ -5,35 +5,35 @@ import { ArrowRight, ChevronDown } from "lucide-react"
 import { LEAD_STUDIES } from "../data/caseStudiesData"
 import { NAVBAR_MENUS as NAV_MENUS } from "../data/navMenus"
 
+// Kept by hand rather than imported from data/blogPosts.js, which would pull
+// every article's full text into the navbar's client bundle on every page.
+// Slugs must match posts in src/data/blog/.
 const BLOG_PREVIEWS = [
     {
-        id: 1,
-        title: "Why your SaaS landing page is losing conversions",
-        category: "Design",
-        date: "Apr 28, 2025",
-        readTime: "6 min read",
-        image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=80",
+        slug: "best-hospital-management-system-in-kochi",
+        title: "Best Hospital Management System in Kochi: A 2026 Buyer's Guide",
+        category: "Hospital Management",
+        date: "Nov 3, 2026",
+        readTime: "9 min read",
+        image: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=800&q=80",
     },
     {
-        id: 2,
-        title: "Building a design system from scratch",
-        category: "Design",
-        date: "Apr 14, 2025",
-        readTime: "8 min read",
+        slug: "best-clinic-management-software-in-india",
+        title: "Best Clinic Management Software in India",
+        category: "Clinic Software",
+        date: "Nov 1, 2026",
     },
     {
-        id: 3,
-        title: "The real cost of a slow website in 2025",
-        category: "Development",
-        date: "Mar 30, 2025",
-        readTime: "5 min read",
+        slug: "opd-management-system",
+        title: "OPD Management System: How to Cut OPD Waiting Time",
+        category: "Hospital Management",
+        date: "Oct 31, 2026",
     },
     {
-        id: 4,
-        title: "How we use AI to cut design iteration time by 60%",
-        category: "AI & Automation",
-        date: "Mar 12, 2025",
-        readTime: "7 min read",
+        slug: "ai-in-hospital-management",
+        title: "AI in Hospital Management: Practical Use Cases",
+        category: "Healthcare AI",
+        date: "Oct 29, 2026",
     },
 ]
 
@@ -323,7 +323,7 @@ useEffect(() => {
                     </p>
 
                     <div className="grid max-w-[820px] grid-cols-[1.15fr_0.85fr] gap-6">
-                        <Link href={`/blogs/${latestBlog.id}`} className="group block">
+                        <Link href={`/blogs/${latestBlog.slug}`} className="group block">
                             <div className="mb-5 h-[255px] overflow-hidden bg-white/5">
                                 <img
                                     src={latestBlog.image}
@@ -344,8 +344,8 @@ useEffect(() => {
                         <div className="flex flex-col border-t border-white/15">
                             {secondaryBlogs.map((post) => (
                                 <Link
-                                    key={post.id}
-                                    href={`/blogs/${post.id}`}
+                                    key={post.slug}
+                                    href={`/blogs/${post.slug}`}
                                     className="group border-b border-white/15 py-5 transition-colors duration-300"
                                 >
                                     <div className="transition-transform duration-300 ease-out will-change-transform group-hover:translate-x-2">

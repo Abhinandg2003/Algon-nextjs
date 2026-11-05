@@ -1,226 +1,330 @@
 "use client";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { useParams } from "next/navigation";
-import { gsap } from "gsap";
+import { ArrowUp, ArrowUpRight, Check, ChevronDown, ChevronRight, Link2, List, Share2 } from "lucide-react";
+import { FaLinkedinIn, FaWhatsapp, FaXTwitter } from "react-icons/fa6";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import { POSTS } from "@/data/blogPosts";
+import { absoluteUrl } from "@/lib/site";
+import "../components/blog/blog.css";
 
-export default function BlogDetailPage() {
-  const { id } = useParams();
+// Blog post page. The article body (children) and FAQ are rendered on the
+// server by app/blogs/[slug]/page.jsx; this view adds the layout and the
+// interactive parts: reading progress, table of contents with the current
+// section, share buttons and the related-posts sidebar.
 
-  const post = POSTS.find((p) => p.id === Number(id));
+const initials = (name) => name.replace(/^Algon\s+/, "").split(" ").map((w) => w[0]).join("").slice(0, 2);
 
-  const heroRef = useRef();
-  const contentRef = useRef();
+function ShareButtons({ post, compact = false }) {
+  const [copied, setCopied] = useState(false);
+  const url = absoluteUrl(`/blogs/${post.slug}`);
+  const text = encodeURIComponent(post.title);
+  const enc = encodeURIComponent(url);
 
-  useEffect(() => {
-    window.scrollTo(0, 0);
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(url);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1800);
+    } catch {
+      window.prompt("Copy this link", url);
+    }
+  };
 
-    const ctx = gsap.context(() => {
-      gsap.set(".bd-animate", { autoAlpha: 0, y: 32 });
-      gsap.to(".bd-animate", {
-        autoAlpha: 1, y: 0, duration: 0.8, ease: "power3.out", stagger: 0.1, delay: 0.1,
-      });
-    });
+  const nativeShare = () => navigator.share?.({ title: post.title, url }).catch(() => {});
 
-    return () => ctx.revert();
-  }, []);
-
-  if (!post) {
-    return (
-      <div style={{ background: "#050508", color: "#fff", minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <p style={{ color: "rgba(255,255,255,0.4)" }}>Post not found.</p>
-      </div>
-    );
-  }
+  const links = [
+    { label: "Share on LinkedIn", href: `https://www.linkedin.com/sharing/share-offsite/?url=${enc}`, Icon: FaLinkedinIn },
+    { label: "Share on X", href: `https://twitter.com/intent/tweet?url=${enc}&text=${text}`, Icon: FaXTwitter },
+    { label: "Share on WhatsApp", href: `https://wa.me/?text=${text}%20${enc}`, Icon: FaWhatsapp },
+  ];
 
   return (
-    <>
-      <style>{`
-        .bd-page { background:#050508; color:#fff; min-height:100vh; }
-        .bd-grid-bg {
-          position:absolute; inset:0; pointer-events:none; z-index:0;
-          background-image:
-            linear-gradient(rgba(41,141,255,0.018) 1px, transparent 1px),
-            linear-gradient(90deg,rgba(41,141,255,0.018) 1px, transparent 1px);
-          background-size:64px 64px;
-        }
-        .bd-grain {
-          position:absolute; inset:0; pointer-events:none; z-index:0; opacity:0.025;
-          background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-          background-size:200px 200px;
-        }
+    <div className={`bd-share ${compact ? "bd-share--compact" : ""}`}>
+      {!compact && <span className="bd-share-label">Share</span>}
+      {links.map(({ label, href, Icon }) => (
+        <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="bd-share-btn">
+          <Icon size={14} />
+        </a>
+      ))}
+      <button type="button" onClick={copy} aria-label="Copy link" className="bd-share-btn">
+        {copied ? <Check size={15} /> : <Link2 size={15} />}
+      </button>
+      <button type="button" onClick={nativeShare} aria-label="More sharing options" className="bd-share-btn bd-share-native">
+        <Share2 size={15} />
+      </button>
+      <span className={`bd-copied ${copied ? "is-on" : ""}`} role="status">Link copied</span>
+    </div>
+  );
+}
 
-        /* Hero image */
-        .bd-hero {
-          position:relative; width:100%; height:52vh; min-height:320px;
-          overflow:hidden; margin-top:68px;
-        }
-        .bd-hero-img { width:100%; height:100%; object-fit:cover; }
-        .bd-hero-overlay {
-          position:absolute; inset:0;
-          background:linear-gradient(to bottom, rgba(5,5,8,0.3) 0%, #050508 100%);
-        }
+function SidebarCard({ post, large }) {
+  return (
+    <Link href={`/blogs/${post.slug}`} className={`bd-side-card ${large ? "bd-side-card--lg" : ""}`}>
+      <div className="bd-side-img">
+        <img src={post.image.replace("w=1600", "w=600")} alt={post.imageAlt} loading="lazy" decoding="async" />
+      </div>
+      <div className="bd-side-body">
+        <p className="bd-side-meta">{post.category} · {post.readTime}</p>
+        <p className="bd-side-title">{post.title}</p>
+      </div>
+    </Link>
+  );
+}
 
-        /* Back button */
-        .bd-back {
-          display:inline-flex; align-items:center; gap:8px;
-          background:none; border:none; cursor:pointer;
-          color:rgba(255,255,255,0.8); 
-          font-size:14px; letter-spacing:0.08em;
-          padding:0; transition:color 0.22s; margin-bottom:48px;
-        }
-        .bd-back:hover { color:#fff; }
-        .bd-back svg { transition:transform 0.22s; }
-        .bd-back:hover svg { transform:translateX(-3px); }
+function MoreCard({ post }) {
+  return (
+    <Link href={`/blogs/${post.slug}`} className="bd-more-card">
+      <div className="bd-more-img">
+        <img src={post.image.replace("w=1600", "w=800")} alt={post.imageAlt} loading="lazy" decoding="async" />
+        <span className="bd-pill bd-pill--float">{post.category}</span>
+      </div>
+      <p className="bd-more-meta">{post.dateLabel} · {post.readTime}</p>
+      <h3 className="bd-more-title">{post.title}</h3>
+      <p className="bd-more-excerpt">{post.excerpt}</p>
+      <span className="bd-more-link">Read article <ArrowUpRight size={15} /></span>
+    </Link>
+  );
+}
 
-        /* Content wrapper */
-        .bd-content {
-          position:relative; max-width:1080px;
-          margin:0 auto; padding:56px 7vw 120px;
-        }
+export default function BlogDetailPage({ post, toc, related, more, faq, children }) {
+  const articleRef = useRef(null);
+  const [progress, setProgress] = useState(0);
+  const [active, setActive] = useState(toc[0]?.id);
+  const [tocOpen, setTocOpen] = useState(true);
+  const [navOpen, setNavOpen] = useState(false);
+  const [showNav, setShowNav] = useState(false);
 
-        /* Meta row */
-        .bd-meta-row {
-          display:flex; align-items:center; gap:12px;
-          flex-wrap:wrap; margin-bottom:28px;
-        }
-        .bd-cat-pill {
-          font-size:12px; letter-spacing:0.1em;
-          color:#000;font-weight:500;
-          background:#fcfcf7; border-radius:999px; padding:4px 12px;
-        }
-        .bd-date, .bd-read-time {
-          font-size:14px; letter-spacing:0.05em;font-weight:300; color:rgba(255,255,255,0.8);
-          
-        }
-        .bd-sep { color:rgba(255,255,255,0.2); font-size:10px; }
+  // Reading progress through the article + when to show the floating navigator
+  useEffect(() => {
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const el = articleRef.current;
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      const total = rect.height - window.innerHeight * 0.6;
+      const read = Math.min(1, Math.max(0, -rect.top / Math.max(total, 1)));
+      setProgress(read);
+      setShowNav(rect.top < 0 && rect.bottom > window.innerHeight * 0.5);
+    };
+    const onScroll = () => { if (!frame) frame = requestAnimationFrame(update); };
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, []);
 
-        /* Title */
-        .bd-title {
-          font-size:clamp(28px,4.5vw,52px); font-weight:400; line-height:1.1;
-          letter-spacing:-0.03em; color:#fff; margin:0 0 36px;
-        }
+  // Section currently being read (the last H2 above the upper third of the screen)
+  useEffect(() => {
+    const headings = [...(articleRef.current?.querySelectorAll("h2[id]") || [])];
+    if (!headings.length) return;
+    const observer = new IntersectionObserver(
+      () => {
+        const line = window.innerHeight * 0.3;
+        let current = headings[0].id;
+        for (const h of headings) if (h.getBoundingClientRect().top < line) current = h.id;
+        setActive(current);
+      },
+      { rootMargin: "0px 0px -60% 0px", threshold: [0, 1] }
+    );
+    headings.forEach((h) => observer.observe(h));
+    return () => observer.disconnect();
+  }, []);
 
-        /* Author */
-        .bd-author-row { display:flex; align-items:center; gap:12px; margin-bottom:40px; }
-        .bd-author-avatar {
-          width:44px; height:44px; border-radius:50%; flex-shrink:0;
-          background:rgba(41,141,255,0.15); border:1px solid rgba(41,141,255,0.3);
-          display:flex; align-items:center; justify-content:center;
-          font-family:'Syne',sans-serif; font-size:16px; font-weight:600; color:#298dff;
-        }
-        .bd-author-name { font-size:15px; font-weight:400; color:rgba(255,255,255,1); margin:0 0 3px; }
-        .bd-author-role {
-          font-size:13px; color:rgba(255,255,255,0.6); margin:0;
-          font-family:'DM Sans',sans-serif; letter-spacing:0.05em;
-        }
+  useEffect(() => {
+    if (!navOpen) return;
+    const close = (e) => { if (e.key === "Escape") setNavOpen(false); };
+    window.addEventListener("keydown", close);
+    return () => window.removeEventListener("keydown", close);
+  }, [navOpen]);
 
-        /* Divider */
-        .bd-divider { width:100%; height:1px; background:rgba(255,255,255,0.1); margin-bottom:44px; }
+  const sections = faq ? [...toc, { id: "faq", text: "Frequently asked questions" }] : toc;
+  const activeIndex = Math.max(0, sections.findIndex((s) => s.id === active));
+  const activeTitle = sections[activeIndex]?.text;
+  const ring = 2 * Math.PI * 9;
 
-        /* Body */
-        .bd-body { display:flex; flex-direction:column; }
-        .bd-para {
-          font-size:clamp(15px,1.2vw,17px); line-height:1.9; font-weight:300;
-          color:rgba(255,255,255,1); margin:0 0 28px;
-        }
-        .bd-para:last-child { margin-bottom:0; }
+  return (
+    <div id="top" className="bd-page">
+      <div className="bd-progress" style={{ transform: `scaleX(${progress})` }} aria-hidden="true" />
+      <Navbar />
 
-        /* Related / back strip */
-        .bd-footer-strip {
-          border-top:1px solid rgba(255,255,255,0.1);
-          padding:48px 7vw; text-align:center;
-          background:#050508;
-        }
-        .bd-footer-strip p {
-          font-size:15px; color:rgba(255,255,255,0.8);
-           margin:0 0 20px;
-          letter-spacing:0.08em; t
-        }
-        .bd-back-btn {
-          display:inline-flex; align-items:center; gap:10px;
-          padding:12px 30px;  color:#fff; border:1px solid rgba(256,256,256,1); cursor:pointer;
-          font-size:16px; letter-spacing:0.18em; border-radius:999px;
-          font-weight:500; transition:background 0.25s;
-        }
-        .bd-back-btn:hover { background:#fff; color:#000; }
+      <main data-navbar="dark">
+        {/* ── Header ─────────────────────────────────────────── */}
+        <header className="bd-header bd-wrap">
+          <nav aria-label="Breadcrumb" className="bd-crumbs bd-rise">
+            <Link href="/">Home</Link>
+            <ChevronRight size={15} aria-hidden="true" />
+            <Link href="/blogs">Blog</Link>
+            <ChevronRight size={15} aria-hidden="true" />
+            <span>{post.category}</span>
+          </nav>
 
-        @media (max-width:768px) {
-          .bd-content { padding:40px 6vw 80px; }
-          .bd-hero { height:38vh; }
-        }
-      `}</style>
+          {/* Two columns: title block, then a smaller image beside it */}
+          <div className="bd-head-grid">
+            <div className="bd-head-text">
+              <div className="bd-meta-top bd-rise">
+                <span className="bd-pill">{post.category}</span>
+                <span className="bd-muted">{post.readTime}</span>
+              </div>
+              <h1 className="bd-title bd-rise">{post.title}</h1>
+              <p className="bd-lede bd-rise">{post.excerpt}</p>
 
-      <div className="bd-page">
-        <Navbar />
-
-        {/* Hero image */}
-        <div ref={heroRef} className="bd-hero bd-animate">
-          <img src={post.image} alt={post.title} className="bd-hero-img" fetchPriority="high" />
-          <div className="bd-hero-overlay" />
-        </div>
-
-        {/* Article content */}
-        <div ref={contentRef} className="bd-content" style={{ position: "relative" }}>
-          {/* <div className="bd-grid-bg" /> */}
-          {/* <div className="bd-grain" /> */}
-
-          <div style={{ position: "relative", zIndex: 1 }}>
-            {/* Back */}
-            {/* <button className="bd-back bd-animate" onClick={() => navigate(-1)}>
-              <svg width="14" height="10" viewBox="0 0 14 10" fill="none">
-                <path d="M13 5H1M1 5L5 1M1 5L5 9" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-              Back to journal
-            </button> */}
-
-            {/* Meta */}
-            <div className="bd-meta-row bd-animate">
-              <span className="bd-cat-pill" style={{ "--cat": post.accent }}>{post.category}</span>
-              <span className="bd-date">{post.date}</span>
-              <span className="bd-sep">·</span>
-              <span className="bd-read-time">{post.readTime}</span>
-            </div>
-
-            {/* Title */}
-            <h1 className="bd-title bd-animate !font-extralight">{post.title}</h1>
-
-            {/* Author */}
-            <div className="bd-author-row bd-animate">
-              <div className="bd-author-avatar">{post.author.name.charAt(0)}</div>
-              <div>
-                <p className="bd-author-name">{post.author.name}</p>
-                <p className="bd-author-role">{post.author.role}</p>
+              <div className="bd-byline bd-rise">
+                <div className="bd-author">
+                  <span className="bd-avatar" aria-hidden="true">{initials(post.author.name)}</span>
+                  <div>
+                    <p className="bd-author-name">{post.author.name}</p>
+                    <p className="bd-muted bd-small">
+                      <time dateTime={post.date}>{post.dateLabel}</time> · {post.author.role}
+                    </p>
+                  </div>
+                </div>
+                <ShareButtons post={post} />
               </div>
             </div>
 
-            <div className="bd-divider bd-animate" />
+            <figure className="bd-hero bd-rise">
+              <img src={post.image} alt={post.imageAlt} fetchPriority="high" decoding="async" />
+            </figure>
+          </div>
+        </header>
 
-            {/* Body */}
-            <div className="bd-body bd-animate">
-              {post.content.split("\n\n").map((para, i) => (
-                <p key={i} className="bd-para">{para}</p>
-              ))}
+        {/* ── Article + sidebar ──────────────────────────────── */}
+        <div className="bd-layout bd-wrap">
+          <article ref={articleRef} className="bd-article">
+            {toc.length > 2 && (
+              <nav className={`bd-toc ${tocOpen ? "is-open" : ""}`} aria-label="Table of contents">
+                <button type="button" className="bd-toc-head" onClick={() => setTocOpen((o) => !o)} aria-expanded={tocOpen}>
+                  <span><List size={17} aria-hidden="true" /> In this article</span>
+                  <ChevronDown size={18} className="bd-toc-chev" aria-hidden="true" />
+                </button>
+                <ol className="bd-toc-list">
+                  {sections.map((s, i) => (
+                    <li key={s.id}>
+                      <a href={`#${s.id}`} className={s.id === active ? "is-active" : ""}>
+                        <span className="bd-toc-num">{String(i + 1).padStart(2, "0")}</span>
+                        {s.text}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            )}
+
+            <div className="bd-prose">{children}</div>
+
+            {faq}
+
+            <div className="bd-article-foot">
+              {post.tags?.length > 0 && (
+                <div className="bd-tags">
+                  {post.tags.map((t) => <span key={t} className="bd-tag">#{t}</span>)}
+                </div>
+              )}
+              <ShareButtons post={post} />
+            </div>
+
+            <div className="bd-author-box">
+              <span className="bd-avatar bd-avatar--lg" aria-hidden="true">{initials(post.author.name)}</span>
+              <div>
+                <p className="bd-muted bd-small">Written by</p>
+                <p className="bd-author-box-name">{post.author.name}</p>
+                <p className="bd-author-box-text">
+                  Algon Solutions is a systems and engineering firm in Kochi, Kerala, building hospital management
+                  systems, clinic automation and AI tools for healthcare providers and growing businesses in India,
+                  the UAE and the USA.
+                </p>
+                <Link href="/about-us" className="bd-text-link">About Algon <ArrowUpRight size={14} /></Link>
+              </div>
+            </div>
+          </article>
+
+          <aside className="bd-aside" aria-label="Related articles">
+            <div className="bd-aside-inner">
+              <div className="bd-aside-head">
+                <p>Related articles</p>
+                <Link href="/blogs" className="bd-text-link">View all</Link>
+              </div>
+              <div className="bd-aside-list">
+                {related.map((p, i) => <SidebarCard key={p.slug} post={p} large={i === 0} />)}
+              </div>
+              {post.cta && (
+                <div className="bd-aside-cta">
+                  <p className="bd-aside-cta-title">{post.cta.title}</p>
+                  <Link href={post.cta.href} className="bd-btn bd-btn--light">
+                    Explore <ArrowUpRight size={15} />
+                  </Link>
+                </div>
+              )}
+            </div>
+          </aside>
+        </div>
+
+        {/* ── More in this category ──────────────────────────── */}
+        {more.length > 0 && (
+          <section className="bd-more bd-wrap" aria-labelledby="bd-more-title">
+            <div className="bd-more-head">
+              <h2 id="bd-more-title" className="bd-more-heading">Keep reading</h2>
+              <Link href="/blogs" className="bd-btn bd-btn--outline">All articles <ArrowUpRight size={15} /></Link>
+            </div>
+            <div className="bd-more-grid">
+              {more.map((p) => <MoreCard key={p.slug} post={p} />)}
+            </div>
+          </section>
+        )}
+      </main>
+
+      {/* ── Closing call to action ───────────────────────────── */}
+      {post.cta && (
+        <section data-navbar="light" className="bd-cta">
+          <div className="bd-wrap bd-cta-inner">
+            <h2 className="bd-cta-title">{post.cta.title}</h2>
+            <p className="bd-cta-text">{post.cta.text}</p>
+            <div className="bd-cta-actions">
+              <Link href={post.cta.href} className="bd-btn bd-btn--light">Learn more <ArrowUpRight size={16} /></Link>
+              <Link href="/contact" className="bd-btn bd-btn--ghost">Talk to our team</Link>
             </div>
           </div>
-        </div>
+        </section>
+      )}
 
-        {/* Footer strip */}
-        <div className="bd-footer-strip">
-          <p>Finished reading?</p>
-          <Link className="bd-back-btn" href={"/blogs"}>
-            <svg width="14" height="10" viewBox="0 0 14 10" fill="none">
-              <path d="M13 5H1M1 5L5 1M1 5L5 9" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-            Back to all posts
-          </Link>
+      {/* ── Floating section navigator ───────────────────────── */}
+      {sections.length > 0 && (
+        <div className={`bd-floater ${showNav ? "is-on" : ""}`}>
+          {navOpen && (
+            <ol className="bd-floater-list">
+              {sections.map((s, i) => (
+                <li key={s.id}>
+                  <a href={`#${s.id}`} onClick={() => setNavOpen(false)} className={s.id === active ? "is-active" : ""}>
+                    <span className="bd-toc-num">{String(i + 1).padStart(2, "0")}</span>
+                    {s.text}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          )}
+          <div className="bd-floater-bar">
+            <button type="button" className="bd-floater-main" onClick={() => setNavOpen((o) => !o)} aria-expanded={navOpen}>
+              <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" className="bd-ring">
+                <circle cx="11" cy="11" r="9" className="bd-ring-bg" />
+                <circle cx="11" cy="11" r="9" className="bd-ring-fg" strokeDasharray={ring} strokeDashoffset={ring * (1 - progress)} />
+              </svg>
+              <span className="bd-floater-text">{activeTitle}</span>
+              <ChevronDown size={16} className={`bd-floater-chev ${navOpen ? "is-open" : ""}`} aria-hidden="true" />
+            </button>
+            <a href="#top" className="bd-floater-top" aria-label="Back to top">
+              <ArrowUp size={16} />
+            </a>
+          </div>
         </div>
+      )}
 
-        <Footer />
-      </div>
-    </>
+      <Footer />
+    </div>
   );
 }
