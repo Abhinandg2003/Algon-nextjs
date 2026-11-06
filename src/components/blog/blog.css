@@ -64,7 +64,7 @@
 }
 
 /* ── Header ──────────────────────────────────────────────── */
-.bd-header { padding-top: clamp(104px, 11vw, 140px); }
+.bd-header { padding-top: clamp(100px, 7vw, 110px); }
 .bd-crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 15.5px; color: var(--muted); margin-bottom: 32px; }
 .bd-crumbs a { transition: color 0.2s; }
 .bd-crumbs a:hover { color: var(--ink); }
