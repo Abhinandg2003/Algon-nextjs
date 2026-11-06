@@ -401,8 +401,8 @@ useEffect(() => {
                                 <a href="mailto:support@algonsolutions.com" className="transition hover:text-white">
                                     support@algonsolutions.com
                                 </a>
-                                <a href="tel:+917306060741" className="transition hover:text-white">
-                                    +91 73060 60741
+                                <a href="tel:+919207233587" className="transition hover:text-white">
+                                    +91 92072 33587
                                 </a>
                                 <p className="text-white/55">
                                     Kerala, India / Remote-first delivery

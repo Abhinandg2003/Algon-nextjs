@@ -1,5 +1,5 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, Search, X } from "lucide-react";
 import Navbar from "../components/Navbar";
@@ -10,6 +10,25 @@ import "../components/blog/blog.css";
 // app/blogs/page.jsx, newest first.
 
 const PAGE_SIZE = 12;
+
+// Coming back from a post with the browser's Back button should land where
+// the visitor left: same filter, search and "Load more" count, scrolled to
+// the post they opened. The list state is saved when a card is clicked and
+// restored only on a history (Back/Forward) return to /blogs, so arriving
+// from a normal link still starts fresh.
+const LIST_STATE_KEY = "blogs-list-state";
+let returnedViaHistory = false;
+if (typeof window !== "undefined") {
+  window.addEventListener("popstate", () => { returnedViaHistory = window.location.pathname === "/blogs"; });
+}
+
+function readSavedState() {
+  try {
+    return JSON.parse(sessionStorage.getItem(LIST_STATE_KEY)) || null;
+  } catch {
+    return null;
+  }
+}
 
 // Shortcuts to the posts people search for most (only shown if the post exists)
 const POPULAR_TOPICS = [
@@ -70,9 +89,9 @@ function BlogHero() {
   );
 }
 
-function FeaturedPost({ post }) {
+function FeaturedPost({ post, onOpen }) {
   return (
-    <Link href={`/blogs/${post.slug}`} className="bl-featured">
+    <Link href={`/blogs/${post.slug}`} className="bl-featured" data-slug={post.slug} onClick={() => onOpen(post.slug)}>
       <div className="bl-featured-img">
         <img src={post.image} alt={post.imageAlt} decoding="async" />
       </div>
@@ -96,9 +115,9 @@ function FeaturedPost({ post }) {
   );
 }
 
-function BlogCard({ post }) {
+function BlogCard({ post, onOpen }) {
   return (
-    <Link href={`/blogs/${post.slug}`} className="bl-card">
+    <Link href={`/blogs/${post.slug}`} className="bl-card" data-slug={post.slug} onClick={() => onOpen(post.slug)}>
       <div className="bl-card-img">
         <img src={post.image.replace("w=1600", "w=800")} alt={post.imageAlt} loading="lazy" decoding="async" />
         <span className="bd-pill bd-pill--float">{post.category}</span>
@@ -114,9 +133,32 @@ function BlogCard({ post }) {
 }
 
 export default function BlogsPage({ posts, categories }) {
-  const [active, setActive] = useState("All");
-  const [query, setQuery] = useState("");
-  const [visible, setVisible] = useState(PAGE_SIZE);
+  // Client-side Back navigation remounts this page without hydration, so the
+  // saved state can be read straight into the initial values.
+  const [restored] = useState(() => (returnedViaHistory ? readSavedState() : null));
+  const [active, setActive] = useState(restored?.active ?? "All");
+  const [query, setQuery] = useState(restored?.query ?? "");
+  const [visible, setVisible] = useState(restored?.visible ?? PAGE_SIZE);
+
+  // Scroll back to the post that was opened. Runs a couple of frames late so
+  // it lands after the site-wide scroll-to-top on route change.
+  useEffect(() => {
+    returnedViaHistory = false;
+    if (!restored?.slug) return;
+    let frame = requestAnimationFrame(() => {
+      frame = requestAnimationFrame(() => {
+        const card = document.querySelector(`[data-slug="${restored.slug}"]`);
+        if (card) window.scrollTo({ top: card.getBoundingClientRect().top + window.scrollY - 120, behavior: "instant" });
+      });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [restored]);
+
+  const remember = (slug) => {
+    try {
+      sessionStorage.setItem(LIST_STATE_KEY, JSON.stringify({ active, query, visible, slug }));
+    } catch {}
+  };
 
   const counts = useMemo(() => {
     const c = { All: posts.length };
@@ -185,11 +227,11 @@ export default function BlogsPage({ posts, categories }) {
           ))}
         </div>
 
-        {featured && <FeaturedPost post={featured} />}
+        {featured && <FeaturedPost post={featured} onOpen={remember} />}
 
         {shown.length ? (
           <div className="bl-grid">
-            {shown.map((post) => <BlogCard key={post.slug} post={post} />)}
+            {shown.map((post) => <BlogCard key={post.slug} post={post} onOpen={remember} />)}
           </div>
         ) : (
           <p className="bl-empty">No articles match “{query}”. Try another word or category.</p>

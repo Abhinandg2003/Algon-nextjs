@@ -68,7 +68,7 @@ const ORGANIZATION_JSON_LD = {
   image: absoluteUrl("/og-image.webp"),
   description: DESCRIPTION,
   email: "support@algonsolutions.com",
-  telephone: "+91-7306060741",
+  telephone: "+91-9207233587",
   foundingDate: "2023",
   foundingLocation: { "@type": "Place", name: "Kochi, Kerala, India" },
   address: {

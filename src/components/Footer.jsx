@@ -349,7 +349,7 @@ export default function Footer() {
               >
                 support@algonsolutions.com
               </a>
-              <a href="tel:+917306060741" className="footer-link text-base">
+              <a href="tel:+919207233587" className="footer-link text-base">
                 +91 730 606 0741
               </a>
             </div>
@@ -373,7 +373,7 @@ export default function Footer() {
             <GoMail className="h-7 w-10 text-white/80" />
           </a>
 
-          <a href="tel:+917306060741">
+          <a href="tel:+919207233587">
             <Phone className="h-7 w-10 text-white/80" />
           </a>
         </div>

@@ -685,7 +685,7 @@ function ApplicationForm({ defaultRole, formRef: scrollRef }) {
           {/* Row 2 */}
           <div className="ct-row">
             <Field label="Phone Number">
-              <Input name="phone" type="tel" placeholder="+91 73060 60741" value={form.phone} onChange={set("phone")} />
+              <Input name="phone" type="tel" placeholder="+91 92072 33587" value={form.phone} onChange={set("phone")} />
             </Field>
             <Field label="Role Applying For" required>
               <Select name="role" options={ROLE_OPTIONS} required value={form.role} onChange={set("role")} />

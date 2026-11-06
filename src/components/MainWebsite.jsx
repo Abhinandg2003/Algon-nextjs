@@ -12,6 +12,7 @@ import TestimonialSection from "./Testimonialsection"
 import CTASection from "./CTASection"
 import Loader from "./Loader"
 import SplashScreen from "./splashscreenvideo"
+import LogoPreloader from "./LogoPreloader"
 import ScrollIndicator from "./ui/ScrollIndicator"
 import AlgonHero from "./AlgonHero"
 import { ArrowRight } from "lucide-react"
@@ -21,7 +22,9 @@ import TestimonialCarousel from "./testimonialsectionvideos"
 import { ServicesOverviewMain } from "./Servicesinmain"
 import StickyOverviewPC from "./StickyOverviewPC"
 import MuxVideo from "./MuxVideo"
-import { LOADER_ONLY_MS, PRELOADER_SEEN_KEY, PRELOADER_VIDEO, REVEAL_EASE, REVEAL_MS } from "@/config/preloader"
+import {
+  LOADER_ONLY_MS, LOGO_SLIDE_EASE, LOGO_SLIDE_MS, PRELOADER, PRELOADER_SEEN_KEY, PRELOADER_VIDEO, REVEAL_EASE, REVEAL_MS,
+} from "@/config/preloader"
 import { requestScrollRefresh } from "@/lib/scrollRefresh"
 
 gsap.registerPlugin(ScrollTrigger)
@@ -715,10 +718,11 @@ function ServicesOverviewPC() {
 
 // The site is ALWAYS rendered (so the page HTML — what Google indexes — has
 // the full home page). The preloader is an overlay on top of it, shown once
-// per tab. See src/config/preloader.js for the PRELOADER_VIDEO toggle.
+// per tab. See src/config/preloader.js for the PRELOADER toggle.
 export default function MainWebsite() {
   // "loading"   → overlay up, page locked, hero videos idle
-  // "revealing" → overlay crossfades out over the site; page already usable
+  // "revealing" → overlay crossfades out (or slides up, for "logo") over the
+  //                site; page already usable
   // "site"      → overlay removed
   const [phase, setPhase] = useState("loading")
   const [ready, setReady] = useState(false)        // intro video buffered
@@ -733,7 +737,7 @@ export default function MainWebsite() {
     sessionStorage.setItem(PRELOADER_SEEN_KEY, "true")
     window.dispatchEvent(new Event("site-ready"))
     requestScrollRefresh()
-    const t = setTimeout(() => setPhase("site"), REVEAL_MS)
+    const t = setTimeout(() => setPhase("site"), PRELOADER === "logo" ? LOGO_SLIDE_MS : REVEAL_MS)
     return () => clearTimeout(t)
   }, [phase])
 
@@ -775,9 +779,10 @@ export default function MainWebsite() {
     return () => clearTimeout(t)
   }, [phase, ready])
 
-  // No-video preloader: brief loader, then the crossfade.
+  // "loader" preloader: brief loader, then the crossfade. ("logo" calls
+  // finishSplash itself when its draw animation ends.)
   useEffect(() => {
-    if (PRELOADER_VIDEO || phase !== "loading") return
+    if (PRELOADER !== "loader" || phase !== "loading") return
     const t = setTimeout(finishSplash, LOADER_ONLY_MS)
     return () => clearTimeout(t)
   }, [phase, finishSplash])
@@ -790,18 +795,30 @@ export default function MainWebsite() {
   return (
     <>
       {phase !== "site" && (
-        // The overlay fades (opacity only — GPU-cheap, and it never hides the
-        // site itself, so content stays visible to Google and LCP isn't held).
+        // The overlay fades or slides (opacity/transform only — GPU-cheap, and
+        // it never hides the site itself, so content stays visible to Google
+        // and LCP isn't held).
         <div
           data-splash
           style={{
             position: "fixed", inset: 0, zIndex: 9999999,
-            opacity: revealed ? 0 : 1,
-            transition: `opacity ${REVEAL_MS}ms ${REVEAL_EASE}`,
             pointerEvents: revealed ? "none" : "auto",
+            ...(PRELOADER === "logo"
+              ? {
+                  // One solid screen moving up off the top
+                  transform: revealed ? "translate3d(0, -100%, 0)" : "none",
+                  transition: `transform ${LOGO_SLIDE_MS}ms ${LOGO_SLIDE_EASE}`,
+                  willChange: "transform",
+                }
+              : {
+                  opacity: revealed ? 0 : 1,
+                  transition: `opacity ${REVEAL_MS}ms ${REVEAL_EASE}`,
+                }),
           }}
         >
-          {PRELOADER_VIDEO ? (
+          {PRELOADER === "logo" ? (
+            <LogoPreloader onDone={finishSplash} />
+          ) : PRELOADER_VIDEO ? (
             <>
               <SplashScreen onFinish={finishSplash} onReady={() => setReady(true)} play={ready} />
               {!ready && <Loader />}

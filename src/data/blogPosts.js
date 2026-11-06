@@ -19,6 +19,11 @@ import hmsModules from "./blog/hms-modules"
 import hmsStrategy from "./blog/hms-strategy"
 import clinicAndHealthAi from "./blog/clinic-and-health-ai"
 import engineeringAndAi from "./blog/engineering-and-ai"
+import innovationClinicalAi from "./blog/innovation-clinical-ai"
+import innovationHospitalOps from "./blog/innovation-hospital-ops"
+import innovationDigitalHealth from "./blog/innovation-digital-health"
+import innovationAiAgents from "./blog/innovation-ai-agents"
+import innovationAutomation from "./blog/innovation-automation"
 
 export const BLOG_CATEGORIES = [
   "Hospital Management",
@@ -50,9 +55,17 @@ function normalize(post) {
   }
 }
 
-export const POSTS = [...hmsGuides, ...hmsModules, ...hmsStrategy, ...clinicAndHealthAi, ...engineeringAndAi]
-  .map(normalize)
-  .sort((a, b) => b.date.localeCompare(a.date))
+// Posts are published in batches, and each batch is listed after the ones
+// before it (newest first within a batch), so adding a batch never reshuffles
+// posts that are already live. Add new batches to the end.
+const BATCHES = [
+  [...hmsGuides, ...hmsModules, ...hmsStrategy, ...clinicAndHealthAi, ...engineeringAndAi],
+  [...innovationClinicalAi, ...innovationHospitalOps, ...innovationDigitalHealth, ...innovationAiAgents, ...innovationAutomation],
+]
+
+export const POSTS = BATCHES.flatMap((batch) =>
+  batch.map(normalize).sort((a, b) => b.date.localeCompare(a.date))
+)
 
 // Two posts on one URL would silently hide one of them
 const seen = new Set()
