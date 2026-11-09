@@ -740,7 +740,7 @@ export default function Navbar({ phase }) {
                     type="button"
                     aria-expanded={open}
                     onClick={() => setMobileOpen(open ? null : menu.id)}
-                    className="font-primary flex w-full items-center justify-between px-[8vw] text-left text-[20px] tracking-[0.07em] transition-all duration-300"
+                    className="font-primary flex w-full items-center text-white justify-between px-[8vw] text-left text-[20px] tracking-[0.07em] transition-all duration-300"
                     style={{
                       transitionDelay: menuOpen ? `${i * 60}ms` : "0ms",
                       opacity: menuOpen ? 1 : 0,
