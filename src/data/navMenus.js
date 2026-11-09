@@ -28,6 +28,61 @@ const build = (type, groups) =>
 
 export const NAV_MENUS = [
   {
+    id: "product-engineering",
+    type: "product-engineering",
+    hub: "/product-engineering",
+    image: "/images/menu/product-engineering.webp",
+    label: "Product Engineering",
+    blurb: "Web and SaaS builds, and dedicated engineering teams for a defined project.",
+    groups: build("product-engineering", [
+      {
+        title: "Build and Launch",
+        items: ["MVP Development", "Product Development", "Application Modernization"],
+      },
+      {
+        title: "Teams",
+        items: ["Hire Dedicated Teams", "Managed Engineering Services"],
+      },
+      {
+        title: "Web and SaaS",
+        items: [
+          "Web Application Development",
+          "Frontend Development",
+          "Full Stack Development",
+          "CMS Development",
+        ],
+      },
+      {
+        title: "Tech Stack",
+        navHidden: true, // temporarily hidden from the navbar
+        items: ["React JS", "Node JS", "Next JS", "Python", "TypeScript", "AWS & Cloud"],
+      },
+    ]),
+  },
+  {
+    id: "ai-development",
+    type: "ai-development",
+    hub: "/ai-development",
+    image: "/images/menu/ai-development.webp",
+    label: "AI Development",
+    blurb: "Workflow automation, AI agents, and RAG grounded in your own data.",
+    groups: build("ai-development", [
+      {
+        title: "AI Strategy and Build",
+        items: ["AI Development Services", "Machine Learning"],
+      },
+      {
+        title: "Agents and Automation",
+        items: ["AI Agent Development", "Workflow Automation"],
+      },
+      {
+        title: "LLMs and Knowledge",
+        items: ["LLM Development Services", "RAG Development Services"],
+      },
+    ]),
+  },
+
+  {
     id: "healthcare",
     type: "healthcare",
     hub: "/healthcare", // category landing page, linked as "View all" in the menus
@@ -63,60 +118,7 @@ export const NAV_MENUS = [
       },
     ]),
   },
-  {
-    id: "ai-development",
-    type: "ai-development",
-    hub: "/ai-development",
-    image: "/images/menu/ai-development.webp",
-    label: "AI Development",
-    blurb: "Workflow automation, AI agents, and RAG grounded in your own data.",
-    groups: build("ai-development", [
-      {
-        title: "AI Strategy and Build",
-        items: ["AI Development Services", "Machine Learning"],
-      },
-      {
-        title: "Agents and Automation",
-        items: ["AI Agent Development", "Workflow Automation"],
-      },
-      {
-        title: "LLMs and Knowledge",
-        items: ["LLM Development Services", "RAG Development Services"],
-      },
-    ]),
-  },
-  {
-    id: "product-engineering",
-    type: "product-engineering",
-    hub: "/product-engineering",
-    image: "/images/menu/product-engineering.webp",
-    label: "Product Engineering",
-    blurb: "Web and SaaS builds, and dedicated engineering teams for a defined project.",
-    groups: build("product-engineering", [
-      {
-        title: "Build and Launch",
-        items: ["MVP Development", "Product Development", "Application Modernization"],
-      },
-      {
-        title: "Teams",
-        items: ["Hire Dedicated Teams", "Managed Engineering Services"],
-      },
-      {
-        title: "Web and SaaS",
-        items: [
-          "Web Application Development",
-          "Frontend Development",
-          "Full Stack Development",
-          "CMS Development",
-        ],
-      },
-      {
-        title: "Tech Stack",
-        navHidden: true, // temporarily hidden from the navbar
-        items: ["React JS", "Node JS", "Next JS", "Python", "TypeScript", "AWS & Cloud"],
-      },
-    ]),
-  },
+  
   {
     id: "company",
     type: "company",
