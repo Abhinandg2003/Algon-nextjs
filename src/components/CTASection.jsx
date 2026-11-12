@@ -8,7 +8,7 @@
  */
 
 import Lottie from "@/components/LottieClient";
-import animationData from "@/assets/Neon.json"
+import animationData from "@/assets/Neon.json";
 import Link from "next/link";
 
 export default function CTASection() {
@@ -241,7 +241,15 @@ export default function CTASection() {
         .cta-email:hover { color: rgba(0,0,0,1); }
 
         @media (max-width: 768px) {
-          .cta-section { padding: 10px 0vw 10px; height:auto; justify-content:flex-start; }
+          .cta-section { padding: 10px 0vw 10px; height:auto; justify-content:flex-start; background:#050508; }
+          .cta-headline {
+          
+          font-size:      clamp(50px, 7.5vw, 100px);
+          line-height:    0.92;
+          letter-spacing: -0.04em;
+          color:          #fff;
+          margin:         0 0 0;
+        }
           .cta-bottom  { display: none; flex-direction: column; align-items: flex-start; gap: 28px; }
           .cta-orb-1   { width: 90vw; height: 90vw; right: -20%; bottom: -20%; }
           .cta-orb-2   { width: 60vw; height: 60vw; }
@@ -252,35 +260,40 @@ export default function CTASection() {
         }
       `}</style>
 
-      <section data-navbar="dark" className="cta-section">
-
+      <section  className="cta-section ">
         {/* Blue gradient orbs */}
         <div className="cta-orb-1" aria-hidden="true" />
         <div className="cta-orb-2" aria-hidden="true" />
         <div className="cta-orb-3" aria-hidden="true" />
 
         <div className="cta-inner  ">
-
-
           {/* Ruler */}
           <div className="" />
           <div className="grid grid-cols-1 md:grid-cols-2  items-center">
-
             <div className="cta-inner">
-
               {/* Headline */}
               <h2 className="cta-headline font-light robotofont">
-                <span className="font-display font-normal" style={{ display: "block",  }}>Have an idea?</span>
-                <span className="font-display font-normal" style={{ display: "block" }}>Let's make it</span>
-                <span style={{
-                  
-            }} className="font-display font-normal">
-              real
-            </span>
+                <span
+                  className="font-display font-normal"
+                  style={{ display: "block" }}
+                >
+                  Have an idea?
+                </span>
+                <span
+                  className="font-display font-normal"
+                  style={{ display: "block" }}
+                >
+                  Let's make it
+                </span>
+                <span style={{}} className="font-display font-normal">
+                  real
+                </span>
               </h2>
-              <Link href="/contact" className="cta-btn mt-10 rounded-full border border-[#050508] px-8 py-3 hover:bg-[#050508] hover:text-[#fcfcf7] transition-all duration-300">
+              <Link
+                href="/contact"
+                className="cta-btn mt-10 rounded-full !border !border-[#fcfcf7] md:!border-[#050508] px-8 py-3 hover:bg-[#fcfcf7] md:hover:bg-[#050508] hover:!text-[#050508] md:hover:!text-[#fcfcf7] !text-[#fcfcf7] md:!text-[#050508] transition-all duration-300"
+              >
                 <span className="cta-btn-text">Start a project</span>
-                
               </Link>
             </div>
             <div className=" justify-center hidden md:flex items-center">
@@ -289,16 +302,8 @@ export default function CTASection() {
               </div>
             </div>
           </div>
-
-          
         </div>
-
-
-
-
-
-
       </section>
     </>
-  )
+  );
 }
