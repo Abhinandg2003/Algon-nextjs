@@ -24,6 +24,11 @@ import innovationHospitalOps from "./blog/innovation-hospital-ops"
 import innovationDigitalHealth from "./blog/innovation-digital-health"
 import innovationAiAgents from "./blog/innovation-ai-agents"
 import innovationAutomation from "./blog/innovation-automation"
+import demandHealthcareSoftware from "./blog/demand-healthcare-software"
+import demandHealthcareAiAndApps from "./blog/demand-healthcare-ai-and-apps"
+import demandAiFundamentals from "./blog/demand-ai-fundamentals"
+import demandAiServices from "./blog/demand-ai-services"
+import demandProductDevelopment from "./blog/demand-product-development"
 
 export const BLOG_CATEGORIES = [
   "Hospital Management",
@@ -61,6 +66,7 @@ function normalize(post) {
 const BATCHES = [
   [...hmsGuides, ...hmsModules, ...hmsStrategy, ...clinicAndHealthAi, ...engineeringAndAi],
   [...innovationClinicalAi, ...innovationHospitalOps, ...innovationDigitalHealth, ...innovationAiAgents, ...innovationAutomation],
+  [...demandHealthcareSoftware, ...demandHealthcareAiAndApps, ...demandAiFundamentals, ...demandAiServices, ...demandProductDevelopment],
 ]
 
 export const POSTS = BATCHES.flatMap((batch) =>

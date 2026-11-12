@@ -149,9 +149,13 @@ export default function BlogDetailPage({ post, toc, related, more, faq, children
   const ring = 2 * Math.PI * 9;
 
   return (
+    <>
+    {/* Navbar and Footer sit outside .bd-page (dark text) in a white-text
+        wrapper, like every other page: text in their dark panels that doesn't
+        set its own colour inherits white, not the blog's ink colour */}
+    <div className="text-white"><Navbar /></div>
     <div id="top" className="bd-page">
       <div className="bd-progress" style={{ transform: `scaleX(${progress})` }} aria-hidden="true" />
-      <Navbar />
 
       <main data-navbar="dark">
         {/* ── Header ─────────────────────────────────────────── */}
@@ -324,7 +328,8 @@ export default function BlogDetailPage({ post, toc, related, more, faq, children
         </div>
       )}
 
-      <Footer />
     </div>
+    <div className="text-white"><Footer /></div>
+    </>
   );
 }

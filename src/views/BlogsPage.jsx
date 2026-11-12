@@ -182,8 +182,12 @@ export default function BlogsPage({ posts, categories }) {
   const topics = POPULAR_TOPICS.filter(([, slug]) => posts.some((p) => p.slug === slug));
 
   return (
+    <>
+    {/* Navbar and Footer sit outside .bl-page (dark text) in a white-text
+        wrapper, like every other page: text in their dark panels that doesn't
+        set its own colour inherits white, not the blog's ink colour */}
+    <div className="text-white"><Navbar /></div>
     <div className="bl-page">
-      <Navbar />
       <BlogHero />
 
       <main id="bl-insights" data-navbar="dark" className="bl-main bd-wrap">
@@ -258,7 +262,8 @@ export default function BlogsPage({ posts, categories }) {
         )}
       </main>
 
-      <Footer />
     </div>
+    <div className="text-white"><Footer /></div>
+    </>
   );
 }
