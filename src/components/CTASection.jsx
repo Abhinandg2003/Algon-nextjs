@@ -241,7 +241,7 @@ export default function CTASection() {
         .cta-email:hover { color: rgba(0,0,0,1); }
 
         @media (max-width: 768px) {
-          .cta-section { padding: 10px 0vw 10px; height:auto; justify-content:flex-start; background:#050508; }
+          .cta-section { padding: 50px 5vw 50px; height:auto; justify-content:flex-start; background:#050508; }
           .cta-headline {
           
           font-size:      clamp(50px, 7.5vw, 100px);
