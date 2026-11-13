@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useLayoutEffect, useRef, useState, Suspense, useMemo } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import { useGLTF, Environment, useAnimations, OrbitControls, Bounds, Center } from "@react-three/drei";
+import { useGLTF, Environment, useAnimations, Bounds, Center } from "@react-three/drei";
 import { EffectComposer, Bloom } from "@react-three/postprocessing";
 import * as THREE from "three";
 import { lazy } from "react";
@@ -308,45 +308,100 @@ function PuzzleCube() {
   );
 }
 
-// Grab-and-drag rotation. On touch screens only sideways drags rotate, so
-// swiping up/down still scrolls the page.
-function CubeControls() {
-  const ref = useRef();
-  const [touch, setTouch] = useState(false);
+// Grab-and-drag rotation. The camera never moves: the cube itself turns about
+// its own centre (<Center> puts that at the origin, where this group sits), so
+// the anchor can't drift whatever the camera fit does.
+//   Mouse: grab and turn. The cube turns in the direction of the drag, about
+//          the screen's axes (sideways = spin, up/down = tip), from any angle.
+//   Touch: sideways drags only spin it about its vertical axis, so swiping
+//          up/down still scrolls the page.
+// Idle: a slow spin about the vertical axis. Releasing a drag keeps a little
+// momentum that eases out.
+const CUBE_DRAG_SPEED = 0.8; // 1 = a full turn for a drag the height of the canvas
+const CUBE_INERTIA = 0.92; // per-frame momentum kept after letting go (0 = none)
+
+function CubeRotator({ children }) {
+  const group = useRef();
+  const { gl, camera } = useThree();
+  const drag = useRef({ active: false, x: 0, y: 0, vx: 0, vy: 0 });
+  const touch = useRef(false);
+  const tmp = useMemo(
+    () => ({ q: new THREE.Quaternion(), up: new THREE.Vector3(), right: new THREE.Vector3() }),
+    []
+  );
+
+  // Turn by a drag of (dx, dy) radians: about the screen's up and right axes
+  // (mouse), or only about the vertical axis (touch).
+  const turn = (dx, dy) => {
+    const g = group.current;
+    if (!g) return;
+    if (touch.current) {
+      tmp.q.setFromAxisAngle(THREE.Object3D.DEFAULT_UP, dx);
+      g.quaternion.premultiply(tmp.q);
+      return;
+    }
+    tmp.up.setFromMatrixColumn(camera.matrixWorld, 1).normalize();
+    tmp.right.setFromMatrixColumn(camera.matrixWorld, 0).normalize();
+    tmp.q.setFromAxisAngle(tmp.up, dx);
+    g.quaternion.premultiply(tmp.q);
+    tmp.q.setFromAxisAngle(tmp.right, dy);
+    g.quaternion.premultiply(tmp.q);
+  };
 
   useEffect(() => {
-    setTouch(window.matchMedia("(pointer: coarse)").matches);
-  }, []);
+    // Cursor and touch-action are set in CSS on the canvas wrapper (SolHeroCube)
+    const el = gl.domElement;
+    const d = drag.current;
+    touch.current = window.matchMedia("(pointer: coarse)").matches;
 
-  useEffect(() => {
-    const el = ref.current?.domElement;
-    if (!el) return;
-    el.style.touchAction = touch ? "pan-y" : "none";
-    el.style.cursor = "grab";
-    const down = () => (el.style.cursor = "grabbing");
-    const up = () => (el.style.cursor = "grab");
+    const down = (e) => {
+      d.active = true;
+      d.x = e.clientX;
+      d.y = e.clientY;
+      d.vx = d.vy = 0;
+    };
+    const move = (e) => {
+      if (!d.active) return;
+      const scale = (2 * Math.PI * CUBE_DRAG_SPEED) / el.clientHeight;
+      d.vx = (e.clientX - d.x) * scale;
+      d.vy = (e.clientY - d.y) * scale;
+      d.x = e.clientX;
+      d.y = e.clientY;
+      turn(d.vx, d.vy);
+    };
+    const up = () => {
+      d.active = false;
+    };
+
     el.addEventListener("pointerdown", down);
+    window.addEventListener("pointermove", move);
     window.addEventListener("pointerup", up);
+    window.addEventListener("pointercancel", up); // touch handed over to page scroll
     return () => {
       el.removeEventListener("pointerdown", down);
+      window.removeEventListener("pointermove", move);
       window.removeEventListener("pointerup", up);
+      window.removeEventListener("pointercancel", up);
     };
-  }, [touch]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [gl]);
 
-  return (
-    <OrbitControls
-      ref={ref}
-      makeDefault
-      enableZoom={false}
-      enablePan={false}
-      enableDamping
-      dampingFactor={0.08}
-      rotateSpeed={0.8}
-      autoRotate={CUBE_AUTO_ROTATE > 0}
-      autoRotateSpeed={CUBE_AUTO_ROTATE}
-      {...(touch ? { minPolarAngle: Math.PI / 2.6, maxPolarAngle: Math.PI / 2.6 } : {})}
-    />
-  );
+  useFrame((_, dt) => {
+    const d = drag.current;
+    if (d.active) return;
+    // momentum after release, then the idle spin
+    if (Math.abs(d.vx) + Math.abs(d.vy) > 1e-5) {
+      d.vx *= CUBE_INERTIA;
+      d.vy *= CUBE_INERTIA;
+      turn(d.vx, d.vy);
+    }
+    if (CUBE_AUTO_ROTATE > 0) {
+      tmp.q.setFromAxisAngle(THREE.Object3D.DEFAULT_UP, ((2 * Math.PI) / 60) * CUBE_AUTO_ROTATE * Math.min(dt, 0.1));
+      group.current?.quaternion.premultiply(tmp.q);
+    }
+  });
+
+  return <group ref={group}>{children}</group>;
 }
 
 // ── OPT: preload removed from module level (was firing immediately on
@@ -912,7 +967,7 @@ function SolHeroCube() {
           rule in index.css, so the canvas stays inside this section */}
       <div
         ref={wrapRef}
-        className="absolute inset-0 overflow-hidden [&_canvas]:!relative [&_canvas]:!inset-auto [&_canvas]:!z-auto"
+        className="absolute inset-0 overflow-hidden [&_canvas]:!relative [&_canvas]:!inset-auto [&_canvas]:!z-auto [&_canvas]:cursor-grab [&_canvas:active]:cursor-grabbing [&_canvas]:[touch-action:none] [@media(pointer:coarse)]:[&_canvas]:[touch-action:pan-y]"
       >
         {mounted && (
           <Canvas
@@ -940,12 +995,13 @@ function SolHeroCube() {
                 observe
                 margin={(isMobile ? CUBE_MARGIN_MOBILE : CUBE_MARGIN) * ((ROW1_VH + ROW2_VH) / ROW2_VH)}
               >
-                <Center>
-                  <PuzzleCube />
-                </Center>
+                <CubeRotator>
+                  <Center>
+                    <PuzzleCube />
+                  </Center>
+                </CubeRotator>
               </Bounds>
             </Suspense>
-            <CubeControls />
             <ShiftView lift={isMobile ? CUBE_LIFT_MOBILE : 0} />
           </Canvas>
         )}
