@@ -524,6 +524,10 @@ function StorySection() {
 /* ─────────────────────────────────────────────────────────────────────────────
    3. VISION & MISSION — word-by-word scrub opacity
 ──────────────────────────────────────────────────────────────────────────── */
+// Opacity of Vision / Mission / Purpose text when it's out of focus: before
+// it scrolls in, and again after it has scrolled past.
+const VM_DIM = 0.03;
+
 function VisionMission() {
   const sectionRef = useRef();
   const vRef = useRef();
@@ -593,7 +597,7 @@ function VisionMission() {
           .map((w) => `<span class="ab-sw">${w} </span>`)
           .join("");
         const spans = el.querySelectorAll(".ab-sw");
-        gsap.set(spans, { opacity: 0.1 });
+        gsap.set(spans, { opacity: VM_DIM });
         gsap.to(spans, {
           opacity: 1,
           stagger: { each: 0.04 },
@@ -607,9 +611,42 @@ function VisionMission() {
         });
       };
 
+      // Headings (Vision / Mission / Purpose): same scroll-linked fade as the
+      // paragraphs, but it runs first and finishes just as its paragraph's
+      // words start ("top 75%" of the paragraph, ~60px below the heading).
+      sectionRef.current?.querySelectorAll(".ab-vm-heading").forEach((el) => {
+        gsap.fromTo(
+          el,
+          { opacity: VM_DIM },
+          {
+            opacity: 1,
+            ease: "none",
+            scrollTrigger: { trigger: el, start: "top 85%", end: "top 70%", scrub: 1 },
+          }
+        );
+      });
+
       scrubWords(vEl, "top 75%");
       scrubWords(mEl, "top 75%");
       scrubWords(pEl, "top 75%");
+
+      // Out of focus again: once a block (heading + paragraph) has been read
+      // and moves up past the middle of the screen, it eases back down to the
+      // same low opacity it started from, and is fully dim while still well on
+      // screen (bottom edge at 30%), so the fade is clearly visible. Fades the block as a whole, so the
+      // heading and words dim together; reverses when scrolling back up.
+      sectionRef.current?.querySelectorAll(".ab-vm-block").forEach((block) => {
+        gsap.fromTo(
+          block,
+          { opacity: 1 },
+          {
+            opacity: VM_DIM,
+            ease: "none",
+            immediateRender: false,
+            scrollTrigger: { trigger: block, start: "bottom 50%", end: "bottom 30%", scrub: 1 },
+          }
+        );
+      });
 
       // Label reveals
       const labels = sectionRef.current?.querySelectorAll(".ab-vm-label");
@@ -641,7 +678,7 @@ function VisionMission() {
                 color: "#fcfcf7",
                 fontWeight: "500",
               }}
-              className="block text-3xl md:text-4xl text-center lg:text-4xl mb-5 font-extralight uppercase"
+              className="block text-3xl md:text-4xl text-center lg:text-4xl mb-5 font-extralight uppercase ab-vm-heading"
             >
               Vision
             </span>
@@ -668,7 +705,7 @@ function VisionMission() {
                 color: "#fcfcf7",
                 fontWeight: "400",
               }}
-              className="block text-3xl md:text-4xl text-center lg:text-4xl mb-5 font-extralight uppercase"
+              className="block text-3xl md:text-4xl text-center lg:text-4xl mb-5 font-extralight uppercase ab-vm-heading"
             >
               Mission
             </span>
@@ -699,7 +736,7 @@ function VisionMission() {
                 color: "#fcfcf7",
                 fontWeight: "400",
               }}
-              className="block text-3xl md:text-4xl lg:text-4xl text-center mb-5 font-extralight uppercase"
+              className="block text-3xl md:text-4xl lg:text-4xl text-center mb-5 font-extralight uppercase ab-vm-heading"
             >
               Purpose
             </span>
