@@ -34,7 +34,7 @@ import ValuesSectionAbout from "../components/ValuesSectionAbout";
 import CTASectionAbt from "../components/CTASectionAbt";
 import ScrollIndicator from "../components/ui/ScrollIndicator";
 import FAQ_Sectionlight from "../components/ui/FAQLight";
-import { AboutHeroMinimal, AboutMedia } from "../components/about/AboutIntro";
+import { AboutHeroVideo } from "../components/about/AboutIntro";
 import CTASection from "@/components/CTASection";
 import TestimonialCarousel from "@/components/testimonialsectionvideos";
 
@@ -444,7 +444,8 @@ function StorySection() {
   }, []);
 
   return (
-    <div ref={wrapRef} className="ab-story-wrap" data-navbar="light">
+    // id: target of the hero's "Our journey" button
+    <div ref={wrapRef} id="our-journey" className="ab-story-wrap" data-navbar="light">
       <div ref={stickyRef} className="ab-story-sticky">
         {/* <div className="ab-grid-bg" />
         <div className="ab-grain" /> */}
@@ -2198,9 +2199,9 @@ color: rgba(255,255,255,01);
 
       <div style={{ background: "#050508", color: "#fff", minHeight: "100vh" }}>
         <Navbar />
-        {/* <AboutHero /> — replaced by the minimal hero + media band below */}
-        <AboutHeroMinimal />
-        <AboutMedia />
+        {/* Full-screen video hero. Previous versions (kept in AboutIntro.jsx):
+            <AboutHeroMinimal /> + <AboutMedia />, and before that <AboutHero /> */}
+        <AboutHeroVideo />
         {/* <Marquee/> */}
         <ScrollIndicator />
         <StorySection />

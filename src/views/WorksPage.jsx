@@ -685,8 +685,10 @@ function FeaturedReel() {
     const ctx = gsap.context(() => {
       const total = FEATURED.length;
 
-      // Set all hidden
+      // Set all hidden, except the first project: it's already showing when
+      // the section scrolls in from the hero (its dot is active from the start)
       projRefs.current.forEach((r, i) => {
+        if (i === 0) return;
         const all = [
           r.num.current,
           r.cat.current,
@@ -724,47 +726,49 @@ function FeaturedReel() {
         const o = (i + 0.85) / total;
         const oe = (i + 1) / total;
 
-        // IN
-        tl.to(
-          r.wrap.current,
-          { autoAlpha: 1, duration: 0.06, ease: "power2.out" },
-          s,
-        );
-        tl.to(
-          r.canvas.current,
-          { autoAlpha: 1, scale: 1, duration: 0.1, ease: "expo.out" },
-          s + 0.01,
-        );
-        tl.to(
-          r.num.current,
-          { autoAlpha: 1, y: 0, duration: 0.07, ease: "power3.out" },
-          s + 0.03,
-        );
-        tl.to(
-          r.cat.current,
-          { autoAlpha: 1, y: 0, duration: 0.06, ease: "power3.out" },
-          s + 0.05,
-        );
-        tl.to(
-          r.title.current,
-          { autoAlpha: 1, y: 0, duration: 0.08, ease: "power4.out" },
-          s + 0.06,
-        );
-        tl.to(
-          r.desc.current,
-          { autoAlpha: 1, y: 0, duration: 0.07, ease: "power3.out" },
-          s + 0.1,
-        );
-        tl.to(
-          r.tags.current,
-          { autoAlpha: 1, y: 0, duration: 0.06, ease: "power3.out" },
-          s + 0.13,
-        );
-        tl.to(
-          r.stat.current,
-          { autoAlpha: 1, scale: 1, duration: 0.08, ease: "back.out(1.4)" },
-          s + 0.15,
-        );
+        // IN (the first project starts visible, so it has no entrance)
+        if (i > 0) {
+          tl.to(
+            r.wrap.current,
+            { autoAlpha: 1, duration: 0.06, ease: "power2.out" },
+            s,
+          );
+          tl.to(
+            r.canvas.current,
+            { autoAlpha: 1, scale: 1, duration: 0.1, ease: "expo.out" },
+            s + 0.01,
+          );
+          tl.to(
+            r.num.current,
+            { autoAlpha: 1, y: 0, duration: 0.07, ease: "power3.out" },
+            s + 0.03,
+          );
+          tl.to(
+            r.cat.current,
+            { autoAlpha: 1, y: 0, duration: 0.06, ease: "power3.out" },
+            s + 0.05,
+          );
+          tl.to(
+            r.title.current,
+            { autoAlpha: 1, y: 0, duration: 0.08, ease: "power4.out" },
+            s + 0.06,
+          );
+          tl.to(
+            r.desc.current,
+            { autoAlpha: 1, y: 0, duration: 0.07, ease: "power3.out" },
+            s + 0.1,
+          );
+          tl.to(
+            r.tags.current,
+            { autoAlpha: 1, y: 0, duration: 0.06, ease: "power3.out" },
+            s + 0.13,
+          );
+          tl.to(
+            r.stat.current,
+            { autoAlpha: 1, scale: 1, duration: 0.08, ease: "back.out(1.4)" },
+            s + 0.15,
+          );
+        }
 
         if (i < total - 1) {
           // OUT (not last)
@@ -792,7 +796,8 @@ function FeaturedReel() {
           tl.to(r.wrap.current, { autoAlpha: 0, duration: 0.04 }, oe - 0.01);
         }
 
-        // Reset y for next in
+        // Reset y for next in (not the first: it starts in place)
+        if (i === 0) return;
         const nextItems = [
           r.num.current,
           r.cat.current,
@@ -850,14 +855,14 @@ function FeaturedReel() {
 
               {/* Left: text */}
               <div className="pf-panel-left">
-                <div
+                {/* <div
                   ref={(el) => {
                     r.num.current = el;
                   }}
                   className="pf-panel-num "
                 >
                   {proj.num}
-                </div>
+                </div> */}
                 {/* <div
                   ref={(el) => {
                     r.cat.current = el;

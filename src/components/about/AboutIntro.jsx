@@ -1,5 +1,6 @@
 "use client"
 import { useEffect, useRef, useState } from "react"
+import Link from "next/link"
 import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import MuxVideo, { muxPoster } from "../MuxVideo"
@@ -108,6 +109,218 @@ function SwapWord({ word }) {
         <img src={SWAP_IMAGE} alt="" draggable={false} className="h-full w-full object-cover" />
       </span>
     </span>
+  )
+}
+
+// Hero word that twists into the next word, letter by letter. Each letter is a
+// box rolling up 90°: the old letter tips up and away while the new one comes
+// up from underneath, each letter a little after the one before, so mid-turn
+// the word reads like a band twisting along its length.
+// All words must have the same number of letters (one box per letter).
+const FLIP_WORDS = ["thoughtful", "purposeful", "meaningful"]
+const FLIP_HOLD_MS = 2600 // time each word stays before twisting
+const FLIP_MS = 900 // one letter's turn
+const FLIP_STAGGER_MS = 65 // delay between neighbouring letters
+const FLIP_EASE = "cubic-bezier(0.65, 0, 0.35, 1)"
+const FLIP_DEPTH = "0.54em" // half the line height: the box's depth
+const FLIP_PERSPECTIVE = "2.6em" // smaller = stronger warp
+const FLIP_SLOT_EXTRA = "0.15em" // spare room in the word's fixed slot, beyond the widest word
+
+function FlipWord({ words = FLIP_WORDS }) {
+  const ref = useRef(null)
+  const [index, setIndex] = useState(0)
+  const [flipping, setFlipping] = useState(false)
+  const [snap, setSnap] = useState(false) // one frame with no transitions while the faces swap
+  const [widths, setWidths] = useState(null) // px per letter, per word
+  const [motion, setMotion] = useState(false)
+  const len = words[0].length
+
+  useEffect(() => {
+    const mq = window.matchMedia("(prefers-reduced-motion: no-preference)")
+    const update = () => setMotion(mq.matches)
+    update()
+    mq.addEventListener("change", update)
+    return () => mq.removeEventListener("change", update)
+  }, [])
+
+  // Each letter's width in the heading's font (again when the size changes or
+  // the web font loads), so every slot can ease to the next letter's width
+  useEffect(() => {
+    const el = ref.current
+    const ctx = document.createElement("canvas").getContext("2d")
+    const measure = () => {
+      const cs = getComputedStyle(el)
+      ctx.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+      const spacing = parseFloat(cs.letterSpacing) || 0
+      setWidths(words.map((w) => [...w].map((c) => ctx.measureText(c).width + spacing)))
+    }
+    measure()
+    document.fonts?.ready.then(measure)
+    const ro = new ResizeObserver(measure)
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [words])
+
+  // hold → twist → swap faces (no transition) → hold …
+  useEffect(() => {
+    if (!motion) return
+    const t = flipping
+      ? setTimeout(() => {
+          setSnap(true)
+          setFlipping(false)
+          setIndex((i) => (i + 1) % words.length)
+        }, FLIP_MS + FLIP_STAGGER_MS * (len - 1))
+      : setTimeout(() => setFlipping(true), FLIP_HOLD_MS)
+    return () => clearTimeout(t)
+  }, [flipping, motion, words.length, len])
+
+  useEffect(() => {
+    if (!snap) return
+    let r = requestAnimationFrame(() => (r = requestAnimationFrame(() => setSnap(false))))
+    return () => cancelAnimationFrame(r)
+  }, [snap])
+
+  const next = (index + 1) % words.length
+  const cur = words[index]
+  // Fixed slot as wide as the widest word (+ a little): the word twists and
+  // changes width inside it, centred, so the words around it never move
+  const slot = widths ? Math.max(...widths.map((w) => w.reduce((a, b) => a + b, 0))) : null
+
+  return (
+    <span
+      ref={ref}
+      className="relative inline-block whitespace-nowrap text-center"
+      style={{ width: slot ? `calc(${slot}px + ${FLIP_SLOT_EXTRA})` : undefined }}
+    >
+      {/* The heading's real text stays the first word; the letters below are
+          drawn with CSS (data-ch), so crawlers and screen readers never see
+          a jumble of every word's letters */}
+      <span className="sr-only">{words[0]}</span>
+      <span aria-hidden="true">
+        {[...cur].map((ch, i) => {
+          const t = snap ? "none" : `${FLIP_MS}ms ${FLIP_EASE} ${i * FLIP_STAGGER_MS}ms`
+          return (
+            <span
+              key={i}
+              className="ab-flip-slot"
+              data-ch={ch}
+              style={{
+                width: widths ? widths[flipping ? next : index][i] : undefined,
+                transition: snap ? "none" : `width ${t}`,
+                perspective: FLIP_PERSPECTIVE,
+              }}
+            >
+              <span
+                className="ab-flip-box"
+                style={{
+                  transform: `translateZ(-${FLIP_DEPTH}) rotateX(${flipping ? 90 : 0}deg)`,
+                  transition: snap ? "none" : `transform ${t}`,
+                }}
+              >
+                <span className="ab-flip-face" data-ch={ch} style={{ transform: `translateZ(${FLIP_DEPTH})` }} />
+                <span
+                  className="ab-flip-face"
+                  data-ch={words[next][i]}
+                  style={{ transform: `rotateX(-90deg) translateZ(${FLIP_DEPTH})` }}
+                />
+              </span>
+            </span>
+          )
+        })}
+      </span>
+    </span>
+  )
+}
+
+// Full-screen video hero (100vh × 100vw): the "about" video from Mux, a dark
+// overlay for readability, and the heading + two CTAs centred at the bottom.
+// "Our journey" smooth-scrolls (SmoothAnchors) to the Story timeline, which
+// carries id="our-journey" in AboutPage.
+// Replaces AboutHeroMinimal + AboutMedia (both kept below, unused).
+export function AboutHeroVideo() {
+  const videoRef = useRef(null)
+  // null until mounted, so nothing downloads before we know which version to use
+  const [isMobile, setIsMobile] = useState(null)
+
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 767px)")
+    const update = () => setIsMobile(mq.matches)
+    update()
+    mq.addEventListener("change", update)
+    return () => mq.removeEventListener("change", update)
+  }, [])
+
+  // Muted from code too: React leaves `muted` out of the server HTML, and the
+  // browser would block autoplay without it. MuxVideo starts playback itself.
+  useEffect(() => {
+    const v = videoRef.current
+    if (v) v.muted = true
+  }, [])
+
+  const id = isMobile === null ? null : isMobile ? MEDIA_MUX.mobile : MEDIA_MUX.desktop
+
+  return (
+    <section data-navbar="light" className="relative h-[100svh] w-full overflow-hidden bg-[#050508] text-white">
+      <MuxVideo
+        ref={videoRef}
+        playbackId={id}
+        fallbackSrc={MEDIA_VIDEO.mp4}
+        poster={id ? muxPoster(id) : undefined}
+        className="absolute inset-0 h-full w-full object-cover"
+        autoPlay
+        muted
+        loop
+        playsInline
+        disablePictureInPicture
+        disableRemotePlayback
+        aria-hidden="true"
+      />
+
+      {/* Overlay: an even tint, plus a gradient that's darkest behind the text */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[#050508]/35" />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,rgba(5,5,8,0.9)_0%,rgba(5,5,8,0.55)_35%,rgba(5,5,8,0)_70%)]"
+      />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-[linear-gradient(to_bottom,rgba(5,5,8,0.6),transparent)]" />
+
+      {/* Heading + CTAs, centred at the bottom */}
+      <div className="ab-hero-rise relative z-10 flex h-full flex-col items-center justify-end px-[5vw] pb-[7svh] text-start md:text-center md:pb-[7vh]">
+        <h1 className="max-w-[1240px] text-[clamp(28px,3.9vw,60px)] font-extralight leading-[1.08] tracking-[-0.02em]">
+          {/* Phones: "thoughtful" gets its own line, so its width change never re-wraps the text */}
+          We build
+           <FlipWord />
+          <br className="md:hidden" /> systems, <br className="hidden md:block" /> refining every detail for people who use them.
+        </h1>
+        <div className="mt-10 flex md:flex-wrap flex-col md:items-center justify-start w-full items-start md:flex-row  md:justify-center gap-3 z-999">
+          <a
+            href="#our-journey"
+            className="rounded-full border border-white bg-white px-7 z-999 py-3 text-[15px] font-medium text-[#050508] transition-colors duration-[400ms] ease-out hover:bg-transparent hover:text-white"
+          >
+            Our journey
+          </a>
+          <Link
+            href="/services"
+            className="rounded-full border border-white bg-transparent px-7 py-3 text-[15px] font-medium text-white transition-colors duration-[400ms] ease-out hover:bg-white hover:text-[#050508]"
+          >
+            Our services
+          </Link>
+        </div>
+      </div>
+
+      <style>{`
+        @keyframes ab-hero-rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+        .ab-hero-rise > * { animation: ab-hero-rise 1s cubic-bezier(0.16, 1, 0.3, 1) both; }
+        .ab-hero-rise > *:nth-child(2) { animation-delay: 0.15s; }
+        @media (prefers-reduced-motion: reduce) { .ab-hero-rise > * { animation: none; } }
+        /* FlipWord: kept out of the <h1> so its text stays just the heading */
+        .ab-flip-slot { position: relative; display: inline-block; text-align: center; }
+        .ab-flip-slot::after { content: attr(data-ch); visibility: hidden; } /* keeps the baseline and height */
+        .ab-flip-box { position: absolute; inset: 0; transform-style: preserve-3d; }
+        .ab-flip-face { position: absolute; inset: 0; backface-visibility: hidden; }
+        .ab-flip-face::before { content: attr(data-ch); }
+      `}</style>
+    </section>
   )
 }
 
