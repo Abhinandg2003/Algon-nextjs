@@ -20,7 +20,7 @@ export default function sitemap() {
       url: `${SITE_URL}/${path}`,
       lastModified,
     })),
-    // Posts carry their own publish date
-    ...POSTS.map((p) => ({ url: `${SITE_URL}/blogs/${p.slug}`, lastModified: new Date(p.date) })),
+    // Posts carry their own date: the last substantial update, else the publish date
+    ...POSTS.map((p) => ({ url: `${SITE_URL}/blogs/${p.slug}`, lastModified: new Date(p.updated || p.date) })),
   ]
 }

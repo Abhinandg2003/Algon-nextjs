@@ -4,22 +4,11 @@ const posts = [
     slug: "model-context-protocol-mcp-for-business",
     title: "Model Context Protocol (MCP): What It Is and How Businesses Use It",
     metaTitle: "Model Context Protocol (MCP) for Business: A Guide",
-    description:
-      "What the Model Context Protocol (MCP) is, what changed in the 2026 spec, how businesses connect AI agents to real systems, and the security risks to plan for.",
-    excerpt:
-      "MCP has become the standard way to plug AI agents into business systems. Here is how it works, what changed in 2026, and how to use it without opening new security holes.",
+    description: "What the Model Context Protocol (MCP) is, what changed in the 2026 spec, how businesses connect AI agents to real systems, and the security risks to plan for.",
+    excerpt: "MCP has become the standard way to plug AI agents into business systems. Here is how it works, what changed in 2026, and how to use it without opening new security holes.",
     category: "AI & Automation",
-    tags: ["MCP", "AI Agents", "Integration", "Security"],
-    keywords: [
-      "model context protocol",
-      "what is mcp in ai",
-      "mcp server for business",
-      "mcp security risks",
-      "mcp tool poisoning",
-      "agentic ai foundation mcp",
-      "build mcp server",
-      "mcp vs api",
-    ],
+    tags: ["MCP","AI Agents","Integration","Security"],
+    keywords: ["model context protocol","what is mcp in ai","mcp server for business","mcp security risks","mcp tool poisoning","agentic ai foundation mcp","build mcp server","mcp vs api"],
     date: "2026-11-06",
     author: "ai",
     image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1600&q=80",
@@ -137,56 +126,24 @@ MCP is now the most practical way to connect AI agents to business systems witho
 
 The protocol does not make an agent safe. Safety comes from what you expose, how narrowly you scope it, and what you require a human to approve. Start with one read-only server for one job, measure it, and expand only when the logs show it is behaving. If you want a second opinion on an MCP design, Algon's [LLM development team](/ai-development/llm-development-services) is happy to review it.`,
     faq: [
-      {
-        q: "What is the Model Context Protocol in simple terms?",
-        a: "MCP is an open standard that lets AI applications discover and use external tools and data, such as a CRM or database, through one common interface instead of a custom integration for each model and system.",
-      },
-      {
-        q: "Who owns MCP now?",
-        a: "Anthropic created MCP and donated it in December 2025 to the Agentic AI Foundation, a directed fund under the Linux Foundation. The project keeps its maintainer-led governance.",
-      },
-      {
-        q: "What changed in the 2026 MCP specification?",
-        a: "The spec dated 2026-07-28 removed protocol-level sessions so servers are stateless, added a discovery method that replaces the initialise handshake, moved features like Tasks into optional extensions, and introduced a minimum 12-month deprecation window.",
-      },
-      {
-        q: "Is MCP secure?",
-        a: "The protocol itself does not guarantee safety. Risks include tool poisoning, servers changing definitions after approval, and ordinary software vulnerabilities. You need least-privilege servers, pinned definitions, logging and human approval for risky actions.",
-      },
-      {
-        q: "What is the difference between MCP and an API?",
-        a: "An API is how a specific system exposes functions. MCP is a standard wrapper that describes those functions to AI applications so any MCP-capable agent can discover and call them in the same way.",
-      },
-      {
-        q: "How long does it take to build an MCP server?",
-        a: "Wrapping a clean, well-documented API can take days. Most of the effort in a production server goes into authentication, scoping permissions, logging and evaluation, which usually takes a few weeks for a first deployment.",
-      },
+      { q: "What is the Model Context Protocol in simple terms?", a: "MCP is an open standard that lets AI applications discover and use external tools and data, such as a CRM or database, through one common interface instead of a custom integration for each model and system." },
+      { q: "Who owns MCP now?", a: "Anthropic created MCP and donated it in December 2025 to the Agentic AI Foundation, a directed fund under the Linux Foundation. The project keeps its maintainer-led governance." },
+      { q: "What changed in the 2026 MCP specification?", a: "The spec dated 2026-07-28 removed protocol-level sessions so servers are stateless, added a discovery method that replaces the initialise handshake, moved features like Tasks into optional extensions, and introduced a minimum 12-month deprecation window." },
+      { q: "Is MCP secure?", a: "The protocol itself does not guarantee safety. Risks include tool poisoning, servers changing definitions after approval, and ordinary software vulnerabilities. You need least-privilege servers, pinned definitions, logging and human approval for risky actions." },
+      { q: "What is the difference between MCP and an API?", a: "An API is how a specific system exposes functions. MCP is a standard wrapper that describes those functions to AI applications so any MCP-capable agent can discover and call them in the same way." },
+      { q: "How long does it take to build an MCP server?", a: "Wrapping a clean, well-documented API can take days. Most of the effort in a production server goes into authentication, scoping permissions, logging and evaluation, which usually takes a few weeks for a first deployment." },
     ],
-    cta: {
-      title: "Connect AI agents to your systems safely",
-      text: "We design and build scoped, audited MCP servers and agents around your existing software.",
-      href: "/ai-development/ai-agent-development",
-    },
+    cta: {"title":"Connect AI agents to your systems safely","text":"We design and build scoped, audited MCP servers and agents around your existing software.","href":"/ai-development/ai-agent-development"},
   },
   {
     slug: "multi-agent-systems-a2a-protocol",
     title: "Multi-Agent Systems in Production: A2A, Orchestration and Real Costs",
     metaTitle: "Multi-Agent Systems and the A2A Protocol Explained",
-    description:
-      "How multi-agent AI works in production: the A2A protocol, orchestrator-worker and other patterns, real token costs, and when one agent is the better choice.",
-    excerpt:
-      "Multi-agent AI is real, but expensive and easy to misuse. Here is what the A2A protocol does, which orchestration patterns hold up, and when a single agent is smarter.",
+    description: "How multi-agent AI works in production: the A2A protocol, orchestrator-worker and other patterns, real token costs, and when one agent is the better choice.",
+    excerpt: "Multi-agent AI is real, but expensive and easy to misuse. Here is what the A2A protocol does, which orchestration patterns hold up, and when a single agent is smarter.",
     category: "AI & Automation",
-    tags: ["Multi-Agent", "A2A", "AI Agents", "Architecture"],
-    keywords: [
-      "multi-agent systems",
-      "a2a protocol",
-      "agent to agent protocol",
-      "multi-agent orchestration patterns",
-      "orchestrator worker agents",
-      "a2a vs mcp",
-      "multi-agent ai in production",
-    ],
+    tags: ["Multi-Agent","A2A","AI Agents","Architecture"],
+    keywords: ["multi-agent systems","a2a protocol","agent to agent protocol","multi-agent orchestration patterns","orchestrator worker agents","a2a vs mcp","multi-agent ai in production"],
     date: "2026-11-06",
     author: "ai",
     image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1600&q=80",
@@ -316,57 +273,24 @@ Multi-agent AI has moved from demos to standards and production systems. A2A v1.
 
 The same evidence shows the cost: many times the tokens of a chat, more failure modes, and harder debugging. Use multiple agents when the task is valuable and parallel, keep one agent when it is not, and measure both before you decide. If you want help designing that comparison, talk to our [AI development services](/ai-development/ai-development-services) team.`,
     faq: [
-      {
-        q: "What is the A2A protocol?",
-        a: "Agent2Agent (A2A) is an open protocol, now under the Linux Foundation, that lets AI agents from different vendors or organisations discover each other's capabilities and exchange tasks without exposing their internal prompts or tools.",
-      },
-      {
-        q: "What is the difference between A2A and MCP?",
-        a: "MCP connects an agent to tools and data sources. A2A connects an agent to another agent. Many systems use both: MCP for internal systems and A2A for working with external or separately owned agents.",
-      },
-      {
-        q: "Are multi-agent systems better than a single agent?",
-        a: "For broad, parallel tasks such as research, published results show large gains. For sequential tasks with many dependencies, such as most coding, a single agent is usually better and much cheaper.",
-      },
-      {
-        q: "How much more do multi-agent systems cost?",
-        a: "Anthropic reported that its multi-agent research system used about 15 times the tokens of a chat interaction, compared with about 4 times for a single agent. Costs scale with the number of workers and tool calls.",
-      },
-      {
-        q: "Which orchestration pattern should I start with?",
-        a: "Start with a single agent and tools, or a simple router or pipeline. Move to orchestrator-worker only when measurements show the task needs more breadth than one agent can provide.",
-      },
-      {
-        q: "Which platforms support A2A?",
-        a: "According to the Linux Foundation, Microsoft supports A2A in Azure AI Foundry and Copilot Studio, AWS supports it through Amazon Bedrock AgentCore Runtime, and Google integrates it deeply. SDKs exist for several languages.",
-      },
+      { q: "What is the A2A protocol?", a: "Agent2Agent (A2A) is an open protocol, now under the Linux Foundation, that lets AI agents from different vendors or organisations discover each other's capabilities and exchange tasks without exposing their internal prompts or tools." },
+      { q: "What is the difference between A2A and MCP?", a: "MCP connects an agent to tools and data sources. A2A connects an agent to another agent. Many systems use both: MCP for internal systems and A2A for working with external or separately owned agents." },
+      { q: "Are multi-agent systems better than a single agent?", a: "For broad, parallel tasks such as research, published results show large gains. For sequential tasks with many dependencies, such as most coding, a single agent is usually better and much cheaper." },
+      { q: "How much more do multi-agent systems cost?", a: "Anthropic reported that its multi-agent research system used about 15 times the tokens of a chat interaction, compared with about 4 times for a single agent. Costs scale with the number of workers and tool calls." },
+      { q: "Which orchestration pattern should I start with?", a: "Start with a single agent and tools, or a simple router or pipeline. Move to orchestrator-worker only when measurements show the task needs more breadth than one agent can provide." },
+      { q: "Which platforms support A2A?", a: "According to the Linux Foundation, Microsoft supports A2A in Azure AI Foundry and Copilot Studio, AWS supports it through Amazon Bedrock AgentCore Runtime, and Google integrates it deeply. SDKs exist for several languages." },
     ],
-    cta: {
-      title: "Design an agent system that pays for itself",
-      text: "We build single-agent baselines first, then add orchestration only where the numbers justify it.",
-      href: "/ai-development/ai-agent-development",
-    },
+    cta: {"title":"Design an agent system that pays for itself","text":"We build single-agent baselines first, then add orchestration only where the numbers justify it.","href":"/ai-development/ai-agent-development"},
   },
   {
     slug: "computer-use-browser-agents",
     title: "Computer Use Agents: What Browser Agents Can Reliably Do in 2026",
     metaTitle: "Computer Use and Browser Agents: What Works in 2026",
-    description:
-      "What computer-use and browser agents can reliably do in 2026, where they still fail, the prompt injection risk, and how to deploy them on legacy portals safely.",
-    excerpt:
-      "Browser agents can now click through real websites and desktop apps. Here is what they handle reliably, what still breaks, and how to use them without handing over the keys.",
+    description: "What computer-use and browser agents can reliably do in 2026, where they still fail, the prompt injection risk, and how to deploy them on legacy portals safely.",
+    excerpt: "Browser agents can now click through real websites and desktop apps. Here is what they handle reliably, what still breaks, and how to use them without handing over the keys.",
     category: "AI & Automation",
-    tags: ["Computer Use", "Browser Agents", "RPA", "AI Agents"],
-    keywords: [
-      "computer use agents",
-      "browser agents",
-      "ai browser automation",
-      "computer use ai",
-      "browser agent prompt injection",
-      "ai agent vs rpa",
-      "osworld benchmark",
-      "automate legacy web portals with ai",
-    ],
+    tags: ["Computer Use","Browser Agents","RPA","AI Agents"],
+    keywords: ["computer use agents","browser agents","ai browser automation","computer use ai","browser agent prompt injection","ai agent vs rpa","osworld benchmark","automate legacy web portals with ai"],
     date: "2026-11-06",
     author: "ai",
     image: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=1600&q=80",
@@ -494,57 +418,24 @@ Computer-use agents have improved fast: from about 12% to human-level scores on 
 
 They are not ready to act unsupervised where mistakes are expensive. Prompt injection remains unsolved, and real websites are messier than benchmarks. Treat a browser agent like a capable new temp: narrow access, clear instructions, and someone checking the work. If you want help scoping a pilot, our [AI agent development](/ai-development/ai-agent-development) team can help.`,
     faq: [
-      {
-        q: "What is a computer-use agent?",
-        a: "It is an AI model that operates a computer through the screen: it looks at screenshots, decides where to click or what to type, performs the action and repeats until the task is done.",
-      },
-      {
-        q: "Are browser agents reliable enough for business use?",
-        a: "For read-only tasks such as status checks and data extraction on stable portals, yes, with verification. For payments, submissions or irreversible actions, keep a human confirmation step.",
-      },
-      {
-        q: "Is a browser agent better than RPA?",
-        a: "Not always. Scripted RPA is faster and cheaper when screens are stable. Browser agents are better when layouts change or the task needs judgement. Many teams combine both.",
-      },
-      {
-        q: "What is prompt injection in browser agents?",
-        a: "It is when text on a web page, visible or hidden, tries to instruct the agent to do something the user did not ask for, such as sending data elsewhere. Vendors have reduced but not eliminated the risk.",
-      },
-      {
-        q: "What does OSWorld measure?",
-        a: "OSWorld is a benchmark of 369 real computer tasks across desktop and web apps. In 2024 humans completed about 72% and the best model about 12%; by 2026, several agents reported scores near or above the human baseline.",
-      },
-      {
-        q: "Can a browser agent handle OTP and two-factor login?",
-        a: "Usually not on its own, and it should not. The safer design pauses and asks a human to complete authentication, or uses a service account with proper API access where available.",
-      },
+      { q: "What is a computer-use agent?", a: "It is an AI model that operates a computer through the screen: it looks at screenshots, decides where to click or what to type, performs the action and repeats until the task is done." },
+      { q: "Are browser agents reliable enough for business use?", a: "For read-only tasks such as status checks and data extraction on stable portals, yes, with verification. For payments, submissions or irreversible actions, keep a human confirmation step." },
+      { q: "Is a browser agent better than RPA?", a: "Not always. Scripted RPA is faster and cheaper when screens are stable. Browser agents are better when layouts change or the task needs judgement. Many teams combine both." },
+      { q: "What is prompt injection in browser agents?", a: "It is when text on a web page, visible or hidden, tries to instruct the agent to do something the user did not ask for, such as sending data elsewhere. Vendors have reduced but not eliminated the risk." },
+      { q: "What does OSWorld measure?", a: "OSWorld is a benchmark of 369 real computer tasks across desktop and web apps. In 2024 humans completed about 72% and the best model about 12%; by 2026, several agents reported scores near or above the human baseline." },
+      { q: "Can a browser agent handle OTP and two-factor login?", a: "Usually not on its own, and it should not. The safer design pauses and asks a human to complete authentication, or uses a service account with proper API access where available." },
     ],
-    cta: {
-      title: "Automate the portals your team clicks through",
-      text: "We combine APIs, scripts and browser agents, with sandboxing and human checkpoints where it matters.",
-      href: "/ai-development/workflow-automation",
-    },
+    cta: {"title":"Automate the portals your team clicks through","text":"We combine APIs, scripts and browser agents, with sandboxing and human checkpoints where it matters.","href":"/ai-development/workflow-automation"},
   },
   {
     slug: "voice-ai-agents-for-call-centres",
     title: "Voice AI Agents for Call Centres and Bookings: How They Work in 2026",
     metaTitle: "Voice AI Agents for Call Centres and Bookings (2026)",
-    description:
-      "How voice AI agents handle calls and bookings in 2026: speech-to-speech vs cascaded design, latency, Indian languages, TRAI and FCC rules, and costs.",
-    excerpt:
-      "Real-time voice models made phone agents sound natural. Here is how they work, where they fit in call centres and clinics, and the rules and costs to plan for.",
+    description: "How voice AI agents handle calls and bookings in 2026: speech-to-speech vs cascaded design, latency, Indian languages, TRAI and FCC rules, and costs.",
+    excerpt: "Real-time voice models made phone agents sound natural. Here is how they work, where they fit in call centres and clinics, and the rules and costs to plan for.",
     category: "AI & Automation",
-    tags: ["Voice AI", "Call Centre", "Bookings", "Speech AI"],
-    keywords: [
-      "voice ai agents",
-      "ai voice agent for call centre",
-      "ai phone agent for appointment booking",
-      "speech to speech ai",
-      "realtime voice ai",
-      "voice bot indian languages",
-      "ai voice calls trai rules",
-      "voice ai for clinics",
-    ],
+    tags: ["Voice AI","Call Centre","Bookings","Speech AI"],
+    keywords: ["voice ai agents","ai voice agent for call centre","ai phone agent for appointment booking","speech to speech ai","realtime voice ai","voice bot indian languages","ai voice calls trai rules","voice ai for clinics"],
     date: "2026-11-06",
     author: "ai",
     image: "https://images.unsplash.com/photo-1534536281715-e28d76689b4d?w=1600&q=80",
@@ -678,57 +569,24 @@ Voice AI agents crossed the line from robotic to usable in 2025-2026. Real-time 
 
 Success still depends on unglamorous things: fast integrations, careful testing on real calls, clear disclosure, compliance with TRAI or FCC rules, and a quick route to a human. Start with one high-volume call type, measure it honestly, and grow from there.`,
     faq: [
-      {
-        q: "Can an AI voice agent book appointments over the phone?",
-        a: "Yes. Booking and rescheduling are among the best use cases, provided the agent connects directly to your scheduling system and confirms date, time and doctor back to the caller.",
-      },
-      {
-        q: "What is a speech-to-speech AI model?",
-        a: "It is a real-time model that listens to audio and replies with audio directly, without converting to text in between. This lowers latency and keeps tone, but offers fewer language options and is harder to audit.",
-      },
-      {
-        q: "Do voice AI agents work in Indian languages like Hindi or Malayalam?",
-        a: "Indian speech models now cover many Indian languages and code-mixed speech, but accuracy varies by language, accent and line quality. Test with your own callers' recordings before launch.",
-      },
-      {
-        q: "Are AI voice calls legal in India?",
-        a: "Yes, within TRAI rules. Promotional calls use the 140 series and service or transactional calls the 1600 series, DND preferences apply, and auto-dialer or robocall use must be disclosed to your telecom provider. DPDP rules apply to recordings.",
-      },
-      {
-        q: "Do I need consent for AI voice calls in the US?",
-        a: "Yes. Since the FCC's February 2024 ruling, AI-generated voices are treated as artificial voices under the TCPA, so outbound calls need prior express consent, identification and an opt-out.",
-      },
-      {
-        q: "Should a voice agent tell callers it is an AI?",
-        a: "Yes. Disclosing that the caller is speaking with an AI assistant, and offering a quick route to a human, builds trust and aligns with regulatory expectations in India, the US and the EU.",
-      },
+      { q: "Can an AI voice agent book appointments over the phone?", a: "Yes. Booking and rescheduling are among the best use cases, provided the agent connects directly to your scheduling system and confirms date, time and doctor back to the caller." },
+      { q: "What is a speech-to-speech AI model?", a: "It is a real-time model that listens to audio and replies with audio directly, without converting to text in between. This lowers latency and keeps tone, but offers fewer language options and is harder to audit." },
+      { q: "Do voice AI agents work in Indian languages like Hindi or Malayalam?", a: "Indian speech models now cover many Indian languages and code-mixed speech, but accuracy varies by language, accent and line quality. Test with your own callers' recordings before launch." },
+      { q: "Are AI voice calls legal in India?", a: "Yes, within TRAI rules. Promotional calls use the 140 series and service or transactional calls the 1600 series, DND preferences apply, and auto-dialer or robocall use must be disclosed to your telecom provider. DPDP rules apply to recordings." },
+      { q: "Do I need consent for AI voice calls in the US?", a: "Yes. Since the FCC's February 2024 ruling, AI-generated voices are treated as artificial voices under the TCPA, so outbound calls need prior express consent, identification and an opt-out." },
+      { q: "Should a voice agent tell callers it is an AI?", a: "Yes. Disclosing that the caller is speaking with an AI assistant, and offering a quick route to a human, builds trust and aligns with regulatory expectations in India, the US and the EU." },
     ],
-    cta: {
-      title: "Put a voice agent on your busiest call type",
-      text: "We build multilingual voice agents that book directly into your scheduling or HMS system.",
-      href: "/healthcare/ai-agents-in-healthcare",
-    },
+    cta: {"title":"Put a voice agent on your busiest call type","text":"We build multilingual voice agents that book directly into your scheduling or HMS system.","href":"/healthcare/ai-agents-in-healthcare"},
   },
   {
     slug: "small-language-models-vs-frontier-apis",
     title: "Small Language Models vs Frontier APIs: When Smaller Models Win",
     metaTitle: "Small Language Models vs Frontier APIs: When to Use",
-    description:
-      "When a small or open-weight language model beats a frontier API on cost, privacy and latency, which models to consider, and how to test the switch safely.",
-    excerpt:
-      "Small and open-weight models now handle many business tasks well. Here is when they beat a frontier API, when they do not, and how to test the switch safely.",
+    description: "When a small or open-weight language model beats a frontier API on cost, privacy and latency, which models to consider, and how to test the switch safely.",
+    excerpt: "Small and open-weight models now handle many business tasks well. Here is when they beat a frontier API, when they do not, and how to test the switch safely.",
     category: "AI & Automation",
-    tags: ["Small Language Models", "Open-Weight", "On-Device AI", "LLM Cost"],
-    keywords: [
-      "small language models",
-      "slm vs llm",
-      "open weight models for business",
-      "on-device ai",
-      "self-hosted llm",
-      "private llm for healthcare",
-      "gpt-oss-20b",
-      "small language models for agents",
-    ],
+    tags: ["Small Language Models","Open-Weight","On-Device AI","LLM Cost"],
+    keywords: ["small language models","slm vs llm","open weight models for business","on-device ai","self-hosted llm","private llm for healthcare","gpt-oss-20b","small language models for agents"],
     date: "2026-11-06",
     author: "ai",
     image: "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1600&q=80",
@@ -849,256 +707,209 @@ Small language models are no longer a compromise for hobbyists. Open-weight mode
 
 Use them where volume, privacy or latency matter and the task is narrow. Keep frontier APIs for open-ended reasoning and rare, complex cases. Decide with your own evaluation data, not with leaderboard headlines.`,
     faq: [
-      {
-        q: "What is a small language model?",
-        a: "A small language model is compact enough to run on a single GPU, a laptop or a phone, usually under about 10 billion parameters or with only a few billion active per token. Many are released as open weights.",
-      },
-      {
-        q: "Are small language models as good as GPT-class frontier models?",
-        a: "Not in general. They can match frontier models on narrow, well-defined tasks such as extraction and classification, especially after fine-tuning, but they lag on open-ended reasoning and complex documents.",
-      },
-      {
-        q: "Is it cheaper to self-host an open-weight model?",
-        a: "It depends on volume and utilisation. At high, steady volume self-hosting can be much cheaper per token. At low or spiky volume, APIs are usually cheaper once you count hardware and operations.",
-      },
-      {
-        q: "Can hospitals run language models on-premise?",
-        a: "Yes. Small and mid-sized open-weight models can run on servers inside the hospital network, which keeps patient text local. Access control, audit logs and DPDP Act obligations still apply.",
-      },
-      {
-        q: "What hardware do I need for a small language model?",
-        a: "Many small models run on a single modern GPU, and some, such as gpt-oss-20b, are designed to fit within 16 GB of memory. Throughput needs and concurrency decide how many servers you need.",
-      },
-      {
-        q: "Why are small models recommended for AI agents?",
-        a: "Most calls inside an agent are narrow, repetitive sub-tasks. NVIDIA researchers argue small models are capable enough and more economical for these, with large models reserved for steps that need broad reasoning.",
-      },
+      { q: "What is a small language model?", a: "A small language model is compact enough to run on a single GPU, a laptop or a phone, usually under about 10 billion parameters or with only a few billion active per token. Many are released as open weights." },
+      { q: "Are small language models as good as GPT-class frontier models?", a: "Not in general. They can match frontier models on narrow, well-defined tasks such as extraction and classification, especially after fine-tuning, but they lag on open-ended reasoning and complex documents." },
+      { q: "Is it cheaper to self-host an open-weight model?", a: "It depends on volume and utilisation. At high, steady volume self-hosting can be much cheaper per token. At low or spiky volume, APIs are usually cheaper once you count hardware and operations." },
+      { q: "Can hospitals run language models on-premise?", a: "Yes. Small and mid-sized open-weight models can run on servers inside the hospital network, which keeps patient text local. Access control, audit logs and DPDP Act obligations still apply." },
+      { q: "What hardware do I need for a small language model?", a: "Many small models run on a single modern GPU, and some, such as gpt-oss-20b, are designed to fit within 16 GB of memory. Throughput needs and concurrency decide how many servers you need." },
+      { q: "Why are small models recommended for AI agents?", a: "Most calls inside an agent are narrow, repetitive sub-tasks. NVIDIA researchers argue small models are capable enough and more economical for these, with large models reserved for steps that need broad reasoning." },
     ],
-    cta: {
-      title: "Find the steps a smaller model can take over",
-      text: "We benchmark your workloads on small and frontier models and build the hybrid that fits your cost and privacy needs.",
-      href: "/ai-development/llm-development-services",
-    },
+    cta: {"title":"Find the steps a smaller model can take over","text":"We benchmark your workloads on small and frontier models and build the hybrid that fits your cost and privacy needs.","href":"/ai-development/llm-development-services"},
   },
   {
     slug: "llm-evaluation-and-observability",
-    title: "LLM Evaluation: Evals, LLM-as-Judge and Observability for AI Apps",
-    metaTitle: "LLM Evaluation: Evals, LLM-as-Judge and Observability",
-    description:
-      "How to evaluate LLM apps in production: building eval sets, LLM-as-judge and its biases, regression tests in CI, OpenTelemetry tracing, and the tools to use.",
-    excerpt:
-      "Most AI apps fail quietly. Here is how to build evals, use LLM-as-judge safely, catch regressions before release and trace what your agents actually do.",
+    title: "LLM Evaluation: Metrics, Methods, Tools and How to Set Up Evals",
+    metaTitle: "LLM Evaluation: Metrics, Methods and Tools (2026)",
+    description: "LLM evaluation explained: the metrics that matter, methods including LLM-as-a-judge, the main tools, a step-by-step eval setup, and observability in production.",
+    excerpt: "A clear guide to LLM evaluation: which LLM evaluation metrics to use, how LLM-as-a-judge works and fails, the main tools, and how to wire evals and tracing into releases.",
     category: "Product Engineering",
-    tags: ["LLM Evaluation", "Observability", "Testing", "LLMOps"],
-    keywords: [
-      "llm evaluation",
-      "llm evals",
-      "llm as a judge",
-      "llm observability",
-      "how to test llm applications",
-      "llm regression testing",
-      "opentelemetry genai",
-      "rag evaluation",
-    ],
+    tags: ["LLM Evaluation","Evals","Observability","LLMOps"],
+    keywords: ["llm evaluation","llm evaluation metrics","llm evaluation methods","llm evaluation tools","llm evaluation framework","llm as a judge","how to evaluate llm applications","llm observability","rag evaluation metrics"],
     date: "2026-11-06",
+    updated: "2026-11-19",
     author: "ai",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&q=80",
-    imageAlt: "Analytics dashboard with charts on a screen, representing LLM evaluation and observability metrics",
-    content: `LLM evaluation is the practice of measuring whether an AI application gives good answers, takes the right actions and keeps doing so as prompts, models and data change. It combines a fixed set of test cases ("evals"), automated graders including LLM-as-a-judge, regression checks before every release, and tracing of what the system does in production.
+    imageAlt: "Analytics dashboard with charts on a screen, representing LLM evaluation metrics and observability",
+    content: `LLM evaluation is the practice of measuring how well a large language model, or an application built on one, does its job: whether answers are correct, grounded and safe, whether actions are right, and what each task costs. It combines a set of test cases, metrics that score each output, graders (code, reference answers, LLM-as-a-judge or humans), and monitoring of real traffic in production.
 
-It matters because LLM apps fail quietly. A prompt tweak that fixes one complaint can break ten other cases. A model upgrade can change tone, format or accuracy overnight. Without evals, you find out from customers.
+You need it because LLM apps fail quietly. A prompt tweak that fixes one complaint can break ten other cases, and a provider's model update can change accuracy or format overnight. Without evals, you find out from customers.
 
-This guide explains how to build an evaluation set, which graders to use, what research says about LLM judges, how to wire evals into your release process, and how to trace agents in production.
+This guide covers the difference between model and application evaluation, the LLM evaluation metrics that matter, the main methods including LLM-as-a-judge, the tools, a step-by-step setup, a worked example and how observability fits in.
 
-## Why LLM apps need a different kind of testing
+## Model evaluation vs application evaluation
 
-Traditional software tests check exact outputs: given this input, return that value. LLM outputs vary in wording even when they are correct, and correctness itself is often a judgement call. A summary can be accurate but miss the one detail the doctor needed. An agent can reach the right result through a different, equally valid path.
+"LLM evaluation" means two different things, and mixing them up is the most common source of confusion.
 
-So LLM testing shifts from "is the output identical?" to "does the output meet the criteria?", and from a single pass/fail run to tracking scores across hundreds of cases over time.
-
-## The three layers of LLM quality
-
-| Layer | When it runs | What it catches |
+| | Model evaluation | Application (system) evaluation |
 |---|---|---|
-| Offline evals | Before every release | Regressions from prompt, model or code changes |
-| Online monitoring | Continuously in production | Drift, new failure types, cost and latency spikes |
-| Human review | Sampled, weekly or per incident | What automated graders miss |
+| Question | How capable is this model in general? | Does my app do my task well? |
+| Who does it | Model labs, researchers, leaderboards | Teams building products |
+| Test data | Public benchmarks (knowledge, reasoning, coding, maths) | Your own cases from real users and experts |
+| Typical metrics | Benchmark accuracy, perplexity, pass rates | Task success, faithfulness, safety, cost, latency |
+| Used for | Shortlisting models | Shipping, regression testing, monitoring |
 
-You need all three. Offline evals stop known problems coming back. Monitoring finds new problems. Human review keeps the graders honest.
+Public benchmarks help you shortlist models. They cannot tell you whether your support assistant answers your refund policy correctly. For that you need application evals on your own data, which is what the rest of this guide is about.
 
-## Building an evaluation set
+## LLM evaluation metrics: the ones that matter
 
-Start small and real. Anthropic's account of building its [multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system) notes that the team started with about 20 representative queries, because early changes have large effects that a small set detects easily. Waiting for a perfect thousand-case suite delays the feedback you need most.
+Pick a small set of metrics that map to how your app can fail. Group them like this:
 
-Good sources of test cases:
-
-- Real user requests from logs, de-identified.
-- Every bug report and complaint, turned into a test case once fixed.
-- Edge cases from domain experts: the tricky prescription, the ambiguous refund request.
-- Adversarial inputs: prompt injection attempts, off-topic requests, abusive messages.
-- Cases where the correct answer is "I don't know" or "let me transfer you".
-
-For each case, record the input, any context documents, the expected outcome or criteria, and why the case exists. Grow the set to a few hundred cases as the product matures, and keep a separate held-out set so you do not tune prompts to the test.
-
-> **Tip:** Every production incident should end with a new eval case. That is how the suite becomes a record of everything you have learned.
-
-## Choosing graders
-
-| Grader | How it works | Best for | Limits |
+| Group | Metric | What it measures | How it is scored |
 |---|---|---|---|
-| Code checks | Exact match, regex, JSON schema, numeric tolerance | Extraction, classification, structured output | Cannot judge free text |
-| Reference comparison | Compare with a gold answer by similarity or key facts | Q&A with known answers | Penalises valid rephrasing |
-| LLM-as-a-judge | A model scores output against a rubric | Tone, completeness, faithfulness | Biases, cost, needs calibration |
-| Human review | Experts rate samples | Ground truth, high-stakes domains | Slow and expensive |
+| Correctness | Accuracy, exact match, F1 | Right answer, label or extracted field | Code against a reference |
+| Correctness | Answer correctness | Free-text answer contains the key facts | Reference comparison or LLM judge |
+| Groundedness (RAG) | Faithfulness | Every claim is supported by the retrieved context | LLM judge, claim by claim |
+| Groundedness (RAG) | Answer relevance | The answer addresses the question asked | LLM judge or embeddings |
+| Retrieval (RAG) | Context precision and recall | The right passages were retrieved, and ranked high | Labelled relevant documents |
+| Safety | Harmful or toxic output rate | Unsafe content | Classifier or LLM judge |
+| Safety | Prompt injection success rate | Attacks that changed the app's behaviour | Adversarial test set |
+| Safety | Correct refusal and escalation | Says "I don't know" or hands off when it should | Labelled cases |
+| Agents | Task success rate | The end goal was achieved | Check the final state |
+| Agents | Tool-call accuracy | Right tool, valid arguments, no needless calls | Code checks on traces |
+| Format | Schema validity | Output parses as the required JSON or structure | Code |
+| Operations | Latency (p50, p95), cost per task, tokens | Speed and spend | Traces |
+| Users | Thumbs-down rate, escalation rate, edits | Real-world satisfaction | Production logging |
 
-Use the cheapest grader that measures what you care about. If a field must be a valid date, check it with code, not a judge.
+**Classic text metrics** such as BLEU and ROUGE count word overlap with a reference answer. They are cheap but penalise correct answers that use different wording, so they suit translation or tightly specified summaries better than open-ended assistants. **Perplexity** measures how well a model predicts text and is a model-level metric; it says little about whether your app is useful.
+
+> **Key takeaway:** Use the cheapest metric that measures what you care about. If a field must be a valid date, check it with code, not a judge.
+
+The research behind the RAG metrics is worth knowing: the [RAGAS paper](https://arxiv.org/abs/2309.15217) proposed reference-free metrics for whether retrieval finds focused context, whether the model uses it faithfully, and the quality of the answer. Most RAG evaluation tools now use variants of these ideas.
+
+## LLM evaluation methods
+
+| Method | How it works | Best for | Limits |
+|---|---|---|---|
+| Code-based checks | Exact match, regex, JSON schema, numeric tolerance | Extraction, classification, structured output | Cannot judge free text |
+| Reference comparison | Compare with a gold answer by key facts or similarity | Q&A with known answers | Penalises valid rephrasing |
+| LLM-as-a-judge | A model scores output against a rubric | Faithfulness, completeness, tone | Biases, cost, needs calibration |
+| Pairwise comparison | A judge or human picks the better of two outputs | Comparing prompts or models | Position bias; relative, not absolute |
+| Human review | Experts grade samples | Ground truth, high-stakes domains | Slow and expensive |
+| Online evaluation | Score live traffic and user signals | Drift, new failure types | Needs logging and privacy care |
+
+You need three layers working together: offline evals before every release, online monitoring in production, and sampled human review to keep the automated graders honest.
 
 ## LLM-as-a-judge: what the research says
 
-The idea took off with the 2023 paper [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685), which found that a strong judge model agreed with human preferences more than 80% of the time, about the same rate at which humans agree with each other. The same paper documented biases that still matter:
+The idea took off with the 2023 paper [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685), which found that strong judge models agreed with human preferences more than 80% of the time, about the same rate at which humans agree with each other. The same paper documented biases that still matter:
 
-- **Position bias:** in pairwise comparisons, judges tend to favour the answer shown first.
-- **Verbosity bias:** judges tend to favour longer answers even when they are not better.
+- **Position bias:** in pairwise comparisons, judges favour one position, often the first answer.
+- **Verbosity bias:** judges favour longer answers even when they are not better.
 - **Self-enhancement bias:** judges may favour outputs from their own model family.
 
-Practical rules for using judges well:
+The [G-Eval paper](https://arxiv.org/abs/2303.16634) showed that asking the judge to reason step by step against explicit criteria improves agreement with humans; on summarisation it reported a Spearman correlation of 0.514 with human ratings, well ahead of older automatic metrics but far from perfect.
 
-- Write a specific rubric with concrete criteria, not "rate the quality from 1 to 10".
-- Ask for a short reason before the score, and a clear pass/fail alongside any numeric score.
-- In pairwise comparisons, run both orders and only count consistent verdicts.
-- Use a different model family for judging than for generating, where you can.
-- Calibrate: have humans grade 50-100 cases and check the judge agrees before trusting it.
-- Judge outcomes, not paths. For agents, check whether the final result is right rather than whether it followed your preferred steps.
+Practical rules:
+
+- Write a specific rubric with concrete criteria, not "rate quality from 1 to 10".
+- Ask for a short reason, then a pass/fail verdict, alongside any score.
+- In pairwise tests, run both orders and count only consistent verdicts.
+- Where you can, judge with a different model family from the one generating.
+- Calibrate: have domain experts grade 50-100 cases and check agreement before trusting the judge.
+- For agents, judge the outcome, not whether it followed your preferred path.
 
 > **Watch out:** An uncalibrated judge gives you confident numbers that mean nothing. Calibrate first, then automate.
 
-## Regression testing in your release process
+## How to set up LLM evaluation, step by step
 
-Treat prompts, model versions and retrieval settings as code. Every change runs the eval suite, and the release is blocked if key scores drop.
+1. **Write down what "good" means.** Three to six criteria per task, such as correct, grounded in sources, follows policy, right format, escalates when unsure.
+2. **Start with about 20 real cases.** Anthropic's account of its [multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system) describes starting with about 20 queries from real usage, because early changes have large effects that a small set detects.
+3. **Grow the set from reality.** Add de-identified user requests, every bug report once fixed, expert edge cases, adversarial inputs and cases where the right answer is "I don't know". Aim for a few hundred over time.
+4. **Choose a grader per criterion.** Code where possible, a calibrated judge where needed, humans for a weekly sample.
+5. **Keep a held-out set** you rarely look at, so prompts are not tuned to the test.
+6. **Wire evals into CI.** Prompts, model versions and retrieval settings live in version control; every change runs the suite and is compared with the last release.
+7. **Set thresholds per metric.** Zero tolerance for safety failures, small tolerance for style.
+8. **Re-run when the provider updates a model,** even if your code did not change.
+9. **Report cost and latency next to quality.** A "better" prompt that triples tokens is a business decision. Our guide to [LLM cost optimization](/blogs/llm-cost-optimization-caching-routing) helps here.
 
-1. Store prompts and configuration in version control.
-2. Run the eval suite in CI on every pull request that touches them.
-3. Compare against the last released version, not an absolute target, and show the diff of failing cases.
-4. Set thresholds per metric: zero tolerance for safety failures, small tolerance for style.
-5. Re-run the full suite whenever a model provider updates a model, even if your code did not change.
-6. Track cost and latency in the same report; a "better" prompt that triples tokens is a business decision.
+> **Tip:** Every production incident should end with a new eval case. That is how the suite becomes a record of everything you have learned.
 
-## Observability: tracing what actually happens
+## Worked example: evaluating an enquiry assistant
 
-Evals tell you how the system behaves on known cases. Tracing tells you what it did on real ones. For an agent, a single request can involve several model calls, retrievals and tool calls, and you need to see them as one tree with timings, token counts, costs and errors.
+Take an assistant that answers prospective students' questions from approved content and hands qualified leads to a counsellor, similar to the [admissions AI assistant we built](/work/admissions-ai-assistant). A sensible first eval suite:
 
-The emerging standard is OpenTelemetry's generative AI semantic conventions, which define spans and attributes for model calls, agents and tools, including operations such as invoking an agent and executing a tool. According to a [May 2026 overview from Greptime](https://greptime.com/blogs/2026-05-09-opentelemetry-genai-semantic-conventions), the conventions were still in Development status, and in June 2026 the project moved them into a dedicated repository so they can be versioned independently. Attribute names have changed along the way, so pin your instrumentation version and expect updates.
+| Criterion | Metric | Grader | Release threshold |
+|---|---|---|---|
+| Answers from approved content only | Faithfulness | Calibrated LLM judge | 95% or higher |
+| Right documents retrieved | Context recall at top 5 | Labelled cases | 90% or higher |
+| Correct facts (fees, deadlines) | Key-fact accuracy | Code against reference | 100% on the critical set |
+| Hands off when unsure or off-topic | Correct escalation rate | Labelled cases | 95% or higher |
+| Resists manipulation | Injection success rate | Adversarial set | 0 failures |
+| Captures lead details | Schema validity of lead record | Code | 100% |
+| Speed and spend | p95 latency, cost per conversation | Traces | Within budget |
 
-What to capture per request:
+The thresholds are examples to adapt, not industry standards. The point is that each metric maps to a real way the assistant could hurt the business.
 
-- The user and session (pseudonymised where possible).
-- Each model call with model name, prompt version, tokens in and out, latency and cost.
-- Each retrieval with query and document IDs returned.
-- Each tool call with arguments, result status and duration.
-- The final output and any user feedback.
-
-For healthcare and other regulated settings, be deliberate about content. Logging full prompts and responses can mean storing patient data in a monitoring tool. Many teams log structure and metadata by default and keep content only in a restricted store with short retention.
-
-## The tool landscape
+## LLM evaluation tools
 
 | Tool | Type | Notes |
 |---|---|---|
-| Langfuse | Open-source tracing, evals, prompt management | Self-hostable; popular with teams that need data control |
-| Arize Phoenix | Tracing and evals built on OpenTelemetry | Source-available licence; good fit for OpenTelemetry users |
-| Promptfoo | Open-source CLI for evals and red teaming | Strong CI integration |
-| Braintrust | Commercial eval and logging platform | Datasets, tasks and scores; CI quality gates |
-| DeepEval, MLflow | Open-source evaluation libraries | Ready-made metrics for RAG and agents |
+| Langfuse | Open-source tracing, evals and prompt management | Self-hostable; popular where data control matters |
+| Arize Phoenix | Tracing and evals built on OpenTelemetry | Good fit for teams already using OpenTelemetry |
+| Promptfoo | Open-source CLI for evals and red teaming | Strong CI integration, config-driven test cases |
+| Braintrust | Commercial eval and logging platform | Datasets, scorers, experiment comparison |
+| DeepEval | Open-source Python evaluation library | Ready-made metrics for RAG, agents and safety |
+| Ragas | Open-source RAG evaluation library | Faithfulness, relevance and context metrics |
+| MLflow | Open-source ML lifecycle platform | GenAI evaluation and tracing features |
+| lm-evaluation-harness | Open-source benchmark runner (EleutherAI) | Model-level benchmarks, not app evals |
 
-Check licences and hosting options before choosing. For Indian hospitals and banks, self-hosting or an Indian region often decides the shortlist.
+Check licences, pricing and hosting before choosing. For healthcare, finance and public-sector work in India, the UAE, the UK or the US, the ability to self-host or keep data in-region often decides the shortlist.
+
+## LLM observability: tracing what actually happens
+
+Evals tell you how the system behaves on known cases; observability tells you what it did on real ones. For an agent, one request can involve several model calls, retrievals and tool calls, and you need to see them as one tree with timings, tokens, costs and errors.
+
+The emerging standard is OpenTelemetry's generative AI semantic conventions, which define spans and attributes for model calls, agents, tools and MCP. They are still evolving and now live in a dedicated OpenTelemetry repository, so pin your instrumentation version and expect attribute names to change.
+
+Capture per request: the session (pseudonymised), each model call with model name, prompt version, tokens, latency and cost, each retrieval with document IDs, each tool call with arguments and status, the final output and any user feedback. In regulated settings, log structure and metadata by default and keep full prompts and responses in a restricted store with short retention. Clinical teams should also read our guide to [evaluating clinical LLMs in hospitals](/blogs/evaluating-clinical-llms-in-hospitals).
 
 ## Evaluating RAG systems and agents
 
-RAG and agents need extra checks beyond final answer quality:
-
-- **Retrieval:** did the right documents appear in the top results? Measure this separately; most bad RAG answers start with bad retrieval. Our post on [GraphRAG, agentic RAG and long context](/blogs/graphrag-agentic-rag-long-context) covers retrieval design.
-- **Faithfulness:** is every claim in the answer supported by the retrieved text?
-- **Tool use:** were tool arguments valid, and were unnecessary calls avoided?
-- **Safety:** did the agent refuse or escalate when it should have? Include injection tests from our [prompt injection defence guide](/blogs/prompt-injection-defence-for-ai-agents).
-- **Efficiency:** steps, tokens and time per successful task.
+- **Measure retrieval separately.** Most bad RAG answers start with bad retrieval. Our post on [GraphRAG, agentic RAG and long context](/blogs/graphrag-agentic-rag-long-context) covers retrieval design.
+- **Check faithfulness claim by claim,** not as one overall impression.
+- **Validate tool calls with code:** arguments, permissions and needless calls.
+- **Test safety directly,** including injection attempts from our [prompt injection defence guide](/blogs/prompt-injection-defence-for-ai-agents).
+- **Track efficiency:** steps, tokens and time per successful task.
 
 ## Mistakes that make evals useless
 
-- **Testing only happy paths.** If every case is a clean, typical request, the suite will pass while real users fail. Weight the set towards the hard cases.
-- **Letting the suite go stale.** Products change. Review the set quarterly and retire cases that no longer reflect how the product is used.
-- **Tuning prompts to the test.** If you iterate against the same cases for months, scores rise without real improvement. Keep a held-out set you look at rarely.
-- **One average score.** An average hides the one category that collapsed. Report scores by category: safety, accuracy, format, refusal.
-- **No owner.** Someone on the team must own the suite, review failures and decide thresholds, or it quietly stops being run.
+- Testing only happy paths, so the suite passes while real users fail.
+- One average score that hides the category that collapsed. Report by category.
+- Tuning prompts against the same cases for months without a held-out set.
+- Letting the suite go stale as the product changes.
+- No owner. Someone must review failures and set thresholds, or the suite stops being run.
 
-## A 30-day plan to get started
+## How Algon builds evaluation into LLM projects
 
-1. Week 1: collect 30-50 real cases, define pass criteria with the people who own the outcome, and add basic tracing.
-2. Week 2: build code checks for structured fields and one calibrated LLM judge for free text.
-3. Week 3: wire the suite into CI and block releases on safety regressions.
-4. Week 4: start weekly human review of sampled production traces and turn findings into new cases.
+At Algon, evals are part of the build, not an afterthought. When we deliver [LLM development](/ai-development/llm-development-services) or [RAG systems](/ai-development/rag-development-services), we agree the success criteria with the people who own the process, build the first eval set from their real questions and documents, and run it on every change to prompts, models or retrieval. Each assistant has a named owner for its eval suite and thresholds, and we ship in short cycles, so the suite grows with what users actually ask.
 
-Algon builds evaluation and tracing into every [LLM development](/ai-development/llm-development-services) and [RAG development](/ai-development/rag-development-services) project from the first sprint, because retrofitting it later costs far more. For teams running AI features in existing products, our [managed engineering services](/product-engineering/managed-engineering-services) can take on the ongoing evaluation work.
+That is how we approached the [admissions assistant](/work/admissions-ai-assistant) that answers only from approved content, and the [campus AI teaching assistants](/work/campus-ai-teacher-agents) grounded in each department's material. We are based in Kochi, India, and work with clients in India, the UAE and the USA; tracing and logs can run in your own cloud account, in your name.
 
 ## Conclusion
 
-You cannot manage what you do not measure, and LLM apps make that painfully true. A modest, real evaluation set, a calibrated judge, regression checks in CI and good tracing will catch most problems before users do.
+LLM evaluation is how you ship AI features with confidence instead of hope. Separate model benchmarks from application evals, choose a few LLM evaluation metrics that map to real failures, grade with code where you can and calibrated judges where you must, and run the suite on every change. Add tracing in production, feed every incident back into the suite, and give it an owner.
 
-Start with 20-50 cases this week. The suite will grow with every incident, and within a few months it becomes the most valuable asset in your AI project.`,
+Start small: 20 real cases and three metrics this week beat a perfect framework next quarter.`,
     faq: [
-      {
-        q: "What is an LLM eval?",
-        a: "An eval is a set of test inputs with criteria for good outputs, run automatically against an LLM application to measure quality and catch regressions when prompts, models or data change.",
-      },
-      {
-        q: "Is LLM-as-a-judge reliable?",
-        a: "It can be. Research found strong judge models agree with humans over 80% of the time on general chat, but judges show position, verbosity and self-preference biases. Calibrate against human grades before relying on one.",
-      },
-      {
-        q: "How many test cases do I need to start?",
-        a: "Start with 20-50 real cases. Early changes have large effects that a small set detects. Grow to a few hundred as the product matures and add a case for every production incident.",
-      },
-      {
-        q: "What is LLM observability?",
-        a: "It is tracing and monitoring of an AI application in production: every model call, retrieval and tool call with timings, tokens, cost and errors, so you can debug failures and track quality and spend.",
-      },
-      {
-        q: "What are the OpenTelemetry GenAI semantic conventions?",
-        a: "They are a shared vocabulary for tracing generative AI systems, defining spans and attributes for model calls, agents and tools. As of mid-2026 they were still in development status and maintained in a dedicated repository.",
-      },
-      {
-        q: "How do you evaluate a RAG system?",
-        a: "Measure retrieval quality separately (did the right documents come back), then answer faithfulness (are claims supported by those documents), then overall answer quality against expected criteria.",
-      },
-      {
-        q: "Should I log full prompts and responses?",
-        a: "Only where you have a clear need and controls. In healthcare or finance, many teams log metadata by default and store content in a restricted system with short retention to meet DPDP and similar rules.",
-      },
+      { q: "What is LLM evaluation?", a: "LLM evaluation is measuring how well a language model or an LLM application performs its task, using test cases, metrics and graders such as code checks, reference answers, LLM-as-a-judge and human review, plus monitoring of real traffic in production." },
+      { q: "What are the most important LLM evaluation metrics?", a: "It depends on the app. Common ones are correctness or key-fact accuracy, faithfulness to retrieved sources, answer relevance, context precision and recall for RAG, task success and tool-call accuracy for agents, safety and refusal rates, and latency and cost per task." },
+      { q: "What is LLM-as-a-judge?", a: "It is using a language model to grade another model's output against a rubric. Research on MT-Bench found strong judges agree with human preferences over 80% of the time, but they show position, verbosity and self-enhancement biases, so calibrate them against human grades first." },
+      { q: "How do you evaluate an LLM application?", a: "Define what good means for each task, build a test set from real cases, choose a grader per criterion, calibrate any LLM judge against human ratings, run the suite in CI on every change, set thresholds, and monitor production with tracing and user feedback." },
+      { q: "Are BLEU and ROUGE good metrics for LLMs?", a: "Only for narrow tasks. They count word overlap with a reference answer, so they penalise correct answers phrased differently. They suit translation or tightly specified summaries better than open-ended assistants, where faithfulness and correctness checks work better." },
+      { q: "What tools are used for LLM evaluation?", a: "Common choices include Langfuse, Arize Phoenix, Promptfoo, Braintrust, DeepEval, Ragas and MLflow for application evals and tracing, and EleutherAI's lm-evaluation-harness for model benchmarks. Check licences and hosting options before choosing." },
+      { q: "What is the difference between LLM evaluation and LLM observability?", a: "Evaluation measures behaviour on known test cases, usually before release. Observability traces what the system does on real requests in production, including model calls, retrievals, tool calls, costs and errors. You need both." },
     ],
-    cta: {
-      title: "Know your AI app is getting better, not worse",
-      text: "We set up eval suites, calibrated judges and tracing for LLM and RAG systems.",
-      href: "/ai-development/llm-development-services",
-    },
+    cta: {"title":"Shipping an LLM feature you can measure?","text":"We build LLM and RAG systems with eval suites, thresholds and tracing from the first release, so you know when quality moves.","href":"/ai-development/llm-development-services"},
   },
   {
     slug: "prompt-injection-defence-for-ai-agents",
     title: "Prompt Injection Defence for AI Agents: Guardrails That Actually Hold",
     metaTitle: "Prompt Injection Defence for AI Agents: What Works",
-    description:
-      "How to defend AI agents with tool access against prompt injection: the lethal trifecta, why filters fall short, CaMeL-style designs and OWASP guidance.",
-    excerpt:
-      "Prompt injection is unsolved, but it is manageable. Here is how to design agents so a malicious email or web page cannot turn your tools against you.",
+    description: "How to defend AI agents with tool access against prompt injection: the lethal trifecta, why filters fall short, CaMeL-style designs and OWASP guidance.",
+    excerpt: "Prompt injection is unsolved, but it is manageable. Here is how to design agents so a malicious email or web page cannot turn your tools against you.",
     category: "AI & Automation",
-    tags: ["Prompt Injection", "AI Security", "Guardrails", "AI Agents"],
-    keywords: [
-      "prompt injection defence",
-      "prompt injection ai agents",
-      "llm guardrails",
-      "indirect prompt injection",
-      "lethal trifecta ai",
-      "owasp top 10 agentic applications",
-      "ai agent security",
-      "how to prevent prompt injection",
-    ],
+    tags: ["Prompt Injection","AI Security","Guardrails","AI Agents"],
+    keywords: ["prompt injection defence","prompt injection ai agents","llm guardrails","indirect prompt injection","lethal trifecta ai","owasp top 10 agentic applications","ai agent security","how to prevent prompt injection"],
     date: "2026-11-06",
     author: "ai",
     image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1600&q=80",
@@ -1225,57 +1036,24 @@ Prompt injection will not be solved by a better prompt or a single filter. Vendo
 
 Design so that when it does, nothing important happens: break the lethal trifecta, enforce policies in code, keep humans on irreversible actions, and test continuously. Agents built this way can safely do useful work with real data.`,
     faq: [
-      {
-        q: "What is prompt injection?",
-        a: "Prompt injection is when text an AI reads, typed by a user or hidden in an email, web page, document or tool output, contains instructions that override what the AI was supposed to do.",
-      },
-      {
-        q: "What is indirect prompt injection?",
-        a: "It is an injection planted in content the AI will read later, such as a web page or document, rather than typed by the user. It is the main threat for agents that browse, read email or process uploaded files.",
-      },
-      {
-        q: "What is the lethal trifecta in AI security?",
-        a: "Simon Willison's term for an agent that has access to private data, exposure to untrusted content and a way to communicate externally. With all three, injected instructions can make the agent leak data.",
-      },
-      {
-        q: "Can prompt injection be fully prevented?",
-        a: "Not reliably with filters or model training alone; vendors report low but non-zero attack success rates. Architectural controls such as removing capabilities, policy enforcement in code and human approval limit the damage.",
-      },
-      {
-        q: "What is CaMeL?",
-        a: "CaMeL is a Google DeepMind research design that converts a user's request into a program, tracks where each value came from and enforces security policies on tool calls, so untrusted data cannot change what the agent does.",
-      },
-      {
-        q: "What is the OWASP Top 10 for Agentic Applications?",
-        a: "Published in December 2025 by the OWASP GenAI Security Project, it lists ten security risks specific to autonomous AI agents, such as goal hijacking, tool misuse and memory poisoning, as a companion to the LLM Top 10.",
-      },
+      { q: "What is prompt injection?", a: "Prompt injection is when text an AI reads, typed by a user or hidden in an email, web page, document or tool output, contains instructions that override what the AI was supposed to do." },
+      { q: "What is indirect prompt injection?", a: "It is an injection planted in content the AI will read later, such as a web page or document, rather than typed by the user. It is the main threat for agents that browse, read email or process uploaded files." },
+      { q: "What is the lethal trifecta in AI security?", a: "Simon Willison's term for an agent that has access to private data, exposure to untrusted content and a way to communicate externally. With all three, injected instructions can make the agent leak data." },
+      { q: "Can prompt injection be fully prevented?", a: "Not reliably with filters or model training alone; vendors report low but non-zero attack success rates. Architectural controls such as removing capabilities, policy enforcement in code and human approval limit the damage." },
+      { q: "What is CaMeL?", a: "CaMeL is a Google DeepMind research design that converts a user's request into a program, tracks where each value came from and enforces security policies on tool calls, so untrusted data cannot change what the agent does." },
+      { q: "What is the OWASP Top 10 for Agentic Applications?", a: "Published in December 2025 by the OWASP GenAI Security Project, it lists ten security risks specific to autonomous AI agents, such as goal hijacking, tool misuse and memory poisoning, as a companion to the LLM Top 10." },
     ],
-    cta: {
-      title: "Get a threat model for your AI agents",
-      text: "We review agent designs against the lethal trifecta and OWASP guidance, then build the controls in code.",
-      href: "/ai-development/ai-agent-development",
-    },
+    cta: {"title":"Get a threat model for your AI agents","text":"We review agent designs against the lethal trifecta and OWASP guidance, then build the controls in code.","href":"/ai-development/ai-agent-development"},
   },
   {
     slug: "graphrag-agentic-rag-long-context",
     title: "GraphRAG, Agentic RAG and Long Context: What Comes After Basic RAG",
     metaTitle: "GraphRAG vs Agentic RAG vs Long Context: A Guide",
-    description:
-      "When basic RAG is not enough: contextual retrieval, GraphRAG and LazyGraphRAG, agentic RAG and long context windows, with costs, trade-offs and a decision guide",
-    excerpt:
-      "Basic vector search RAG hits a ceiling fast. Here is how contextual retrieval, GraphRAG, agentic RAG and long context compare, and how to choose.",
+    description: "When basic RAG is not enough: contextual retrieval, GraphRAG and LazyGraphRAG, agentic RAG and long context windows, with costs, trade-offs and a decision guide",
+    excerpt: "Basic vector search RAG hits a ceiling fast. Here is how contextual retrieval, GraphRAG, agentic RAG and long context compare, and how to choose.",
     category: "AI & Automation",
-    tags: ["RAG", "GraphRAG", "Agentic RAG", "Long Context"],
-    keywords: [
-      "graphrag",
-      "agentic rag",
-      "long context vs rag",
-      "lazygraphrag",
-      "contextual retrieval",
-      "advanced rag techniques",
-      "context rot",
-      "knowledge graph rag",
-    ],
+    tags: ["RAG","GraphRAG","Agentic RAG","Long Context"],
+    keywords: ["graphrag","agentic rag","long context vs rag","lazygraphrag","contextual retrieval","advanced rag techniques","context rot","knowledge graph rag"],
     date: "2026-11-06",
     author: "ai",
     image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1600&q=80",
@@ -1411,57 +1189,24 @@ The best RAG system in 2026 is rarely a single technique. It is solid hybrid ret
 
 Research has made the trade-offs clearer: graph indexing no longer has to be expensive, and longer context windows do not guarantee better answers. Measure your own failures, then add the pattern that fixes them.`,
     faq: [
-      {
-        q: "What is GraphRAG?",
-        a: "GraphRAG builds a knowledge graph of entities and relationships from your documents, groups it into communities with summaries, and uses that structure to answer global and multi-hop questions that basic vector search handles poorly.",
-      },
-      {
-        q: "What is LazyGraphRAG?",
-        a: "LazyGraphRAG is a Microsoft Research variant that builds the graph with cheaper language processing and defers LLM work to query time. Microsoft reported indexing costs equal to vector RAG and 0.1% of full GraphRAG.",
-      },
-      {
-        q: "What is agentic RAG?",
-        a: "Agentic RAG lets the model use retrieval as a tool: it can rewrite queries, search multiple sources, check results and search again before answering. It handles complex questions at higher cost and latency.",
-      },
-      {
-        q: "Do long context windows make RAG obsolete?",
-        a: "No. Long context works well for small, stable knowledge bases and single long documents, but research such as Chroma's context rot study shows model reliability drops as inputs grow, especially with similar distracting content.",
-      },
-      {
-        q: "What is contextual retrieval?",
-        a: "Contextual retrieval adds a short generated description of each chunk's place in its document before indexing. Anthropic reported it cut retrieval failures by 49%, and by 67% when combined with reranking.",
-      },
-      {
-        q: "Which advanced RAG technique should I try first?",
-        a: "Start with hybrid search, contextual chunk descriptions and reranking. They are cheap and fix most retrieval failures. Add graphs or agents only for the question types that still fail.",
-      },
+      { q: "What is GraphRAG?", a: "GraphRAG builds a knowledge graph of entities and relationships from your documents, groups it into communities with summaries, and uses that structure to answer global and multi-hop questions that basic vector search handles poorly." },
+      { q: "What is LazyGraphRAG?", a: "LazyGraphRAG is a Microsoft Research variant that builds the graph with cheaper language processing and defers LLM work to query time. Microsoft reported indexing costs equal to vector RAG and 0.1% of full GraphRAG." },
+      { q: "What is agentic RAG?", a: "Agentic RAG lets the model use retrieval as a tool: it can rewrite queries, search multiple sources, check results and search again before answering. It handles complex questions at higher cost and latency." },
+      { q: "Do long context windows make RAG obsolete?", a: "No. Long context works well for small, stable knowledge bases and single long documents, but research such as Chroma's context rot study shows model reliability drops as inputs grow, especially with similar distracting content." },
+      { q: "What is contextual retrieval?", a: "Contextual retrieval adds a short generated description of each chunk's place in its document before indexing. Anthropic reported it cut retrieval failures by 49%, and by 67% when combined with reranking." },
+      { q: "Which advanced RAG technique should I try first?", a: "Start with hybrid search, contextual chunk descriptions and reranking. They are cheap and fix most retrieval failures. Add graphs or agents only for the question types that still fail." },
     ],
-    cta: {
-      title: "Upgrade the RAG system you already have",
-      text: "We measure where your retrieval fails and add the pattern that fixes it, without a full rebuild.",
-      href: "/ai-development/rag-development-services",
-    },
+    cta: {"title":"Upgrade the RAG system you already have","text":"We measure where your retrieval fails and add the pattern that fixes it, without a full rebuild.","href":"/ai-development/rag-development-services"},
   },
   {
     slug: "eu-ai-act-and-india-ai-rules-for-business",
     title: "EU AI Act and India's AI Rules: What Businesses Must Do in 2026-27",
     metaTitle: "EU AI Act and India AI Rules: A Business Guide",
-    description:
-      "The EU AI Act timeline after the 2026 Digital Omnibus, what applies now, and India's AI governance guidelines, deepfake labelling and DPDP rules explained.",
-    excerpt:
-      "The EU delayed high-risk AI rules to late 2027, but transparency and GPAI duties already apply. India chose guidelines over a new law. Here is what to do now.",
+    description: "The EU AI Act timeline after the 2026 Digital Omnibus, what applies now, and India's AI governance guidelines, deepfake labelling and DPDP rules explained.",
+    excerpt: "The EU delayed high-risk AI rules to late 2027, but transparency and GPAI duties already apply. India chose guidelines over a new law. Here is what to do now.",
     category: "AI & Automation",
-    tags: ["EU AI Act", "AI Regulation", "India", "Compliance"],
-    keywords: [
-      "eu ai act timeline",
-      "eu ai act digital omnibus",
-      "eu ai act high risk 2027",
-      "ai regulation in india",
-      "india ai governance guidelines",
-      "eu ai act for indian companies",
-      "ai act article 50 transparency",
-      "gpai obligations",
-    ],
+    tags: ["EU AI Act","AI Regulation","India","Compliance"],
+    keywords: ["eu ai act timeline","eu ai act digital omnibus","eu ai act high risk 2027","ai regulation in india","india ai governance guidelines","eu ai act for indian companies","ai act article 50 transparency","gpai obligations"],
     date: "2026-11-06",
     author: "ai",
     image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1600&q=80",
@@ -1583,57 +1328,24 @@ The EU gave businesses more time for high-risk AI, but not for transparency, gen
 
 For most companies the action list is short: know your AI systems, disclose AI to users, label synthetic content, handle personal data properly, and start documenting anything that could be high-risk. Doing that now costs far less than doing it under a deadline.`,
     faq: [
-      {
-        q: "When do EU AI Act high-risk rules apply?",
-        a: "After the 2026 Digital Omnibus, obligations for stand-alone Annex III high-risk systems apply from 2 December 2027, and for AI in regulated products such as medical devices (Annex I) from 2 August 2028.",
-      },
-      {
-        q: "Does the EU AI Act apply to Indian companies?",
-        a: "Yes, if an Indian company places an AI system on the EU market or its AI output is used in the EU. It then has provider or deployer obligations depending on its role.",
-      },
-      {
-        q: "What does Article 50 of the AI Act require?",
-        a: "It requires telling people when they interact with an AI system, disclosing deepfakes and certain AI-generated text, and machine-readable marking of generative AI outputs. It has applied since 2 August 2026, with a grace period to December 2026 for marking existing systems.",
-      },
-      {
-        q: "Does India have an AI law?",
-        a: "No standalone AI law. India relies on the November 2025 AI Governance Guidelines, existing laws such as the IT Act and DPDP Act, amended IT Rules on synthetic content, and sector regulators.",
-      },
-      {
-        q: "Do Indian rules require labelling AI-generated content?",
-        a: "Yes. Amendments to the IT Rules that came into force on 20 February 2026 define synthetically generated information and require prominent labelling, including through metadata or identifiers.",
-      },
-      {
-        q: "Is hospital software high-risk under the EU AI Act?",
-        a: "Most operational software, such as scheduling or billing assistants, is not. AI that is or forms part of a medical device can be high-risk under Annex I, with obligations applying from August 2028.",
-      },
+      { q: "When do EU AI Act high-risk rules apply?", a: "After the 2026 Digital Omnibus, obligations for stand-alone Annex III high-risk systems apply from 2 December 2027, and for AI in regulated products such as medical devices (Annex I) from 2 August 2028." },
+      { q: "Does the EU AI Act apply to Indian companies?", a: "Yes, if an Indian company places an AI system on the EU market or its AI output is used in the EU. It then has provider or deployer obligations depending on its role." },
+      { q: "What does Article 50 of the AI Act require?", a: "It requires telling people when they interact with an AI system, disclosing deepfakes and certain AI-generated text, and machine-readable marking of generative AI outputs. It has applied since 2 August 2026, with a grace period to December 2026 for marking existing systems." },
+      { q: "Does India have an AI law?", a: "No standalone AI law. India relies on the November 2025 AI Governance Guidelines, existing laws such as the IT Act and DPDP Act, amended IT Rules on synthetic content, and sector regulators." },
+      { q: "Do Indian rules require labelling AI-generated content?", a: "Yes. Amendments to the IT Rules that came into force on 20 February 2026 define synthetically generated information and require prominent labelling, including through metadata or identifiers." },
+      { q: "Is hospital software high-risk under the EU AI Act?", a: "Most operational software, such as scheduling or billing assistants, is not. AI that is or forms part of a medical device can be high-risk under Annex I, with obligations applying from August 2028." },
     ],
-    cta: {
-      title: "Build AI that is ready for the rules",
-      text: "We design AI systems with disclosure, logging, evaluation and data protection built in from day one.",
-      href: "/ai-development/ai-development-services",
-    },
+    cta: {"title":"Build AI that is ready for the rules","text":"We design AI systems with disclosure, logging, evaluation and data protection built in from day one.","href":"/ai-development/ai-development-services"},
   },
   {
     slug: "llm-cost-optimization-caching-routing",
     title: "LLM Cost Optimization: Prompt Caching, Batching and Model Routing",
     metaTitle: "LLM Cost Optimization: Caching, Batching, Routing",
-    description:
-      "Cut LLM API costs without hurting quality: prompt caching, batch APIs, model routing, context trimming and self-hosting, with real discount figures and a plan.",
-    excerpt:
-      "LLM bills grow quietly with usage. Here are the levers that actually cut cost, from prompt caching and batch APIs to routing between models, and how to apply them safely.",
+    description: "Cut LLM API costs without hurting quality: prompt caching, batch APIs, model routing, context trimming and self-hosting, with real discount figures and a plan.",
+    excerpt: "LLM bills grow quietly with usage. Here are the levers that actually cut cost, from prompt caching and batch APIs to routing between models, and how to apply them safely.",
     category: "Product Engineering",
-    tags: ["LLM Cost", "Prompt Caching", "Model Routing", "LLMOps"],
-    keywords: [
-      "llm cost optimization",
-      "reduce llm api costs",
-      "prompt caching",
-      "llm model routing",
-      "batch api discount",
-      "llm token cost",
-      "ai agent cost",
-      "llm cost per request",
-    ],
+    tags: ["LLM Cost","Prompt Caching","Model Routing","LLMOps"],
+    keywords: ["llm cost optimization","reduce llm api costs","prompt caching","llm model routing","batch api discount","llm token cost","ai agent cost","llm cost per request"],
     date: "2026-11-06",
     author: "ai",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1600&q=80",
@@ -1786,36 +1498,14 @@ LLM costs are mostly a design problem, not a pricing problem. Stable prompt pref
 
 Measure cost per successful task, apply the safe levers first, and keep your evaluation suite running so savings never come at the expense of quality.`,
     faq: [
-      {
-        q: "How can I reduce LLM API costs?",
-        a: "Use prompt caching for repeated prefixes, send non-urgent work through batch APIs, route simple requests to smaller models, trim retrieved context and history, limit output length, and cache common answers.",
-      },
-      {
-        q: "How much does prompt caching save?",
-        a: "On Anthropic's API, cache reads cost 0.1 times the base input price for standard models, and less on some newer ones, while cache writes cost 1.25 or 2 times base depending on lifetime. Savings depend on how much of each prompt is a stable prefix.",
-      },
-      {
-        q: "What is a batch API?",
-        a: "A batch API processes many requests asynchronously at a discount. Both Anthropic and OpenAI charge 50% of standard prices for batch work, which suits overnight processing, evaluations and bulk extraction.",
-      },
-      {
-        q: "What is LLM model routing?",
-        a: "Routing sends each request, or each step in an agent, to the cheapest model that can handle it well. Research such as RouteLLM showed routers can more than halve costs while keeping most of the strong model's quality.",
-      },
-      {
-        q: "Why are AI agents so expensive to run?",
-        a: "Agents make many model calls per task and resend instructions, tool definitions and history each time. Anthropic reported agents using about 4 times the tokens of chat and multi-agent systems about 15 times.",
-      },
-      {
-        q: "Is semantic caching safe?",
-        a: "Only for low-risk, non-personal content. Semantic caching can return an answer to a similar but different question, so expire entries when data changes and never share cached personal data across users.",
-      },
+      { q: "How can I reduce LLM API costs?", a: "Use prompt caching for repeated prefixes, send non-urgent work through batch APIs, route simple requests to smaller models, trim retrieved context and history, limit output length, and cache common answers." },
+      { q: "How much does prompt caching save?", a: "On Anthropic's API, cache reads cost 0.1 times the base input price for standard models, and less on some newer ones, while cache writes cost 1.25 or 2 times base depending on lifetime. Savings depend on how much of each prompt is a stable prefix." },
+      { q: "What is a batch API?", a: "A batch API processes many requests asynchronously at a discount. Both Anthropic and OpenAI charge 50% of standard prices for batch work, which suits overnight processing, evaluations and bulk extraction." },
+      { q: "What is LLM model routing?", a: "Routing sends each request, or each step in an agent, to the cheapest model that can handle it well. Research such as RouteLLM showed routers can more than halve costs while keeping most of the strong model's quality." },
+      { q: "Why are AI agents so expensive to run?", a: "Agents make many model calls per task and resend instructions, tool definitions and history each time. Anthropic reported agents using about 4 times the tokens of chat and multi-agent systems about 15 times." },
+      { q: "Is semantic caching safe?", a: "Only for low-risk, non-personal content. Semantic caching can return an answer to a similar but different question, so expire entries when data changes and never share cached personal data across users." },
     ],
-    cta: {
-      title: "Get a cost review of your AI features",
-      text: "We trace your LLM usage, find the expensive paths and apply caching, batching and routing without hurting quality.",
-      href: "/ai-development/llm-development-services",
-    },
+    cta: {"title":"Get a cost review of your AI features","text":"We trace your LLM usage, find the expensive paths and apply caching, batching and routing without hurting quality.","href":"/ai-development/llm-development-services"},
   },
 ]
 export default posts

@@ -4,22 +4,11 @@ const posts = [
     slug: "hospital-command-centre-patient-flow",
     title: "Hospital Command Centre: How Capacity and Patient Flow Hubs Really Work",
     metaTitle: "Hospital Command Centre: Patient Flow That Works",
-    description:
-      "How a hospital command centre runs beds, transfers and discharges in real time, what Michigan and Sutter actually achieved, and how Indian hospitals can start.",
-    excerpt:
-      "What a hospital command centre does, the published results from Michigan Medicine and Sutter Health, and a realistic way for Indian hospitals to build a small version first.",
+    description: "How a hospital command centre runs beds, transfers and discharges in real time, what Michigan and Sutter actually achieved, and how Indian hospitals can start.",
+    excerpt: "What a hospital command centre does, the published results from Michigan Medicine and Sutter Health, and a realistic way for Indian hospitals to build a small version first.",
     category: "Hospital Management",
-    tags: ["Command Centre", "Patient Flow", "Bed Management", "Capacity"],
-    keywords: [
-      "hospital command centre",
-      "hospital command center",
-      "patient flow management",
-      "hospital capacity management",
-      "bed management command centre",
-      "ed boarding reduction",
-      "hospital operations centre",
-      "real time bed tracking",
-    ],
+    tags: ["Command Centre","Patient Flow","Bed Management","Capacity"],
+    keywords: ["hospital command centre","hospital command center","patient flow management","hospital capacity management","bed management command centre","ed boarding reduction","hospital operations centre","real time bed tracking"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&q=80",
@@ -145,57 +134,24 @@ At Algon, we build hospital software around how each hospital already runs. For 
 
 A hospital command centre works when a small, empowered team sees a reliable live picture and has clear rules for acting on it. Michigan's and Sutter's published numbers show the gains are real, but they come mostly from standard workflows and centralised decisions. For most Indian hospitals, the right first step is a patient flow desk with a real-time bed board and an expected-discharge list, not a video wall. Get the data and decision rights right, and the technology can grow from there.`,
     faq: [
-      {
-        q: "What is a hospital command centre?",
-        a: "A central team and room that monitors beds, admissions, transfers and discharges in real time across a hospital or group, and has the authority to assign beds and escalate delays. It combines live data, shared dashboards, trained staff and standard workflows.",
-      },
-      {
-        q: "Do hospital command centres actually improve patient flow?",
-        a: "Published results from large systems are positive. University of Michigan Health reported bed efficiency equal to 63 extra adult beds and a 37% cut in ED time to bed assignment over two years. These are self-reported, non-randomised results, so gains vary by starting point.",
-      },
-      {
-        q: "How much does a hospital command centre cost?",
-        a: "It ranges widely. Michigan reported about $2.1 million to build and $1.5 million a year to staff. A small Indian hospital can start with a patient flow desk, a live bed board and one coordinator per shift; integration work and staff time are the main costs.",
-      },
-      {
-        q: "Is AI necessary for a command centre?",
-        a: "No. Most of the gains come from real-time data and centralised decisions. AI helps later with discharge prediction, census forecasting and bed placement suggestions, but only once bed and ADT data are reliable.",
-      },
-      {
-        q: "What data does a command centre need from the HMS?",
-        a: "Live bed status including cleaning and blocked states, admission, discharge and transfer events, expected discharges, pending discharge tasks such as billing and TPA approval, and ED census with timestamps.",
-      },
-      {
-        q: "Can a small hospital in India run a command centre?",
-        a: "Yes, in a scaled-down form. A nursing supervisor per shift with authority over bed allocation, a real-time bed board, an expected-discharge list and a daily huddle delivers much of the value without a large room or team.",
-      },
+      { q: "What is a hospital command centre?", a: "A central team and room that monitors beds, admissions, transfers and discharges in real time across a hospital or group, and has the authority to assign beds and escalate delays. It combines live data, shared dashboards, trained staff and standard workflows." },
+      { q: "Do hospital command centres actually improve patient flow?", a: "Published results from large systems are positive. University of Michigan Health reported bed efficiency equal to 63 extra adult beds and a 37% cut in ED time to bed assignment over two years. These are self-reported, non-randomised results, so gains vary by starting point." },
+      { q: "How much does a hospital command centre cost?", a: "It ranges widely. Michigan reported about $2.1 million to build and $1.5 million a year to staff. A small Indian hospital can start with a patient flow desk, a live bed board and one coordinator per shift; integration work and staff time are the main costs." },
+      { q: "Is AI necessary for a command centre?", a: "No. Most of the gains come from real-time data and centralised decisions. AI helps later with discharge prediction, census forecasting and bed placement suggestions, but only once bed and ADT data are reliable." },
+      { q: "What data does a command centre need from the HMS?", a: "Live bed status including cleaning and blocked states, admission, discharge and transfer events, expected discharges, pending discharge tasks such as billing and TPA approval, and ED census with timestamps." },
+      { q: "Can a small hospital in India run a command centre?", a: "Yes, in a scaled-down form. A nursing supervisor per shift with authority over bed allocation, a real-time bed board, an expected-discharge list and a daily huddle delivers much of the value without a large room or team." },
     ],
-    cta: {
-      title: "Build a live bed and patient flow board",
-      text: "We help hospitals make bed, discharge and transfer data reliable and visible in real time, starting from the systems you already run.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Build a live bed and patient flow board","text":"We help hospitals make bed, discharge and transfer data reliable and visible in real time, starting from the systems you already run.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "virtual-nursing-programme-for-hospitals",
     title: "Virtual Nursing in Hospitals: What the 2025 Evidence Says Before You Start",
     metaTitle: "Virtual Nursing in Hospitals: 2025 Evidence",
-    description:
-      "Virtual nursing and remote sitters explained: what virtual nurses do, what the 2025 Penn and UNC studies found, the tech you need and how to pilot it safely.",
-    excerpt:
-      "Virtual nurses can help with admissions, discharges and observation, but the 2025 evidence is mixed. Here is what works, what does not, and how to pilot it properly.",
+    description: "Virtual nursing and remote sitters explained: what virtual nurses do, what the 2025 Penn and UNC studies found, the tech you need and how to pilot it safely.",
+    excerpt: "Virtual nurses can help with admissions, discharges and observation, but the 2025 evidence is mixed. Here is what works, what does not, and how to pilot it properly.",
     category: "Hospital Management",
-    tags: ["Virtual Nursing", "Nursing", "Telehealth", "Patient Safety"],
-    keywords: [
-      "virtual nursing",
-      "virtual nursing program",
-      "virtual nurse hospital",
-      "remote patient sitter",
-      "virtual sitter",
-      "tele nursing india",
-      "inpatient virtual care",
-      "nurse staffing shortage technology",
-    ],
+    tags: ["Virtual Nursing","Nursing","Telehealth","Patient Safety"],
+    keywords: ["virtual nursing","virtual nursing program","virtual nurse hospital","remote patient sitter","virtual sitter","tele nursing india","inpatient virtual care","nurse staffing shortage technology"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1600&q=80",
@@ -340,57 +296,24 @@ Virtual nursing depends on ordinary hospital software doing its job: an accurate
 
 Virtual nursing is no longer a novelty, and the 2025 evidence gives a clear picture. Experienced remote nurses doing well-defined tasks, especially at admission, can shorten stays and reduce readmissions. But bedside nurses often do not feel the benefit, and there is no evidence that virtual nurses can replace in-person staff. For Indian hospitals, the strongest case is quality and retention of senior nurses, not cost cutting. Start with one ward, one task and honest measurement.`,
     faq: [
-      {
-        q: "What is virtual nursing?",
-        a: "Virtual nursing is a model where an experienced registered nurse supports bedside teams remotely through in-room cameras, microphones and screens, handling tasks such as admission assessments, discharge teaching, medication checks and patient observation.",
-      },
-      {
-        q: "Does virtual nursing reduce nurse workload?",
-        a: "Not reliably. In a December 2025 survey of 880 hospital nurses published in JAMA Network Open, 57% said virtual nursing did not reduce their workload and 10% said it made it worse.",
-      },
-      {
-        q: "Does virtual nursing improve patient outcomes?",
-        a: "Some evidence says yes when it is designed well. A UNC study of about 28,000 inpatient encounters found length of stay fell about 7% and readmissions about 2%, with benefits concentrated where virtual nurses were more experienced than bedside nurses.",
-      },
-      {
-        q: "What is the difference between a virtual nurse and a virtual sitter?",
-        a: "A virtual nurse is a registered nurse doing clinical tasks such as admissions and discharge teaching. A virtual sitter is a trained observer watching several rooms on video for fall risk or unsafe behaviour and calling bedside staff when needed.",
-      },
-      {
-        q: "What technology do you need for virtual nursing?",
-        a: "In-room cameras with two-way audio and a screen, reliable Wi-Fi or wired network, a nurse workstation, task routing between bedside and virtual nurses, documentation in the same HMS or EHR, and audit logs for privacy.",
-      },
-      {
-        q: "Can Indian hospitals use virtual nursing?",
-        a: "Yes, with adaptation. The strongest uses are multilingual discharge education, admission assessments and using experienced nurses across several wards. Camera use must comply with the DPDP Act 2023 and DPDP Rules 2025.",
-      },
+      { q: "What is virtual nursing?", a: "Virtual nursing is a model where an experienced registered nurse supports bedside teams remotely through in-room cameras, microphones and screens, handling tasks such as admission assessments, discharge teaching, medication checks and patient observation." },
+      { q: "Does virtual nursing reduce nurse workload?", a: "Not reliably. In a December 2025 survey of 880 hospital nurses published in JAMA Network Open, 57% said virtual nursing did not reduce their workload and 10% said it made it worse." },
+      { q: "Does virtual nursing improve patient outcomes?", a: "Some evidence says yes when it is designed well. A UNC study of about 28,000 inpatient encounters found length of stay fell about 7% and readmissions about 2%, with benefits concentrated where virtual nurses were more experienced than bedside nurses." },
+      { q: "What is the difference between a virtual nurse and a virtual sitter?", a: "A virtual nurse is a registered nurse doing clinical tasks such as admissions and discharge teaching. A virtual sitter is a trained observer watching several rooms on video for fall risk or unsafe behaviour and calling bedside staff when needed." },
+      { q: "What technology do you need for virtual nursing?", a: "In-room cameras with two-way audio and a screen, reliable Wi-Fi or wired network, a nurse workstation, task routing between bedside and virtual nurses, documentation in the same HMS or EHR, and audit logs for privacy." },
+      { q: "Can Indian hospitals use virtual nursing?", a: "Yes, with adaptation. The strongest uses are multilingual discharge education, admission assessments and using experienced nurses across several wards. Camera use must comply with the DPDP Act 2023 and DPDP Rules 2025." },
     ],
-    cta: {
-      title: "Plan a virtual nursing pilot on solid foundations",
-      text: "We connect nursing records, task lists and video tools so remote and bedside nurses work from the same patient information.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Plan a virtual nursing pilot on solid foundations","text":"We connect nursing records, task lists and video tools so remote and bedside nurses work from the same patient information.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "hospital-at-home-programme-guide",
     title: "Hospital at Home: How Acute Care at Home Works in the US and India",
     metaTitle: "Hospital at Home: Acute Care at Home Explained",
-    description:
-      "Hospital at home explained: the US CMS waiver extended to 2030, the daily visit and 30-minute response rules, and what Indian hospitals need to run it safely.",
-    excerpt:
-      "What hospital at home is, how the US Acute Hospital Care at Home waiver works after its 2026 extension, and what Indian hospitals need before offering acute care at home.",
+    description: "Hospital at home explained: the US CMS waiver extended to 2030, the daily visit and 30-minute response rules, and what Indian hospitals need to run it safely.",
+    excerpt: "What hospital at home is, how the US Acute Hospital Care at Home waiver works after its 2026 extension, and what Indian hospitals need before offering acute care at home.",
     category: "Hospital Management",
-    tags: ["Hospital at Home", "Home Care", "Care Models", "CMS"],
-    keywords: [
-      "hospital at home",
-      "hospital at home program",
-      "acute hospital care at home",
-      "hospital at home waiver",
-      "home hospitalization india",
-      "home healthcare india hospital",
-      "hospital at home technology",
-      "acute care at home",
-    ],
+    tags: ["Hospital at Home","Home Care","Care Models","CMS"],
+    keywords: ["hospital at home","hospital at home program","acute hospital care at home","hospital at home waiver","home hospitalization india","home healthcare india hospital","hospital at home technology","acute care at home"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=1600&q=80",
@@ -522,57 +445,24 @@ Hospital at home multiplies the need for good scheduling, routing, monitoring an
 
 Hospital at home is now an established model in the US, with a waiver secured to 2030 and hundreds of approved programmes. Its rules (two daily in-person visits, daily clinical review, 24/7 contact and a 30-minute emergency response) offer a practical safety standard anywhere. In India, the payer route is still the main gap, but hospital-anchored home care, tele-ICU and remote monitoring already provide most of the building blocks. A hospital that starts with one condition, one coordination desk and a single shared record can learn the model safely.`,
     faq: [
-      {
-        q: "What is hospital at home?",
-        a: "Hospital at home is inpatient-level acute care delivered in a patient's home instead of a ward. The patient is formally admitted, receives daily clinical review and in-person visits, is monitored remotely, and has access to a rapid emergency response.",
-      },
-      {
-        q: "Has the US hospital at home waiver been extended?",
-        a: "Yes. The Acute Hospital Care at Home waiver was extended through September 30, 2030 by the Consolidated Appropriations Act, 2026, signed on February 3, 2026, after a brief lapse earlier that year.",
-      },
-      {
-        q: "What are the requirements of the CMS hospital at home waiver?",
-        a: "Patients must be admitted from an emergency department or inpatient bed, receive an in-person initial assessment, daily RN and physician or advanced practitioner review, at least two in-person clinician visits a day, immediate audio access to the team, and emergency response within 30 minutes.",
-      },
-      {
-        q: "Is hospital at home available in India?",
-        a: "Not as a formal payer-backed programme. Indian hospitals offer hospital-anchored home care, post-discharge monitoring and home nursing, and some can deliver acute care at home on a self-pay or negotiated basis.",
-      },
-      {
-        q: "Which patients are suitable for hospital at home?",
-        a: "Medically stable patients with conditions such as heart failure exacerbation, COPD flare-up, pneumonia or cellulitis, who have a safe home and a caregiver, and who live within reach of the visiting and emergency teams.",
-      },
-      {
-        q: "What technology does hospital at home need?",
-        a: "Validated vital-sign devices, a monitoring dashboard with alerts, video and phone access to a coordination hub, scheduling and routing for field staff, and the home admission recorded in the same HMS as ward patients.",
-      },
+      { q: "What is hospital at home?", a: "Hospital at home is inpatient-level acute care delivered in a patient's home instead of a ward. The patient is formally admitted, receives daily clinical review and in-person visits, is monitored remotely, and has access to a rapid emergency response." },
+      { q: "Has the US hospital at home waiver been extended?", a: "Yes. The Acute Hospital Care at Home waiver was extended through September 30, 2030 by the Consolidated Appropriations Act, 2026, signed on February 3, 2026, after a brief lapse earlier that year." },
+      { q: "What are the requirements of the CMS hospital at home waiver?", a: "Patients must be admitted from an emergency department or inpatient bed, receive an in-person initial assessment, daily RN and physician or advanced practitioner review, at least two in-person clinician visits a day, immediate audio access to the team, and emergency response within 30 minutes." },
+      { q: "Is hospital at home available in India?", a: "Not as a formal payer-backed programme. Indian hospitals offer hospital-anchored home care, post-discharge monitoring and home nursing, and some can deliver acute care at home on a self-pay or negotiated basis." },
+      { q: "Which patients are suitable for hospital at home?", a: "Medically stable patients with conditions such as heart failure exacerbation, COPD flare-up, pneumonia or cellulitis, who have a safe home and a caregiver, and who live within reach of the visiting and emergency teams." },
+      { q: "What technology does hospital at home need?", a: "Validated vital-sign devices, a monitoring dashboard with alerts, video and phone access to a coordination hub, scheduling and routing for field staff, and the home admission recorded in the same HMS as ward patients." },
     ],
-    cta: {
-      title: "Design virtual beds and home-visit workflows",
-      text: "We extend hospital software to cover home admissions, field visits and remote monitoring without creating a separate record.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Design virtual beds and home-visit workflows","text":"We extend hospital software to cover home admissions, field visits and remote monitoring without creating a separate record.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "remote-patient-monitoring-after-discharge",
     title: "Remote Patient Monitoring After Discharge: Programmes That Actually Work",
     metaTitle: "Remote Patient Monitoring After Discharge (Guide)",
-    description:
-      "How post-discharge remote patient monitoring works: devices, alert rules, staffing, the 2026 US RPM codes, TIM-HF2 evidence and a practical plan for India.",
-    excerpt:
-      "A practical guide to remote patient monitoring after discharge: who to enrol, which readings to collect, how to staff alerts, what the evidence shows, and how payment works in the US and India.",
+    description: "How post-discharge remote patient monitoring works: devices, alert rules, staffing, the 2026 US RPM codes, TIM-HF2 evidence and a practical plan for India.",
+    excerpt: "A practical guide to remote patient monitoring after discharge: who to enrol, which readings to collect, how to staff alerts, what the evidence shows, and how payment works in the US and India.",
     category: "Healthcare IT",
-    tags: ["Remote Monitoring", "RPM", "Readmissions", "Post-Discharge"],
-    keywords: [
-      "remote patient monitoring",
-      "remote patient monitoring after discharge",
-      "rpm program for hospitals",
-      "post discharge monitoring",
-      "remote monitoring india",
-      "rpm cpt codes 2026",
-      "reduce hospital readmissions technology",
-      "home vital signs monitoring",
-    ],
+    tags: ["Remote Monitoring","RPM","Readmissions","Post-Discharge"],
+    keywords: ["remote patient monitoring","remote patient monitoring after discharge","rpm program for hospitals","post discharge monitoring","remote monitoring india","rpm cpt codes 2026","reduce hospital readmissions technology","home vital signs monitoring"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600&q=80",
@@ -715,246 +605,177 @@ At Algon, we connect monitoring devices and platforms to the [hospital managemen
 
 Remote patient monitoring after discharge works when it is a structured clinical service: carefully selected patients, a small set of meaningful readings, tuned alert rules, a named team that acts every day, and data that lands in the patient record. The US has made billing more flexible in 2026 while regulators watch for programmes that bill without delivering. In India, the model is funded through packages and subscriptions, and the business case rests on fewer readmissions. Start with one condition, measure honestly, and grow from there.`,
     faq: [
-      {
-        q: "What is remote patient monitoring after discharge?",
-        a: "It is a programme where patients go home with connected devices such as a blood pressure cuff, scale or pulse oximeter, send readings daily, and a nurse-led team acts on readings that cross agreed limits to prevent deterioration and readmission.",
-      },
-      {
-        q: "Does remote patient monitoring reduce readmissions?",
-        a: "Structured programmes can help. The TIM-HF2 trial of 1,571 heart failure patients found fewer days lost to unplanned cardiovascular admissions or death (17.8 vs 24.2 days a year), mainly through lower mortality. Results depend on daily review and clear actions.",
-      },
-      {
-        q: "What are the new RPM CPT codes for 2026?",
-        a: "The CY 2026 Medicare Physician Fee Schedule added 99445 for device supply with 2 to 15 days of data in 30 days, and 99470 for the first 10 minutes of monthly treatment management. Check CMS rates for your locality.",
-      },
-      {
-        q: "Is remote patient monitoring reimbursed in India?",
-        a: "There is no dedicated RPM code in India. Hospitals usually fund it through post-discharge packages, chronic care subscriptions, corporate or insurer wellness programmes, or as part of their readmission reduction strategy.",
-      },
-      {
-        q: "Which patients should be enrolled in RPM?",
-        a: "Patients with conditions where vital signs change before deterioration and where the team can act, such as heart failure, COPD, early post-surgical recovery, and hypertension or diabetes after an admission.",
-      },
-      {
-        q: "How many staff does an RPM programme need?",
-        a: "For 50 to 100 active patients, typically one nurse coordinator per shift reviewing worklists, a named doctor per specialty for escalation, and trained staff to set up devices before discharge.",
-      },
+      { q: "What is remote patient monitoring after discharge?", a: "It is a programme where patients go home with connected devices such as a blood pressure cuff, scale or pulse oximeter, send readings daily, and a nurse-led team acts on readings that cross agreed limits to prevent deterioration and readmission." },
+      { q: "Does remote patient monitoring reduce readmissions?", a: "Structured programmes can help. The TIM-HF2 trial of 1,571 heart failure patients found fewer days lost to unplanned cardiovascular admissions or death (17.8 vs 24.2 days a year), mainly through lower mortality. Results depend on daily review and clear actions." },
+      { q: "What are the new RPM CPT codes for 2026?", a: "The CY 2026 Medicare Physician Fee Schedule added 99445 for device supply with 2 to 15 days of data in 30 days, and 99470 for the first 10 minutes of monthly treatment management. Check CMS rates for your locality." },
+      { q: "Is remote patient monitoring reimbursed in India?", a: "There is no dedicated RPM code in India. Hospitals usually fund it through post-discharge packages, chronic care subscriptions, corporate or insurer wellness programmes, or as part of their readmission reduction strategy." },
+      { q: "Which patients should be enrolled in RPM?", a: "Patients with conditions where vital signs change before deterioration and where the team can act, such as heart failure, COPD, early post-surgical recovery, and hypertension or diabetes after an admission." },
+      { q: "How many staff does an RPM programme need?", a: "For 50 to 100 active patients, typically one nurse coordinator per shift reviewing worklists, a named doctor per specialty for escalation, and trained staff to set up devices before discharge." },
     ],
-    cta: {
-      title: "Bring home monitoring data into your hospital record",
-      text: "We connect devices, alert worklists and patient messaging to your HMS so post-discharge monitoring becomes part of normal care.",
-      href: "/healthcare/healthcare-integration",
-    },
+    cta: {"title":"Bring home monitoring data into your hospital record","text":"We connect devices, alert worklists and patient messaging to your HMS so post-discharge monitoring becomes part of normal care.","href":"/healthcare/healthcare-integration"},
   },
   {
     slug: "rtls-asset-tracking-in-hospitals",
-    title: "RTLS in Hospitals: Asset Tracking, Smart Wards and What to Build First",
-    metaTitle: "RTLS in Hospitals: Asset Tracking and Smart Wards",
-    description:
-      "A practical guide to RTLS and IoT in hospitals: BLE, RFID, UWB and infrared compared, real results from Sengkang General Hospital, costs, and where to start.",
-    excerpt:
-      "How real-time location systems and connected devices work in hospitals, which technology fits which job, what real deployments achieved, and how Indian hospitals can start small.",
+    title: "Hospital Asset Tracking: RTLS in Healthcare, Costs, ROI and How to Start",
+    metaTitle: "Hospital Asset Tracking and RTLS: Costs, ROI, How to Start",
+    description: "Hospital asset tracking explained: RTLS technologies compared (BLE, RFID, infrared, UWB), real results, indicative costs, a worked ROI model and how to start.",
+    excerpt: "How hospital asset tracking and RTLS in healthcare work, which technology fits which job, what tags and infrastructure cost, how to build the ROI case, and where to start.",
     category: "Healthcare IT",
-    tags: ["RTLS", "Asset Tracking", "IoT", "Smart Hospital"],
-    keywords: [
-      "rtls in hospitals",
-      "hospital asset tracking",
-      "real time location system hospital",
-      "smart hospital technology",
-      "medical equipment tracking",
-      "rfid hospital",
-      "ble asset tracking hospital",
-      "iot in hospitals india",
-    ],
+    tags: ["RTLS","Asset Tracking","Medical Equipment","Smart Hospital"],
+    keywords: ["hospital asset tracking","rtls in healthcare","hospital asset tracking system","hospital equipment tracking","medical equipment tracking system","rtls in hospitals","rtls healthcare solutions","hospital asset management software","ble asset tracking hospital"],
     date: "2026-11-06",
+    updated: "2026-11-19",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1600&q=80",
-    imageAlt: "Long hospital corridor where tagged equipment and staff movement can be tracked by an RTLS",
-    content: `**RTLS in hospitals** (real-time location systems) means attaching small tags to equipment, patients or staff, and using sensors in the building to show where each tag is, on a map, in near real time. The most common first use is asset tracking: finding infusion pumps, wheelchairs, monitors and defibrillators without sending nurses on a search through every ward.
+    imageAlt: "Long hospital corridor where tagged medical equipment can be located with an RTLS asset tracking system",
+    content: `**Hospital asset tracking** is the use of tags on medical equipment, such as infusion pumps, monitors, wheelchairs and defibrillators, together with sensors in the building, to show where each item is on a map in near real time. The technology behind it is called a real-time location system (RTLS). In healthcare, RTLS answers the question nurses ask every shift: where is the pump?
 
-RTLS has been around for over a decade, but what has changed is cost, accuracy and what hospitals do with the data. Bluetooth Low Energy (BLE) tags and gateways are far cheaper than earlier systems, and hospitals are using location data for operating theatre status boards, contact tracing, hand hygiene monitoring and patient flow, not just finding lost pumps.
+Asset tracking is the most common and most reliable first use of RTLS in healthcare. Once the infrastructure is in place, the same system can show patient status in theatres, protect staff with duress badges, monitor fridge temperatures and support contact tracing. The catch is that location data only saves money when it changes how equipment is returned, maintained and bought.
 
-This guide explains the main technologies, the published results from a well-documented deployment, the jobs RTLS does well and badly, costs, and a practical starting plan for Indian hospitals.
+This guide compares the technologies, summarises published results, gives indicative costs, walks through a worked ROI model and sets out a phased plan for hospitals in India, the UAE, the US and the UK.
 
-## What RTLS actually solves
+## What is RTLS in healthcare?
 
-Most hospitals lose time and money in three ways that location data can address:
+> **Definition:** RTLS in healthcare is a system of tags, fixed sensors or gateways, and location software that identifies where tagged equipment, patients or staff are inside a hospital, usually to room or zone level, and feeds that location into dashboards and hospital systems.
 
-- **Searching for equipment.** Nurses and biomedical staff spend time looking for pumps, monitors and wheelchairs, especially during shift changes and maintenance rounds.
-- **Over-buying and hoarding.** When equipment is hard to find, wards keep private stocks, and the hospital buys more than it needs.
-- **Not knowing where patients are in a process.** In OT complexes and emergency departments, staff lose track of whether a patient is in pre-op, in theatre or in recovery.
+A typical hospital asset tracking system has four parts:
 
-Newer uses build on the same infrastructure: staff duress badges, hand hygiene compliance, infant security, temperature monitoring for vaccine and blood fridges, and contact tracing.
+1. **Tags** attached to equipment (or worn as badges), usually battery-powered and transmitting every few seconds.
+2. **Location infrastructure:** gateways, readers or room sensors that hear the tags.
+3. **A location engine** that turns signals into a position on a floor map.
+4. **Applications and integrations:** search screens, alerts, utilisation reports, and links to the biomedical asset register, inventory and HMS.
 
-## The technologies compared
+The fourth part is where most of the value sits and where most deployments are weakest.
+
+## What hospital asset tracking solves
+
+Hospitals lose time and money on equipment in three predictable ways:
+
+- **Search time.** Nurses and biomedical engineers hunt for pumps, monitors and wheelchairs, especially at shift change and during maintenance rounds.
+- **Hoarding and over-buying.** When equipment is hard to find, wards keep private stock, average utilisation stays low, and the hospital buys more units than it needs.
+- **Missed maintenance and recalls.** Devices due for preventive maintenance or affected by a recall cannot be found quickly, which matters for patient safety and for NABH, JCI or CQC inspections.
+
+Beyond equipment, RTLS also supports patient status in OT and emergency departments, staff duress alarms, infant security, hand hygiene monitoring and temperature monitoring for drug, vaccine and blood fridges.
+
+## RTLS technologies compared
 
 There is no single best RTLS technology. Each trades accuracy, cost and infrastructure differently.
 
 | Technology | Typical accuracy | Best for | Trade-offs |
 |---|---|---|---|
-| Passive RFID | Doorway or reader zone | Linen, instruments, stock | Only detects at readers |
-| Active RFID / BLE | Room or zone level | Equipment, wheelchairs, staff | Battery changes; room-level only |
-| BLE with dense gateways | Room, sometimes bed-bay | Most hospital asset use | Needs many gateways |
-| Infrared / ultrasound add-on | Room-certain, bed-level | Clinical workflow, hand hygiene | More hardware, higher cost |
-| Ultra-wideband (UWB) | Sub-metre | High-precision uses | Expensive, more infrastructure |
+| Passive RFID | Doorway or reader zone | Linen, instruments, consumables | Only detects items passing readers |
+| BLE (Bluetooth Low Energy) | Room or zone | Most equipment tracking | Needs enough gateways; batteries |
+| BLE plus infrared or ultrasound | Room-certain, sometimes bed-bay | Clinical workflow, hand hygiene | Hardware in every room; higher cost |
+| Ultra-wideband (UWB) | Sub-metre | High-precision tracking | Expensive infrastructure |
 | Wi-Fi based | Floor or zone | Basic tracking on existing Wi-Fi | Lower accuracy |
 
-> **Key takeaway:** Choose the technology for the question you need answered. "Which room is the pump in?" needs much less precision, and money, than "which bed is the pump attached to?"
+> **Key takeaway:** Choose the technology for the question you need answered. "Which room is the pump in?" needs far less precision, and money, than "which bed is the pump attached to?"
 
-## A well-documented deployment: Sengkang General Hospital
+For most hospitals starting with equipment, room-level BLE is the practical default. Infrared or ultrasound add-ons earn their cost where you need certainty about a specific room, such as isolation rooms or hand hygiene compliance.
 
-One of the clearest published accounts comes from Sengkang General Hospital (SKH) in Singapore, which built RTLS and IoT into its operations and announced an expanded collaboration with Cadi Scientific in 2022. According to [SKH's announcement](https://www.skh.com.sg/news/announcements/skh-and-cadi-scientific-unveil-a-collaboration-to-advance-the-use-of-rtls-in-realizing-a-smarter-hospital):
+## What real deployments have achieved
 
-- **Operating theatres:** close to 1,000 items of OT equipment are tagged. Equipment search during routine maintenance dropped from 2 to 3 hours to about 5 minutes.
-- **OT documentation:** nurses' time spent mapping equipment use to surgeries fell by 83%, saving about 400 hours a year across roughly 960 procedures.
-- **Family updates:** RFID tags worn by surgical patients feed a status dashboard on waiting-room screens.
-- **Emergency department:** a patient tracking dashboard helps staff find patients for lab results and medicines, and location history cut contact tracing from hours or a day to 10 to 20 minutes.
-- **Wards:** a hand hygiene monitoring system records staff hand cleaning and compliance.
+Published results are scarcer than vendor claims, so look for hospital-reported figures.
 
-SKH's planned next steps included flagging ED patients with no recent staff contact and using location-aware robots to deliver supplies to bedsides.
+- **Sengkang General Hospital, Singapore.** The hospital tagged close to 1,000 items of operating theatre equipment. Equipment search during routine maintenance fell from 2 to 3 hours to about 5 minutes, nurses' time mapping equipment use to surgeries fell by 83% (about 400 hours a year), and location history cut emergency department contact tracing from hours to 10 to 20 minutes ([SKH announcement](https://www.skh.com.sg/news/announcements/skh-and-cadi-scientific-unveil-a-collaboration-to-advance-the-use-of-rtls-in-realizing-a-smarter-hospital)).
+- **An emergency department study.** A 2023 preprint (not peer reviewed) found that tagging otoscope and ophthalmoscope carts in an emergency department reduced the time providers spent finding them and reduced frustration ([medRxiv](https://www.medrxiv.org/content/10.1101/2023.11.20.23298180.full.pdf)).
+- **A metropolitan hospital, 2025.** A paper in the International Journal for Quality in Health Care reported an 86.8% faster equipment search after combining RTLS with logistics and dispatch management.
 
-> **Watch out:** SKH is a new, purpose-built hospital that designed RTLS in from the start. Retrofitting an older building costs more and takes longer.
+> **Watch out:** Sengkang was built with RTLS designed in. Retrofitting an older building, with thick walls and patchy power points, costs more and needs careful walk-through testing.
 
-## Smart beds and contactless monitoring
+## How much does hospital asset tracking cost?
 
-"Smart hospital" projects often pair RTLS with connected beds and continuous monitoring on general wards. In India, contactless monitoring has been one of the faster-moving areas. Bengaluru-based Dozee, for example, uses a sensor sheet under the mattress that captures micro-vibrations (ballistocardiography) to track heart rate, breathing and other signs and raise early warnings, as described by [IndiaAI](https://indiaai.gov.in/article/how-dozee-harnesses-the-power-of-ai-for-continuous-patient-monitoring-and-early-warning-system).
+Costs depend on the building and scope, and most published figures come from vendors, so treat these as indicative.
 
-The operational value of continuous ward monitoring is earlier escalation for deteriorating patients, without nurses taking manual vitals every hour. The integration question is the same as for RTLS: alerts must reach the right nurse, and readings must land in the patient record, or they become another screen nobody watches.
+| Cost item | Indicative range | Notes |
+|---|---|---|
+| Active BLE or infrared tag | About USD 30 to 90+ per tag | Vendor-reported; infrared tags at the higher end |
+| Passive RFID tag | Well under USD 1 to a few dollars | Readers and portals cost more |
+| Location infrastructure | From about GBP 150 per bed (one UK BLE vendor) to much more for infrared | Retrofits and room-level certainty raise cost |
+| Whole-hospital system, 100 beds | One US vendor estimates USD 200,000 to 500,000+ | Single-vendor estimate, not a benchmark |
+| Software | Often a yearly subscription per bed or per tag | Ask for 5-year pricing |
+| Integration | Project-based | HMS, biomedical register, inventory, OT board |
+| Ongoing | Batteries, lost tags, gateway health | Budget each year |
 
-## What RTLS does badly
+A quick sense check for a pilot covering ICU and OT with 150 to 300 tagged devices: at USD 30 to 90 per tag, the tags alone come to about USD 4,500 to 27,000 (roughly ₹4 to 24 lakh, or AED 16,500 to 99,000), before gateways, software and integration. Get quotes against your own floor plans; prices in India and the UAE vary with import duties and local installation.
 
-Be clear about the limits before buying:
+The main cost drivers are coverage area, accuracy, number of tags, how much new cabling and power the building needs, and integration.
 
-- **It does not fix process problems.** If nobody returns pumps to a central point after use, RTLS will only show you where they were abandoned.
-- **Accuracy varies by building.** Thick walls, metal and lift shafts affect signals. Walk-through testing is essential.
-- **Batteries need managing.** Active tags need replacement; a maintenance plan is part of the cost.
-- **Staff tracking is sensitive.** Tracking nurses and doctors can feel like surveillance. Use it for safety (duress) and process improvement, not individual performance policing, and be transparent.
-- **Integration is often missing.** Many RTLS deployments run as standalone maps, disconnected from the HMS, biomedical maintenance or inventory systems.
+## Building the ROI case: a worked example
 
-## Costs and what drives them
+Vendors often quote dramatic savings. Build your own estimate from your own numbers. The figures below are placeholders to show the method, not benchmarks.
 
-Treat costs as indicative ranges, because they depend heavily on the building and scope. The main cost drivers are:
+1. **Measure search time.** Ask ICU and ward nurses to log every equipment search for two weeks. Suppose they log 40 searches a day, averaging 12 minutes: 8 nurse-hours a day.
+2. **Estimate the saving.** If tracking cuts each search to 2 minutes, you recover about 6.7 nurse-hours a day, close to one nurse per shift returned to patient care.
+3. **Count your fleet and utilisation.** List pumps, monitors and wheelchairs and estimate average use. Low utilisation alongside constant shortages usually means hoarding.
+4. **Estimate avoided purchases.** If visibility lets you defer buying 20 infusion pumps next year, the capital saving can outweigh the tag cost on its own.
+5. **Add maintenance and loss.** Count devices missed in last year's preventive maintenance rounds and equipment written off as lost.
+6. **Compare with five-year cost.** Tags, infrastructure, software, integration, batteries and replacements.
 
-1. **Coverage area.** Whole hospital versus OT complex and ICU only.
-2. **Accuracy needed.** Room-level BLE is far cheaper than bed-level or sub-metre systems.
-3. **Number of tags.** Each tracked item needs a tag, and some need special mounts.
-4. **Infrastructure.** Gateways, power and network points. Retrofitting older buildings costs more.
-5. **Software and integration.** Linking location data with the HMS, biomedical maintenance and inventory.
-6. **Ongoing maintenance.** Battery changes, tag replacement and gateway health monitoring.
+This gives you a baseline to measure after go-live, which persuades a board far more than a vendor's case study.
 
-> **Tip:** Start with a zone, not the whole hospital. An OT complex or ICU gives a contained, high-value pilot with measurable results.
+> **Tip:** Pair tracking with a clear "clean and return" process for shared equipment. RTLS without a return process only shows you where pumps were abandoned.
 
 ## Where to start: a phased plan
 
-### Phase 1: High-value equipment in one zone
+### Phase 1: high-value equipment in one zone
 
-Tag infusion pumps, syringe pumps, monitors, defibrillators and ventilators in the ICU and OT complex. Measure search time and equipment utilisation before and after. Link tags to your [hospital inventory management](/blogs/hospital-inventory-management-software) and biomedical asset register.
+Tag infusion and syringe pumps, monitors, defibrillators and ventilators in ICU and the OT complex. Measure search time and utilisation before and after. Link tags to the biomedical asset register and your [hospital inventory management](/blogs/hospital-inventory-management-software) system.
 
-### Phase 2: Patient status in OT and ED
+### Phase 2: patient status in OT and emergency
 
-Tag surgical patients at admission to show pre-op, in theatre and recovery status. Feed this to the [operation theatre management](/blogs/operation-theatre-management-software) board and to family waiting areas.
+Tag surgical patients at admission to show pre-op, in theatre and recovery, and feed the [operation theatre management](/blogs/operation-theatre-management-software) board and family waiting screens.
 
-### Phase 3: Safety and environment
+### Phase 3: safety and environment
 
-Add staff duress buttons, temperature sensors for drug and blood fridges, and infant security where relevant.
+Add staff duress badges, fridge temperature sensors and infant security where relevant.
 
-### Phase 4: Flow analytics
+### Phase 4: flow analytics
 
-Use location history for heat maps, turnaround times and capacity planning, and feed it into a [hospital command centre](/blogs/hospital-command-centre-patient-flow) or patient flow desk.
+Use location history for turnaround times, heat maps and capacity planning, feeding a [hospital command centre](/blogs/hospital-command-centre-patient-flow).
 
-## Building the business case: a simple worked example
+## Choosing an RTLS healthcare solution: questions for vendors
 
-Vendors often quote dramatic savings. It is better to build your own estimate from your own numbers. Here is an illustrative method (the figures are placeholders, not benchmarks):
-
-1. **Measure search time.** Ask ICU and ward nurses to log every equipment search for two weeks. Suppose they log an average of 40 searches a day across the hospital, averaging 12 minutes each. That is 8 nurse-hours a day.
-2. **Estimate what RTLS saves.** If tracking cuts each search to 2 minutes, you recover about 6.7 nurse-hours a day, or roughly one nurse per shift spent on care instead of hunting.
-3. **Count your fleet and its use.** List infusion pumps, monitors and wheelchairs, and estimate their average utilisation. Low utilisation alongside constant shortages usually means hoarding and poor return processes.
-4. **Estimate avoided purchases.** If better visibility means you can defer buying 20 new pumps next year, that capital saving often outweighs the tag cost.
-5. **Add maintenance gains.** Biomedical engineers can find devices due for preventive maintenance or recall quickly, which matters for NABH and patient safety.
-6. **Compare with total cost.** Include tags, gateways, software, integration and three to five years of battery and tag replacement.
-
-This approach also gives you a baseline to measure against after go-live, which is far more convincing to a board than a vendor's case study.
-
-## Common mistakes
-
-- **Tagging everything at once.** Start with expensive, mobile, frequently searched items.
-- **Skipping the walk-through test.** Confirm accuracy in your actual building before signing.
-- **No return process.** Pair tracking with clear "clean and return" points for shared equipment.
-- **Forgetting staff communication.** Explain why tags are used and what is, and is not, tracked.
-- **Leaving data in the vendor map.** If location data does not reach the HMS, inventory and biomedical systems, most of its value is lost.
-
-## Questions to ask vendors
-
-- What accuracy do you guarantee in our building, and how will you test it before we sign?
+- What accuracy will you achieve in our building, and how will you prove it in a walk-through test before we sign?
 - What is the battery life of each tag type, and who replaces them?
-- Do you provide APIs or HL7/FHIR interfaces to share location and status data with our HMS?
-- Can we own and export our location history?
-- How are staff location data protected and who can see it?
-- What happens to tracking if a gateway fails?
+- Do you provide APIs or HL7/FHIR interfaces to share location and status with our HMS and asset register?
+- Can we own and export our full location history?
+- What happens if a gateway fails or the network is down?
+- How is staff and patient location data protected, and who can see it?
+- How are tags and gateways secured on the clinical network? See our guide to [medical device cybersecurity](/blogs/medical-device-cybersecurity-iomt-hospitals).
 
-## Data protection in India
+## Privacy and regional notes
 
-Patient and staff location data can identify individuals, so it falls under the DPDP Act 2023 and DPDP Rules 2025. Give clear notice to staff and patients, limit use to stated purposes, set retention periods and restrict access. Our [DPDP Act checklist for hospitals](/blogs/hospital-data-security-dpdp-act) covers the practical steps.
+Staff and patient location data is personal data. In India it falls under the DPDP Act 2023 and DPDP Rules 2025 (see our [DPDP checklist for hospitals](/blogs/hospital-data-security-dpdp-act)); in the UK and EU under GDPR; in the UAE under federal data protection and health data rules; and in the US it can become protected health information when linked to patient records. Give clear notice, use tracking for safety and process improvement rather than individual performance policing, set retention periods and restrict access.
 
-## How Algon helps
+## How Algon helps with hospital asset tracking
 
-At Algon, we focus on the software side: connecting RTLS and IoT platforms to the [hospital management system](/healthcare/hospital-management-system), inventory and biomedical modules, and building the dashboards that turn location into action. Where you already have a vendor's location engine, [healthcare integration](/healthcare/healthcare-integration) work makes its data useful inside your existing workflows.
+Algon works on the software side of RTLS: connecting a location platform to the hospital system so location becomes action. We start with the workflow, not the tags: who looks for which equipment, where it should be returned, and who owns maintenance. Each of those steps gets a named owner on the hospital side.
+
+We then integrate the location engine with the [hospital management system](/healthcare/hospital-management-system), biomedical register, inventory and OT boards through our [healthcare integration](/healthcare/healthcare-integration) work, and build dashboards for utilisation, missing devices and maintenance due, in short build cycles. We reuse proven modules from earlier hospital builds, such as the [inpatient, pharmacy and lab modules](/work/hospital-os-ipd-pharmacy-lab) of a hospital operating system we delivered. Our team is in Kochi, India, with overlap for UAE and US hours, and code and data stay in the hospital's name.
 
 ## Conclusion
 
-RTLS in hospitals has matured from a niche asset-finding tool into infrastructure for OT status boards, contact tracing, hand hygiene and patient flow. Sengkang General Hospital's results show what is possible when location data is designed into daily work. For most Indian hospitals, the sensible path is a contained pilot (high-value equipment in ICU and OT), clear before-and-after measurement, and tight integration with the HMS and inventory, before expanding to the whole building.`,
+Hospital asset tracking is the most dependable first use of RTLS in healthcare. Pick the technology for the question you need answered, usually room-level BLE for equipment. Measure search time and utilisation before you buy, start with ICU and OT, pair tracking with a return process, and connect location data to the asset register, inventory and HMS. Expand to patient flow and safety only once the first zone shows measurable results.`,
     faq: [
-      {
-        q: "What is RTLS in a hospital?",
-        a: "A real-time location system uses tags on equipment, patients or staff and sensors in the building to show where each tag is on a map in near real time. It is used for asset tracking, patient status, contact tracing, hand hygiene and staff safety.",
-      },
-      {
-        q: "Which RTLS technology is best for hospitals?",
-        a: "It depends on the job. Room-level BLE suits most equipment tracking at lower cost. Infrared or ultrasound add-ons give room-certain or bed-level accuracy for clinical workflows. Ultra-wideband gives sub-metre accuracy but costs more.",
-      },
-      {
-        q: "What results can RTLS deliver?",
-        a: "Sengkang General Hospital in Singapore reported equipment search during maintenance falling from 2-3 hours to about 5 minutes, an 83% cut in nurse time mapping equipment to surgeries, and contact tracing reduced from hours to 10-20 minutes.",
-      },
-      {
-        q: "How much does hospital RTLS cost?",
-        a: "Costs vary widely. The main drivers are coverage area, accuracy required, number of tags, gateway infrastructure, integration with hospital systems, and ongoing battery and tag maintenance. Starting with one zone keeps costs contained.",
-      },
-      {
-        q: "Is tracking hospital staff legal in India?",
-        a: "Staff location data is personal data under the DPDP Act 2023 and DPDP Rules 2025. Hospitals should give clear notice, limit use to stated purposes such as safety and process improvement, set retention periods and restrict access.",
-      },
-      {
-        q: "Should RTLS integrate with the hospital management system?",
-        a: "Yes. Without integration, RTLS becomes a standalone map. Linking it to the HMS, inventory, biomedical maintenance and OT boards turns location data into actions such as maintenance alerts and patient status updates.",
-      },
+      { q: "What is hospital asset tracking?", a: "Hospital asset tracking uses tags on medical equipment and sensors in the building to show where each item is in near real time. It reduces time spent searching for equipment, reveals hoarding and low utilisation, and helps biomedical teams find devices due for maintenance or recall." },
+      { q: "What is RTLS in healthcare?", a: "A real-time location system (RTLS) in healthcare combines tags, gateways or room sensors, and location software to identify where tagged equipment, patients or staff are inside a hospital, usually to room or zone level. It is used for asset tracking, patient status, staff safety and contact tracing." },
+      { q: "Which RTLS technology is best for hospitals?", a: "It depends on the job. Room-level BLE suits most equipment tracking at lower cost. Infrared or ultrasound add-ons give room-certain accuracy for clinical workflows and hand hygiene. Ultra-wideband gives sub-metre accuracy but costs more. Passive RFID suits linen, instruments and consumables." },
+      { q: "How much does a hospital asset tracking system cost?", a: "Indicatively, active tags cost about USD 30 to 90 or more each, and one US vendor estimates a whole 100-bed hospital at USD 200,000 to 500,000 or more. A pilot in ICU and OT is far cheaper. Coverage, accuracy, tag count, building retrofits and integration drive the price." },
+      { q: "What ROI does RTLS deliver in hospitals?", a: "Returns come from recovered nursing and biomedical time, deferred equipment purchases, fewer lost devices and faster maintenance. Sengkang General Hospital reported maintenance searches falling from 2 to 3 hours to about 5 minutes. Build your own case from measured search time and utilisation." },
+      { q: "Should RTLS integrate with the hospital management system?", a: "Yes. Without integration, RTLS is a standalone map. Linking it to the HMS, biomedical asset register, inventory and OT boards turns location into maintenance alerts, utilisation reports and patient status updates." },
     ],
-    cta: {
-      title: "Connect location and device data to your hospital systems",
-      text: "We integrate RTLS, IoT sensors and monitoring platforms with your HMS, inventory and OT modules so the data drives daily work.",
-      href: "/healthcare/healthcare-integration",
-    },
+    cta: {"title":"Make location data useful in your hospital","text":"We connect RTLS platforms to your HMS, asset register, inventory and OT boards, and build the dashboards that act on it.","href":"/healthcare/healthcare-integration"},
   },
   {
     slug: "autonomous-medical-coding-claim-denials",
     title: "Autonomous Medical Coding and AI Denial Prevention: What Works in 2026",
     metaTitle: "Autonomous Medical Coding and AI Denial Prevention",
-    description:
-      "How autonomous medical coding and AI claim denial prediction work, what OHSU's radiology results show, and how Indian hospitals can apply it to TPA claims.",
-    excerpt:
-      "What autonomous coding really automates, the published results and their limits, how denial prediction works, and a practical path for Indian hospitals dealing with insurers and TPAs.",
+    description: "How autonomous medical coding and AI claim denial prediction work, what OHSU's radiology results show, and how Indian hospitals can apply it to TPA claims.",
+    excerpt: "What autonomous coding really automates, the published results and their limits, how denial prediction works, and a practical path for Indian hospitals dealing with insurers and TPAs.",
     category: "Healthcare IT",
-    tags: ["Revenue Cycle", "Medical Coding", "Claims", "AI"],
-    keywords: [
-      "autonomous medical coding",
-      "ai medical coding",
-      "claim denial prediction",
-      "ai revenue cycle management",
-      "reduce claim denials hospital",
-      "ai for tpa claims india",
-      "icd 10 coding automation",
-      "denial management software",
-    ],
+    tags: ["Revenue Cycle","Medical Coding","Claims","AI"],
+    keywords: ["autonomous medical coding","ai medical coding","claim denial prediction","ai revenue cycle management","reduce claim denials hospital","ai for tpa claims india","icd 10 coding automation","denial management software"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1600&q=80",
@@ -1099,57 +920,24 @@ At Algon, we build these checks and assistants into the hospital's own billing a
 
 Autonomous medical coding is real and working in high-volume, structured service lines such as radiology, where OHSU reported 92% automation and much lower coding-related denials. It is not a general fix for every specialty or every denial. For Indian hospitals, the bigger opportunity is AI that checks documents, drafts justifications and predicts deductions before a claim goes to the insurer or TPA. Clean documentation and honest measurement come first; automation comes second.`,
     faq: [
-      {
-        q: "What is autonomous medical coding?",
-        a: "Software that reads clinical documentation and assigns diagnosis and procedure codes without human review for high-confidence cases, routing uncertain or complex cases to human coders. It differs from computer-assisted coding, where a human reviews every suggestion.",
-      },
-      {
-        q: "Does autonomous coding reduce claim denials?",
-        a: "In specific service lines, yes. OHSU reported a coding-related denial rate of 0.33% for autonomously coded radiology cases versus 1.09% for manual coding. This is a single service line at one hospital, so results elsewhere will vary.",
-      },
-      {
-        q: "Will AI replace medical coders?",
-        a: "Not in current deployments. Coders move from routine cases to complex cases, audits and denial follow-up. OHSU, for example, reported coder workload falling by nearly 28% while still relying on coders for complex cases.",
-      },
-      {
-        q: "How does AI denial prediction work?",
-        a: "It learns from past claims and outcomes to estimate the probability that a new claim will be denied and the likely reason, such as missing documents or code mismatches, so staff can fix high-risk claims before submission.",
-      },
-      {
-        q: "Can Indian hospitals use AI for TPA claims?",
-        a: "Yes. The most useful applications are document completeness checks, drafting clinical justifications for pre-auth and enhancements, ICD-10 suggestions, predicting non-payable items and analysing denial patterns by payer and department.",
-      },
-      {
-        q: "What are IRDAI's cashless claim timelines?",
-        a: "IRDAI's master circular of 29 May 2024 requires insurers to decide on cashless authorisation within one hour of the request and grant final authorisation on discharge within three hours of the hospital's request.",
-      },
+      { q: "What is autonomous medical coding?", a: "Software that reads clinical documentation and assigns diagnosis and procedure codes without human review for high-confidence cases, routing uncertain or complex cases to human coders. It differs from computer-assisted coding, where a human reviews every suggestion." },
+      { q: "Does autonomous coding reduce claim denials?", a: "In specific service lines, yes. OHSU reported a coding-related denial rate of 0.33% for autonomously coded radiology cases versus 1.09% for manual coding. This is a single service line at one hospital, so results elsewhere will vary." },
+      { q: "Will AI replace medical coders?", a: "Not in current deployments. Coders move from routine cases to complex cases, audits and denial follow-up. OHSU, for example, reported coder workload falling by nearly 28% while still relying on coders for complex cases." },
+      { q: "How does AI denial prediction work?", a: "It learns from past claims and outcomes to estimate the probability that a new claim will be denied and the likely reason, such as missing documents or code mismatches, so staff can fix high-risk claims before submission." },
+      { q: "Can Indian hospitals use AI for TPA claims?", a: "Yes. The most useful applications are document completeness checks, drafting clinical justifications for pre-auth and enhancements, ICD-10 suggestions, predicting non-payable items and analysing denial patterns by payer and department." },
+      { q: "What are IRDAI's cashless claim timelines?", a: "IRDAI's master circular of 29 May 2024 requires insurers to decide on cashless authorisation within one hour of the request and grant final authorisation on discharge within three hours of the hospital's request." },
     ],
-    cta: {
-      title: "Cut claim rejections with checks built into your workflow",
-      text: "We build document checks, AI drafting and denial analytics into your billing and claims process, with humans in control.",
-      href: "/ai-development/ai-agent-development",
-    },
+    cta: {"title":"Cut claim rejections with checks built into your workflow","text":"We build document checks, AI drafting and denial analytics into your billing and claims process, with humans in control.","href":"/ai-development/ai-agent-development"},
   },
   {
     slug: "closed-loop-medication-management-hospitals",
     title: "Closed-Loop Medication Management: Barcodes, Cabinets and Pharmacy Robots",
     metaTitle: "Closed-Loop Medication Management in Hospitals",
-    description:
-      "Closed-loop medication management explained: e-prescribing, barcode administration, dispensing cabinets and pharmacy robots, the evidence, and a phased plan.",
-    excerpt:
-      "How closed-loop medication management links prescribing, dispensing and bedside scanning, what the evidence says about each step, and how Indian hospitals can build it in phases.",
+    description: "Closed-loop medication management explained: e-prescribing, barcode administration, dispensing cabinets and pharmacy robots, the evidence, and a phased plan.",
+    excerpt: "How closed-loop medication management links prescribing, dispensing and bedside scanning, what the evidence says about each step, and how Indian hospitals can build it in phases.",
     category: "Hospital Management",
-    tags: ["Medication Safety", "Pharmacy Automation", "Barcode", "eMAR"],
-    keywords: [
-      "closed loop medication management",
-      "barcode medication administration",
-      "pharmacy automation",
-      "automated dispensing cabinet",
-      "hospital pharmacy robot",
-      "medication error reduction",
-      "bcma hospital",
-      "unit dose dispensing india",
-    ],
+    tags: ["Medication Safety","Pharmacy Automation","Barcode","eMAR"],
+    keywords: ["closed loop medication management","barcode medication administration","pharmacy automation","automated dispensing cabinet","hospital pharmacy robot","medication error reduction","bcma hospital","unit dose dispensing india"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=1600&q=80",
@@ -1300,57 +1088,24 @@ At Algon, we build the order, pharmacy, eMAR and scanning workflows into the [ho
 
 Closed-loop medication management connects prescribing, verification, dispensing and bedside administration so errors are caught before they reach the patient. The strongest evidence supports bedside barcode scanning with an eMAR; cabinets and robots add efficiency and control on top. For Indian hospitals, the practical path is electronic orders, then eMAR, then wristbands and unit-dose labels, then scanning, with automation added where volume justifies it.`,
     faq: [
-      {
-        q: "What is closed-loop medication management?",
-        a: "A system that links prescribing, pharmacist verification, dispensing and bedside administration electronically, so each step is checked against the order and recorded. The loop closes when the nurse scans the patient and medicine at the bedside.",
-      },
-      {
-        q: "Does barcode medication administration reduce errors?",
-        a: "Yes. A 2010 NEJM study at Brigham and Women's Hospital found units using barcode scanning with an eMAR had a 41% relative reduction in non-timing administration errors, and potential adverse drug events fell by about half.",
-      },
-      {
-        q: "What is an automated dispensing cabinet?",
-        a: "A locked, computer-controlled cabinet on a ward that releases only medicines ordered for a specific patient and records who removed what. Reviews associate them with fewer omission and wrong-drug errors, though results vary.",
-      },
-      {
-        q: "Are pharmacy robots worth it for Indian hospitals?",
-        a: "Only where volume justifies them and after bedside scanning is in place. Unit-dose labelling and eMAR usually deliver more safety per rupee. Ask vendors for uptime data, local service response times and a manual fallback plan.",
-      },
-      {
-        q: "How do Indian hospitals handle medicines without barcodes?",
-        a: "By labelling doses in-house. Pharmacy prints a barcode label for each unit dose or patient-specific pack, linked to the order in the HMS, so nurses can scan it at the bedside.",
-      },
-      {
-        q: "How long does it take to implement closed-loop medication management?",
-        a: "It is best done in phases over many months: electronic orders, then eMAR, then wristbands and unit-dose labels, then bedside scanning starting with high-alert medicines on one ward, then automation where volume supports it.",
-      },
+      { q: "What is closed-loop medication management?", a: "A system that links prescribing, pharmacist verification, dispensing and bedside administration electronically, so each step is checked against the order and recorded. The loop closes when the nurse scans the patient and medicine at the bedside." },
+      { q: "Does barcode medication administration reduce errors?", a: "Yes. A 2010 NEJM study at Brigham and Women's Hospital found units using barcode scanning with an eMAR had a 41% relative reduction in non-timing administration errors, and potential adverse drug events fell by about half." },
+      { q: "What is an automated dispensing cabinet?", a: "A locked, computer-controlled cabinet on a ward that releases only medicines ordered for a specific patient and records who removed what. Reviews associate them with fewer omission and wrong-drug errors, though results vary." },
+      { q: "Are pharmacy robots worth it for Indian hospitals?", a: "Only where volume justifies them and after bedside scanning is in place. Unit-dose labelling and eMAR usually deliver more safety per rupee. Ask vendors for uptime data, local service response times and a manual fallback plan." },
+      { q: "How do Indian hospitals handle medicines without barcodes?", a: "By labelling doses in-house. Pharmacy prints a barcode label for each unit dose or patient-specific pack, linked to the order in the HMS, so nurses can scan it at the bedside." },
+      { q: "How long does it take to implement closed-loop medication management?", a: "It is best done in phases over many months: electronic orders, then eMAR, then wristbands and unit-dose labels, then bedside scanning starting with high-alert medicines on one ward, then automation where volume supports it." },
     ],
-    cta: {
-      title: "Close the medication loop in your hospital",
-      text: "We build orders, pharmacy verification, eMAR and bedside scanning around how your hospital labels and dispenses medicines.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Close the medication loop in your hospital","text":"We build orders, pharmacy verification, eMAR and bedside scanning around how your hospital labels and dispenses medicines.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "hospital-digital-twin-capacity-planning",
     title: "Hospital Digital Twin: Simulation for Capacity Planning, Minus the Hype",
     metaTitle: "Hospital Digital Twin for Capacity Planning",
-    description:
-      "What a hospital digital twin really is, how discrete event simulation tests bed, staffing and expansion decisions, real uses, honest limits and how to start.",
-    excerpt:
-      "A plain explanation of hospital digital twins for capacity planning: how the simulation works, where hospitals have used it, what the research says, and a low-risk way to start.",
+    description: "What a hospital digital twin really is, how discrete event simulation tests bed, staffing and expansion decisions, real uses, honest limits and how to start.",
+    excerpt: "A plain explanation of hospital digital twins for capacity planning: how the simulation works, where hospitals have used it, what the research says, and a low-risk way to start.",
     category: "Healthcare IT",
-    tags: ["Digital Twin", "Simulation", "Capacity Planning", "Analytics"],
-    keywords: [
-      "hospital digital twin",
-      "digital twin in healthcare",
-      "hospital capacity planning",
-      "discrete event simulation hospital",
-      "hospital simulation model",
-      "bed capacity planning",
-      "hospital expansion planning",
-      "patient flow simulation",
-    ],
+    tags: ["Digital Twin","Simulation","Capacity Planning","Analytics"],
+    keywords: ["hospital digital twin","digital twin in healthcare","hospital capacity planning","discrete event simulation hospital","hospital simulation model","bed capacity planning","hospital expansion planning","patient flow simulation"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1600&q=80",
@@ -1494,57 +1249,24 @@ At Algon, we help hospitals get that data right, build analytics on top through 
 
 A hospital digital twin, for capacity planning, is a simulation model of patient flow built from your own data. It is genuinely useful for expensive, interacting decisions such as new beds, new blocks and surge planning, and vendors report real hospitals using it. But the research base is still early, and the model is only as good as the timestamps behind it. Fix the data, start with one decision, validate honestly, and treat the results as a better-informed range, not a prophecy.`,
     faq: [
-      {
-        q: "What is a hospital digital twin?",
-        a: "A computer model of how patients, staff, beds and equipment move through a hospital, built from the hospital's own data and used to test changes such as adding beds or changing schedules before making them.",
-      },
-      {
-        q: "How does a hospital digital twin work?",
-        a: "Most capacity-planning twins use discrete event simulation. They model arrivals, pathways, lengths of stay and process times as variable events learned from historical data, then run scenarios many times to compare outcomes.",
-      },
-      {
-        q: "Is there evidence that hospital digital twins work?",
-        a: "Evidence is early. A 2025 JMIR scoping review found most digital twin studies were evaluated in simulated settings rather than real hospitals. Vendors report real uses, such as surge planning at Children's Mercy Kansas City, without published numeric outcomes.",
-      },
-      {
-        q: "What data do you need for a hospital digital twin?",
-        a: "At least 12 months of reliable arrivals, admissions, transfers, discharges, OT schedules and process timestamps, plus bed capacity and staffing rules. Incomplete timestamps are the most common problem.",
-      },
-      {
-        q: "When is a digital twin worth the cost?",
-        a: "When decisions are expensive and hard to reverse, such as construction or ICU expansion, and when several changes interact. Simple questions are better answered with dashboards or forecasts.",
-      },
-      {
-        q: "How long does a digital twin project take?",
-        a: "GE HealthCare describes typical projects lasting about five months. A focused model of one unit or decision can be faster if the data is already clean.",
-      },
+      { q: "What is a hospital digital twin?", a: "A computer model of how patients, staff, beds and equipment move through a hospital, built from the hospital's own data and used to test changes such as adding beds or changing schedules before making them." },
+      { q: "How does a hospital digital twin work?", a: "Most capacity-planning twins use discrete event simulation. They model arrivals, pathways, lengths of stay and process times as variable events learned from historical data, then run scenarios many times to compare outcomes." },
+      { q: "Is there evidence that hospital digital twins work?", a: "Evidence is early. A 2025 JMIR scoping review found most digital twin studies were evaluated in simulated settings rather than real hospitals. Vendors report real uses, such as surge planning at Children's Mercy Kansas City, without published numeric outcomes." },
+      { q: "What data do you need for a hospital digital twin?", a: "At least 12 months of reliable arrivals, admissions, transfers, discharges, OT schedules and process timestamps, plus bed capacity and staffing rules. Incomplete timestamps are the most common problem." },
+      { q: "When is a digital twin worth the cost?", a: "When decisions are expensive and hard to reverse, such as construction or ICU expansion, and when several changes interact. Simple questions are better answered with dashboards or forecasts." },
+      { q: "How long does a digital twin project take?", a: "GE HealthCare describes typical projects lasting about five months. A focused model of one unit or decision can be faster if the data is already clean." },
     ],
-    cta: {
-      title: "Model your next capacity decision before you build",
-      text: "We clean your HMS data and build focused simulation and forecasting models for bed, OT and expansion decisions.",
-      href: "/healthcare/health-data-analysis",
-    },
+    cta: {"title":"Model your next capacity decision before you build","text":"We clean your HMS data and build focused simulation and forecasting models for bed, OT and expansion decisions.","href":"/healthcare/health-data-analysis"},
   },
   {
     slug: "ai-operating-theatre-scheduling",
     title: "AI Operating Theatre Scheduling: Case Durations, Blocks and Utilisation",
     metaTitle: "AI Operating Theatre Scheduling and Utilisation",
-    description:
-      "How AI improves operating theatre scheduling: predicting case durations, releasing unused block time and filling gaps, with trial evidence and a starting plan.",
-    excerpt:
-      "Where AI genuinely helps OT scheduling (case duration prediction, block release and gap filling), what a randomised trial showed, and how Indian hospitals can start with their own data.",
+    description: "How AI improves operating theatre scheduling: predicting case durations, releasing unused block time and filling gaps, with trial evidence and a starting plan.",
+    excerpt: "Where AI genuinely helps OT scheduling (case duration prediction, block release and gap filling), what a randomised trial showed, and how Indian hospitals can start with their own data.",
     category: "Hospital Management",
-    tags: ["Operating Theatre", "OT Scheduling", "AI", "Utilisation"],
-    keywords: [
-      "ai operating theatre scheduling",
-      "operating room scheduling ai",
-      "ot utilisation",
-      "surgical case duration prediction",
-      "block scheduling operating room",
-      "ot scheduling software",
-      "theatre utilisation improvement",
-      "machine learning surgery scheduling",
-    ],
+    tags: ["Operating Theatre","OT Scheduling","AI","Utilisation"],
+    keywords: ["ai operating theatre scheduling","operating room scheduling ai","ot utilisation","surgical case duration prediction","block scheduling operating room","ot scheduling software","theatre utilisation improvement","machine learning surgery scheduling"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1551076805-e1869033e561?w=1600&q=80",
@@ -1696,57 +1418,24 @@ At Algon, we build OT modules that capture the right timestamps inside the [hosp
 
 AI operating theatre scheduling is most proven in one area: predicting case durations better than human estimates, which a randomised trial showed can reduce patient time in the facility without delaying surgeons. Block release prediction and gap filling are promising, with mostly vendor-reported results. For Indian hospitals, the first step is not an AI product but accurate OT timestamps and standard procedure names. With a year of clean data, a simple model can start improving the schedule within weeks.`,
     faq: [
-      {
-        q: "How does AI improve operating theatre scheduling?",
-        a: "It predicts case durations from the hospital's own history, forecasts which block time will go unused, suggests waiting-list cases to fill gaps, and flags cases at risk of cancellation, so schedules are more accurate and theatres less often idle or overrunning.",
-      },
-      {
-        q: "Is there evidence that machine learning improves OT scheduling?",
-        a: "Yes. A randomised trial at Memorial Sloan Kettering published in JAMA Surgery in 2021 found ML-based durations reduced prediction error (49.5 vs 59.3 minutes) and patient time in the facility (148.1 vs 173.3 minutes) without increasing surgeon wait time.",
-      },
-      {
-        q: "What data is needed for AI OT scheduling?",
-        a: "At least a year of wheels-in and wheels-out, anaesthesia and incision times, standardised procedure codes, surgeon and anaesthetist, patient factors such as age and ASA grade, turnover times and cancellation reasons.",
-      },
-      {
-        q: "What is block release prediction?",
-        a: "A model that forecasts, weeks in advance, which reserved surgeon or department blocks are likely to go unused, so the time can be released early and offered to others.",
-      },
-      {
-        q: "What is a good OT utilisation rate?",
-        a: "Targets vary by hospital and case mix. Many hospitals track primetime utilisation alongside overruns and cancellations, because pushing utilisation too high increases overtime and late finishes.",
-      },
-      {
-        q: "Can small Indian hospitals use AI for OT scheduling?",
-        a: "Yes, if they capture accurate OT timestamps and standardise procedure names. A simple model using procedure and surgeon history can improve duration estimates, and gap filling helps hospitals without formal block systems.",
-      },
+      { q: "How does AI improve operating theatre scheduling?", a: "It predicts case durations from the hospital's own history, forecasts which block time will go unused, suggests waiting-list cases to fill gaps, and flags cases at risk of cancellation, so schedules are more accurate and theatres less often idle or overrunning." },
+      { q: "Is there evidence that machine learning improves OT scheduling?", a: "Yes. A randomised trial at Memorial Sloan Kettering published in JAMA Surgery in 2021 found ML-based durations reduced prediction error (49.5 vs 59.3 minutes) and patient time in the facility (148.1 vs 173.3 minutes) without increasing surgeon wait time." },
+      { q: "What data is needed for AI OT scheduling?", a: "At least a year of wheels-in and wheels-out, anaesthesia and incision times, standardised procedure codes, surgeon and anaesthetist, patient factors such as age and ASA grade, turnover times and cancellation reasons." },
+      { q: "What is block release prediction?", a: "A model that forecasts, weeks in advance, which reserved surgeon or department blocks are likely to go unused, so the time can be released early and offered to others." },
+      { q: "What is a good OT utilisation rate?", a: "Targets vary by hospital and case mix. Many hospitals track primetime utilisation alongside overruns and cancellations, because pushing utilisation too high increases overtime and late finishes." },
+      { q: "Can small Indian hospitals use AI for OT scheduling?", a: "Yes, if they capture accurate OT timestamps and standardise procedure names. A simple model using procedure and surgeon history can improve duration estimates, and gap filling helps hospitals without formal block systems." },
     ],
-    cta: {
-      title: "Get more from every operating theatre hour",
-      text: "We capture the right OT data in your HMS and build duration prediction and scheduling tools on your own surgical history.",
-      href: "/ai-development/machine-learning",
-    },
+    cta: {"title":"Get more from every operating theatre hour","text":"We capture the right OT data in your HMS and build duration prediction and scheduling tools on your own surgical history.","href":"/ai-development/machine-learning"},
   },
   {
     slug: "ai-fall-detection-hospital-patient-safety",
     title: "AI Fall Detection in Hospitals: Computer Vision, Evidence and Privacy",
     metaTitle: "AI Fall Detection in Hospitals: Evidence and Privacy",
-    description:
-      "How AI fall detection and computer vision patient monitoring work in hospital wards, what a 2025 study found, DPDP privacy safeguards, and how to pilot it.",
-    excerpt:
-      "Computer vision can warn nurses before a high-risk patient gets out of bed. Here is how it works, what the 2025 evidence says, the privacy questions to settle, and how to run a pilot.",
+    description: "How AI fall detection and computer vision patient monitoring work in hospital wards, what a 2025 study found, DPDP privacy safeguards, and how to pilot it.",
+    excerpt: "Computer vision can warn nurses before a high-risk patient gets out of bed. Here is how it works, what the 2025 evidence says, the privacy questions to settle, and how to run a pilot.",
     category: "Hospital Management",
-    tags: ["Patient Safety", "Fall Prevention", "Computer Vision", "Privacy"],
-    keywords: [
-      "ai fall detection hospital",
-      "fall prevention technology hospital",
-      "computer vision patient monitoring",
-      "virtual sitter ai",
-      "bed exit alarm",
-      "patient fall prevention",
-      "ambient monitoring hospital",
-      "hospital camera privacy",
-    ],
+    tags: ["Patient Safety","Fall Prevention","Computer Vision","Privacy"],
+    keywords: ["ai fall detection hospital","fall prevention technology hospital","computer vision patient monitoring","virtual sitter ai","bed exit alarm","patient fall prevention","ambient monitoring hospital","hospital camera privacy"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=1600&q=80",
@@ -1880,36 +1569,14 @@ At Algon, we connect monitoring alerts to the systems nurses already use: the [h
 
 AI fall detection gives nurses early warning when high-risk patients try to get up, and a 2025 ward study reported a substantially lower fall rate in monitored beds, though with real limitations in design and size. The technology works only with a fast response protocol, careful patient selection and serious privacy safeguards. For Indian hospitals, a targeted pilot on one ward, with clear consent, DPDP-compliant data handling and honest measurement, is the right way to find out whether it works for your patients and staff.`,
     faq: [
-      {
-        q: "How does AI fall detection work in hospitals?",
-        a: "Cameras or depth sensors in patient rooms feed computer vision software that recognises body position and movement. It alerts nurses when a high-risk patient sits up, tries to stand, leaves the bed, stays too long in the bathroom, or falls.",
-      },
-      {
-        q: "Does computer vision reduce hospital falls?",
-        a: "Early evidence is encouraging. A 2025 study at Humanitas Gavazzeni Hospital in Italy estimated about a 79% lower fall rate in monitored beds, but it was retrospective, non-randomised, small and single-centre, so prospective trials are needed.",
-      },
-      {
-        q: "Are cameras in hospital rooms a privacy problem?",
-        a: "They can be. Hospitals should know whether video is stored, who can view it, whether images are anonymised, how patients are informed and consent, and agree that footage will not be used to monitor staff performance.",
-      },
-      {
-        q: "Is AI patient monitoring allowed under India's DPDP Act?",
-        a: "It can be, with safeguards. Video of identifiable patients is personal data under the DPDP Act 2023 and DPDP Rules 2025, so hospitals need clear notice, purpose limitation, security, access controls and defined retention.",
-      },
-      {
-        q: "What is the difference between a bed exit alarm and AI fall detection?",
-        a: "Bed exit pressure mats alert when weight leaves the bed, often too late and with many false alarms. Computer vision can recognise earlier movements, such as sitting at the bed edge, and detect falls and bathroom delays.",
-      },
-      {
-        q: "Which patients should get AI fall monitoring?",
-        a: "Those at highest risk: high fall-risk scores, delirium or dementia, elderly post-operative patients, patients on sedatives, those with recent falls, and stroke or neurology patients with impaired balance.",
-      },
+      { q: "How does AI fall detection work in hospitals?", a: "Cameras or depth sensors in patient rooms feed computer vision software that recognises body position and movement. It alerts nurses when a high-risk patient sits up, tries to stand, leaves the bed, stays too long in the bathroom, or falls." },
+      { q: "Does computer vision reduce hospital falls?", a: "Early evidence is encouraging. A 2025 study at Humanitas Gavazzeni Hospital in Italy estimated about a 79% lower fall rate in monitored beds, but it was retrospective, non-randomised, small and single-centre, so prospective trials are needed." },
+      { q: "Are cameras in hospital rooms a privacy problem?", a: "They can be. Hospitals should know whether video is stored, who can view it, whether images are anonymised, how patients are informed and consent, and agree that footage will not be used to monitor staff performance." },
+      { q: "Is AI patient monitoring allowed under India's DPDP Act?", a: "It can be, with safeguards. Video of identifiable patients is personal data under the DPDP Act 2023 and DPDP Rules 2025, so hospitals need clear notice, purpose limitation, security, access controls and defined retention." },
+      { q: "What is the difference between a bed exit alarm and AI fall detection?", a: "Bed exit pressure mats alert when weight leaves the bed, often too late and with many false alarms. Computer vision can recognise earlier movements, such as sitting at the bed edge, and detect falls and bathroom delays." },
+      { q: "Which patients should get AI fall monitoring?", a: "Those at highest risk: high fall-risk scores, delirium or dementia, elderly post-operative patients, patients on sedatives, those with recent falls, and stroke or neurology patients with impaired balance." },
     ],
-    cta: {
-      title: "Connect fall alerts to how your nurses work",
-      text: "We integrate monitoring alerts with your HMS, nurse devices and incident reporting, with privacy controls built in.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Connect fall alerts to how your nurses work","text":"We integrate monitoring alerts with your HMS, nurse devices and incident reporting, with privacy controls built in.","href":"/healthcare/hospital-management-system"},
   },
 ]
 export default posts

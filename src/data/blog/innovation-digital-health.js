@@ -4,22 +4,11 @@ const posts = [
     slug: "nhcx-national-health-claims-exchange-for-hospitals",
     title: "NHCX for Hospitals: How the National Health Claims Exchange Works in 2026",
     metaTitle: "NHCX for Hospitals: How the Claims Exchange Works",
-    description:
-      "NHCX explained for Indian hospitals: what is live in 2026, the FHIR claim bundles, IRDAI cashless timelines, what your HMIS must change and how to onboard.",
-    excerpt:
-      "The National Health Claims Exchange replaces insurer portals with one FHIR-based pipe. Here is what is live, what your hospital software must change, and how to get onboarded without chaos.",
+    description: "NHCX explained for Indian hospitals: what is live in 2026, the FHIR claim bundles, IRDAI cashless timelines, what your HMIS must change and how to onboard.",
+    excerpt: "The National Health Claims Exchange replaces insurer portals with one FHIR-based pipe. Here is what is live, what your hospital software must change, and how to get onboarded without chaos.",
     category: "Healthcare IT",
-    tags: ["NHCX", "ABDM", "Insurance Claims", "FHIR"],
-    keywords: [
-      "nhcx",
-      "national health claims exchange",
-      "nhcx integration for hospitals",
-      "nhcx onboarding",
-      "nhcx fhir claim bundle",
-      "irdai cashless claim 1 hour rule",
-      "health claims exchange india",
-      "nhcx hmis integration",
-    ],
+    tags: ["NHCX","ABDM","Insurance Claims","FHIR"],
+    keywords: ["nhcx","national health claims exchange","nhcx integration for hospitals","nhcx onboarding","nhcx fhir claim bundle","irdai cashless claim 1 hour rule","health claims exchange india","nhcx hmis integration"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1600&q=80",
@@ -142,57 +131,24 @@ NHCX is not a future idea any more. The exchange is running, insurers are on it,
 
 Hospitals that fix those foundations now will see faster pre-auths under IRDAI's one-hour rule, fewer queries and cleaner reconciliation, whether or not a mandate ever arrives. If you want to see how your current billing data would fare, [talk to us](/contact) and we will walk through a sample of your claims.`,
     faq: [
-      {
-        q: "Is NHCX mandatory for hospitals in India?",
-        a: "As of late 2026 there is no rule that compels a private hospital to join NHCX. IRDAI's May 2024 master circular asks insurers to work towards onboarding network hospitals, and an IRDAI panel has recommended mandatory integration, but hospitals should treat NHCX as the coming default rather than a fixed deadline.",
-      },
-      {
-        q: "What standard does NHCX use for claims?",
-        a: "NHCX uses FHIR R4 profiles published in the ABDM FHIR Implementation Guide maintained by NRCeS. Key bundles include CoverageEligibilityRequestBundle, ClaimBundle, ClaimResponseBundle, TaskBundle and InsurancePlanBundle.",
-      },
-      {
-        q: "Does a hospital need ABDM integration before joining NHCX?",
-        a: "In practice, yes. The facility should be on the Health Facility Registry and the software should be live on ABDM Milestone 1 before NHCX onboarding, according to vendors who have completed the process.",
-      },
-      {
-        q: "Does NHCX change IRDAI's cashless claim timelines?",
-        a: "No. The one-hour decision on cashless authorisation and three-hour discharge authorisation come from IRDAI's health insurance master circular, effective 1 August 2024. NHCX is the channel that makes complete, structured requests easier to send within those clocks.",
-      },
-      {
-        q: "How long does NHCX integration take?",
-        a: "It depends mostly on data quality. A hospital with coded diagnoses, itemised billing and clean payer masters can move from sandbox to production in a few months. Free-text records and package-only bills add significant cleanup time.",
-      },
-      {
-        q: "Can an on-premise HMIS connect to NHCX?",
-        a: "Yes, but NHCX sends responses as callbacks, so you need a secure, internet-reachable endpoint. The usual pattern is a small cloud gateway that receives callbacks and relays them to the on-premise system over an outbound connection.",
-      },
+      { q: "Is NHCX mandatory for hospitals in India?", a: "As of late 2026 there is no rule that compels a private hospital to join NHCX. IRDAI's May 2024 master circular asks insurers to work towards onboarding network hospitals, and an IRDAI panel has recommended mandatory integration, but hospitals should treat NHCX as the coming default rather than a fixed deadline." },
+      { q: "What standard does NHCX use for claims?", a: "NHCX uses FHIR R4 profiles published in the ABDM FHIR Implementation Guide maintained by NRCeS. Key bundles include CoverageEligibilityRequestBundle, ClaimBundle, ClaimResponseBundle, TaskBundle and InsurancePlanBundle." },
+      { q: "Does a hospital need ABDM integration before joining NHCX?", a: "In practice, yes. The facility should be on the Health Facility Registry and the software should be live on ABDM Milestone 1 before NHCX onboarding, according to vendors who have completed the process." },
+      { q: "Does NHCX change IRDAI's cashless claim timelines?", a: "No. The one-hour decision on cashless authorisation and three-hour discharge authorisation come from IRDAI's health insurance master circular, effective 1 August 2024. NHCX is the channel that makes complete, structured requests easier to send within those clocks." },
+      { q: "How long does NHCX integration take?", a: "It depends mostly on data quality. A hospital with coded diagnoses, itemised billing and clean payer masters can move from sandbox to production in a few months. Free-text records and package-only bills add significant cleanup time." },
+      { q: "Can an on-premise HMIS connect to NHCX?", a: "Yes, but NHCX sends responses as callbacks, so you need a secure, internet-reachable endpoint. The usual pattern is a small cloud gateway that receives callbacks and relays them to the on-premise system over an outbound connection." },
     ],
-    cta: {
-      title: "Get your hospital NHCX-ready",
-      text: "We build FHIR claim integrations, callback gateways and the billing data cleanup that makes NHCX work in practice.",
-      href: "/healthcare/healthcare-integration",
-    },
+    cta: {"title":"Get your hospital NHCX-ready","text":"We build FHIR claim integrations, callback gateways and the billing data cleanup that makes NHCX work in practice.","href":"/healthcare/healthcare-integration"},
   },
   {
     slug: "abdm-scan-and-share-uhi-hospital-guide",
     title: "ABDM Beyond M1-M3: Scan and Share, UHI and Registries for Hospitals",
     metaTitle: "ABDM Scan and Share, UHI and HPR/HFR for Hospitals",
-    description:
-      "ABDM in 2026 is more than ABHA: Scan and Share OPD tokens, the Unified Health Interface launched June 2026, HPR/HFR registries, and what hospitals should build.",
-    excerpt:
-      "ABHA numbers are only the start. Scan and Share, the newly launched Unified Health Interface and the professional and facility registries are where ABDM now touches daily hospital operations.",
+    description: "ABDM in 2026 is more than ABHA: Scan and Share OPD tokens, the Unified Health Interface launched June 2026, HPR/HFR registries, and what hospitals should build.",
+    excerpt: "ABHA numbers are only the start. Scan and Share, the newly launched Unified Health Interface and the professional and facility registries are where ABDM now touches daily hospital operations.",
     category: "Healthcare IT",
-    tags: ["ABDM", "UHI", "Scan and Share", "ABHA"],
-    keywords: [
-      "abdm scan and share",
-      "unified health interface",
-      "uhi abdm",
-      "abha scan and share opd registration",
-      "health professional registry hpr",
-      "health facility registry hfr",
-      "abdm 2026 updates",
-      "abha numbers 2025",
-    ],
+    tags: ["ABDM","UHI","Scan and Share","ABHA"],
+    keywords: ["abdm scan and share","unified health interface","uhi abdm","abha scan and share opd registration","health professional registry hpr","health facility registry hfr","abdm 2026 updates","abha numbers 2025"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1666214280557-f1b5022eb634?w=1600&q=80",
@@ -313,57 +269,24 @@ ABDM in 2026 is less about milestones and more about plumbing that changes daily
 
 None of these needs a big-bang project. Start with the queue, clean your registry data, and make your appointment system API-ready. The hospitals that do will find that each new ABDM service becomes a small configuration step rather than another rebuild.`,
     faq: [
-      {
-        q: "What is ABDM Scan and Share?",
-        a: "Scan and Share is an ABDM service where a patient scans a QR code at a hospital counter with an ABHA-enabled app and shares their profile, so the hospital system registers them and issues an OPD token without manual data entry. It launched in October 2022.",
-      },
-      {
-        q: "What is the Unified Health Interface (UHI)?",
-        a: "UHI is an open network under ABDM that lets any compliant app discover and book health services from any compliant provider. It was launched nationally on 29 June 2026 with services such as blood bank discovery, PM-JAY hospital search, ambulance booking and doctor consultations.",
-      },
-      {
-        q: "How many ABHA accounts have been created?",
-        a: "According to a Lok Sabha reply, 79.71 crore ABHA accounts had been created and about 65.09 crore health records linked as of 28 July 2025. Later figures are higher, so check the ABDM public dashboard for current numbers.",
-      },
-      {
-        q: "Do doctors need to be on the Healthcare Professional Registry?",
-        a: "For ABDM-based digital services, yes in practice. UHI participation is restricted to HPR- and HFR-credentialed doctors and facilities, and HPR IDs are used to establish trust in shared records and prescriptions.",
-      },
-      {
-        q: "Is UHI teleconsultation booking live?",
-        a: "Teleconsultation is part of the UHI design and the sandbox documents it, but the launch services announced in June 2026 focused on discovery and in-person booking. Check the NHA's UHI pages for the current list of live services.",
-      },
-      {
-        q: "Does Scan and Share qualify for the Digital Health Incentive Scheme?",
-        a: "The NHA has stated that Scan and Share registrations are incentivised under the Digital Health Incentive Scheme. Check the current DHIS terms with the NHA, as scheme details and timelines can change.",
-      },
+      { q: "What is ABDM Scan and Share?", a: "Scan and Share is an ABDM service where a patient scans a QR code at a hospital counter with an ABHA-enabled app and shares their profile, so the hospital system registers them and issues an OPD token without manual data entry. It launched in October 2022." },
+      { q: "What is the Unified Health Interface (UHI)?", a: "UHI is an open network under ABDM that lets any compliant app discover and book health services from any compliant provider. It was launched nationally on 29 June 2026 with services such as blood bank discovery, PM-JAY hospital search, ambulance booking and doctor consultations." },
+      { q: "How many ABHA accounts have been created?", a: "According to a Lok Sabha reply, 79.71 crore ABHA accounts had been created and about 65.09 crore health records linked as of 28 July 2025. Later figures are higher, so check the ABDM public dashboard for current numbers." },
+      { q: "Do doctors need to be on the Healthcare Professional Registry?", a: "For ABDM-based digital services, yes in practice. UHI participation is restricted to HPR- and HFR-credentialed doctors and facilities, and HPR IDs are used to establish trust in shared records and prescriptions." },
+      { q: "Is UHI teleconsultation booking live?", a: "Teleconsultation is part of the UHI design and the sandbox documents it, but the launch services announced in June 2026 focused on discovery and in-person booking. Check the NHA's UHI pages for the current list of live services." },
+      { q: "Does Scan and Share qualify for the Digital Health Incentive Scheme?", a: "The NHA has stated that Scan and Share registrations are incentivised under the Digital Health Incentive Scheme. Check the current DHIS terms with the NHA, as scheme details and timelines can change." },
     ],
-    cta: {
-      title: "Make ABDM part of your daily workflow",
-      text: "We build Scan and Share, consent-based record pull and UHI-ready appointment APIs directly into hospital registration and OPD.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Make ABDM part of your daily workflow","text":"We build Scan and Share, consent-based record pull and UHI-ready appointment APIs directly into hospital registration and OPD.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "esanjeevani-telemedicine-lessons-for-private-hospitals",
     title: "eSanjeevani at 50 Crore Consultations: Lessons for Private Hospitals",
     metaTitle: "eSanjeevani at 50 Crore: Lessons for Private Hospitals",
-    description:
-      "eSanjeevani crossed 50 crore teleconsultations in 2026. How its hub-and-spoke model works, who uses it, and what private hospitals can borrow for virtual care.",
-    excerpt:
-      "India's public telemedicine platform now handles lakhs of consultations a day. Its design choices, especially assisted hub-and-spoke care, hold practical lessons for private hospitals.",
+    description: "eSanjeevani crossed 50 crore teleconsultations in 2026. How its hub-and-spoke model works, who uses it, and what private hospitals can borrow for virtual care.",
+    excerpt: "India's public telemedicine platform now handles lakhs of consultations a day. Its design choices, especially assisted hub-and-spoke care, hold practical lessons for private hospitals.",
     category: "Healthcare IT",
-    tags: ["eSanjeevani", "Telemedicine", "Hub and Spoke", "Virtual Care"],
-    keywords: [
-      "esanjeevani",
-      "esanjeevani 50 crore teleconsultations",
-      "esanjeevani hub and spoke model",
-      "telemedicine india public",
-      "assisted teleconsultation",
-      "hub and spoke telemedicine hospital",
-      "esanjeevani opd",
-      "telemedicine lessons india",
-    ],
+    tags: ["eSanjeevani","Telemedicine","Hub and Spoke","Virtual Care"],
+    keywords: ["esanjeevani","esanjeevani 50 crore teleconsultations","esanjeevani hub and spoke model","telemedicine india public","assisted teleconsultation","hub and spoke telemedicine hospital","esanjeevani opd","telemedicine lessons india"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600&q=80",
@@ -521,57 +444,24 @@ eSanjeevani's 50 crore consultations are not a story about video software. They 
 
 If you are planning a hub-and-spoke or virtual OPD service, start with the workflow and the record, then pick the video layer. [Talk to us](/contact) if you want help designing it around your existing hospital system.`,
     faq: [
-      {
-        q: "How many consultations has eSanjeevani done?",
-        a: "eSanjeevani crossed 50 crore teleconsultations by October 2026, according to a Ministry release reported by News On AIR. It had recorded over 43 crore as of 23 November 2025.",
-      },
-      {
-        q: "What is the eSanjeevani hub-and-spoke model?",
-        a: "In the provider-to-provider variant, a patient visits an Ayushman Arogya Mandir (spoke), where a health worker connects them to a doctor or specialist at a hub. The health worker assists with vitals and examination during the consultation.",
-      },
-      {
-        q: "Can private hospitals use eSanjeevani?",
-        a: "eSanjeevani is a government platform for public health services. Private hospitals generally build their own telemedicine channels, but they can adopt the same design principles: assisted spokes, local language, defined escalation and integration with the patient record.",
-      },
-      {
-        q: "Who uses eSanjeevani the most?",
-        a: "According to the October 2026 Ministry release, women account for over 57% of use, people aged 46 and above for 40% of consultations, and senior citizens aged 60 and above for 16.25%.",
-      },
-      {
-        q: "Does eSanjeevani use AI?",
-        a: "Yes. The platform includes an AI-powered Clinical Decision Support System that supports providers during consultations, alongside integration with the ERSS-112 emergency response system.",
-      },
-      {
-        q: "What rules govern telemedicine in India?",
-        a: "The Telemedicine Practice Guidelines issued in 2020 set the framework for registered medical practitioners, including judging whether telemedicine is appropriate for a case. Data handling also falls under the DPDP Act 2023 and its Rules.",
-      },
+      { q: "How many consultations has eSanjeevani done?", a: "eSanjeevani crossed 50 crore teleconsultations by October 2026, according to a Ministry release reported by News On AIR. It had recorded over 43 crore as of 23 November 2025." },
+      { q: "What is the eSanjeevani hub-and-spoke model?", a: "In the provider-to-provider variant, a patient visits an Ayushman Arogya Mandir (spoke), where a health worker connects them to a doctor or specialist at a hub. The health worker assists with vitals and examination during the consultation." },
+      { q: "Can private hospitals use eSanjeevani?", a: "eSanjeevani is a government platform for public health services. Private hospitals generally build their own telemedicine channels, but they can adopt the same design principles: assisted spokes, local language, defined escalation and integration with the patient record." },
+      { q: "Who uses eSanjeevani the most?", a: "According to the October 2026 Ministry release, women account for over 57% of use, people aged 46 and above for 40% of consultations, and senior citizens aged 60 and above for 16.25%." },
+      { q: "Does eSanjeevani use AI?", a: "Yes. The platform includes an AI-powered Clinical Decision Support System that supports providers during consultations, alongside integration with the ERSS-112 emergency response system." },
+      { q: "What rules govern telemedicine in India?", a: "The Telemedicine Practice Guidelines issued in 2020 set the framework for registered medical practitioners, including judging whether telemedicine is appropriate for a case. Data handling also falls under the DPDP Act 2023 and its Rules." },
     ],
-    cta: {
-      title: "Design virtual care that connects to your hospital",
-      text: "We build hub-and-spoke teleconsultation, multilingual booking and EMR-integrated virtual OPDs for hospital groups.",
-      href: "/healthcare/healthcare-software-development",
-    },
+    cta: {"title":"Design virtual care that connects to your hospital","text":"We build hub-and-spoke teleconsultation, multilingual booking and EMR-integrated virtual OPDs for hospital groups.","href":"/healthcare/healthcare-software-development"},
   },
   {
     slug: "healthcare-ai-regulation-india-cdsco-icmr-sahi",
     title: "Healthcare AI Regulation in India: CDSCO, ICMR, SAHI and What Applies",
     metaTitle: "Healthcare AI Regulation in India: CDSCO, ICMR, SAHI",
-    description:
-      "Healthcare AI regulation in India in 2026: CDSCO's medical device software guidance, ICMR ethics, the SAHI strategy, BODH and DPDP, explained for buyers.",
-    excerpt:
-      "India has no single AI law for healthcare, but CDSCO, ICMR, the Health Ministry's SAHI strategy and the DPDP Act together decide what you can deploy. Here is how they fit.",
+    description: "Healthcare AI regulation in India in 2026: CDSCO's medical device software guidance, ICMR ethics, the SAHI strategy, BODH and DPDP, explained for buyers.",
+    excerpt: "India has no single AI law for healthcare, but CDSCO, ICMR, the Health Ministry's SAHI strategy and the DPDP Act together decide what you can deploy. Here is how they fit.",
     category: "Healthcare AI",
-    tags: ["AI Regulation", "CDSCO", "SaMD", "ICMR"],
-    keywords: [
-      "healthcare ai regulation india",
-      "cdsco software as medical device",
-      "cdsco ai medical device guidance",
-      "icmr ai guidelines healthcare",
-      "sahi strategy ai healthcare india",
-      "bodh ai benchmarking",
-      "samd regulation india",
-      "algorithm change protocol cdsco",
-    ],
+    tags: ["AI Regulation","CDSCO","SaMD","ICMR"],
+    keywords: ["healthcare ai regulation india","cdsco software as medical device","cdsco ai medical device guidance","icmr ai guidelines healthcare","sahi strategy ai healthcare india","bodh ai benchmarking","samd regulation india","algorithm change protocol cdsco"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=1600&q=80",
@@ -688,227 +578,164 @@ India's approach to healthcare AI in 2026 is layered rather than unified. CDSCO 
 
 For hospitals, the practical path is clear: classify every AI tool by intended use, start with operational and documentation use cases, demand independent validation for anything clinical, and keep a register. That is good governance whichever way the final rules settle.`,
     faq: [
-      {
-        q: "Is AI software regulated as a medical device in India?",
-        a: "Yes, when its intended use meets the medical device definition under the Medical Devices Rules, 2017, such as diagnosis, monitoring or treatment. CDSCO's October 2025 draft guidance on medical device software explains classification, licensing and AI-specific controls. Administrative software like billing is excluded.",
-      },
-      {
-        q: "What is CDSCO's Algorithm Change Protocol?",
-        a: "It is a requirement in CDSCO's draft medical device software guidance for AI and machine learning products. Developers must document and validate algorithm updates, such as model retraining, and communicate them to the regulator.",
-      },
-      {
-        q: "What are the ICMR guidelines for AI in healthcare?",
-        a: "ICMR's 2023 Ethical Guidelines for the Application of Artificial Intelligence in Biomedical Research and Healthcare set out 10 patient-centric principles, including accountability, transparency, fairness, safety and data privacy. They guide ethics committees and research use rather than licensing.",
-      },
-      {
-        q: "What is SAHI in healthcare AI?",
-        a: "SAHI, the Strategy for Artificial Intelligence in Healthcare for India, was launched by the Health Ministry in February 2026 at the India AI Impact Summit. It is a national framework for governance, data stewardship, validation, deployment and monitoring of AI in healthcare.",
-      },
-      {
-        q: "What is BODH?",
-        a: "BODH is an AI benchmarking platform developed by IIT Kanpur with the National Health Authority. It evaluates healthcare AI models on anonymised real-world data without sharing the datasets with developers, and is positioned as a digital public good under ABDM.",
-      },
-      {
-        q: "Does the DPDP Act apply to hospital AI tools?",
-        a: "Yes. Any AI tool processing identifiable patient data is processing personal data under the DPDP Act 2023. Hospitals remain responsible as data fiduciaries, including for vendors acting as processors. Most DPDP Rules obligations apply from around May 2027.",
-      },
+      { q: "Is AI software regulated as a medical device in India?", a: "Yes, when its intended use meets the medical device definition under the Medical Devices Rules, 2017, such as diagnosis, monitoring or treatment. CDSCO's October 2025 draft guidance on medical device software explains classification, licensing and AI-specific controls. Administrative software like billing is excluded." },
+      { q: "What is CDSCO's Algorithm Change Protocol?", a: "It is a requirement in CDSCO's draft medical device software guidance for AI and machine learning products. Developers must document and validate algorithm updates, such as model retraining, and communicate them to the regulator." },
+      { q: "What are the ICMR guidelines for AI in healthcare?", a: "ICMR's 2023 Ethical Guidelines for the Application of Artificial Intelligence in Biomedical Research and Healthcare set out 10 patient-centric principles, including accountability, transparency, fairness, safety and data privacy. They guide ethics committees and research use rather than licensing." },
+      { q: "What is SAHI in healthcare AI?", a: "SAHI, the Strategy for Artificial Intelligence in Healthcare for India, was launched by the Health Ministry in February 2026 at the India AI Impact Summit. It is a national framework for governance, data stewardship, validation, deployment and monitoring of AI in healthcare." },
+      { q: "What is BODH?", a: "BODH is an AI benchmarking platform developed by IIT Kanpur with the National Health Authority. It evaluates healthcare AI models on anonymised real-world data without sharing the datasets with developers, and is positioned as a digital public good under ABDM." },
+      { q: "Does the DPDP Act apply to hospital AI tools?", a: "Yes. Any AI tool processing identifiable patient data is processing personal data under the DPDP Act 2023. Hospitals remain responsible as data fiduciaries, including for vendors acting as processors. Most DPDP Rules obligations apply from around May 2027." },
     ],
-    cta: {
-      title: "Deploy healthcare AI with governance built in",
-      text: "We help hospitals choose and build AI for documentation, operations and decision support with clear intended use, logging and clinician review.",
-      href: "/healthcare/ai-agents-in-healthcare",
-    },
+    cta: {"title":"Deploy healthcare AI with governance built in","text":"We help hospitals choose and build AI for documentation, operations and decision support with clear intended use, logging and clinician review.","href":"/healthcare/ai-agents-in-healthcare"},
   },
   {
     slug: "uae-healthcare-ai-and-genomics-policy",
-    title: "UAE Healthcare AI and Genomics: DoH's AI Standard, Malaffi and Genomes",
-    metaTitle: "UAE Healthcare AI and Genomics Policy: What Changed",
-    description:
-      "How the UAE is wiring AI and genomics into care: DoH Abu Dhabi's Responsible AI Standard, Malaffi, Riayati, NABIDH and the Emirati Genome Programme, explained.",
-    excerpt:
-      "Abu Dhabi now has a Responsible AI Standard for licensed providers, pharmacogenomic reports flowing through Malaffi and over 800,000 genomes sequenced. What that means for providers and vendors.",
+    title: "AI in Healthcare UAE: Regulators, Real Uses and What Providers Must Do",
+    metaTitle: "AI in Healthcare UAE: Rules, Real Uses, What to Do (2026)",
+    description: "AI in healthcare in the UAE: how DoH, DHA and MOHAP regulate it, AI on Malaffi, NABIDH and Riayati data, the Emirati Genome Programme and next steps.",
+    excerpt: "How AI is used in UAE healthcare in 2026, what the DoH Responsible AI Standard, DHA AI policy and MOHAP initiatives require, and a practical checklist for providers and vendors.",
     category: "Healthcare IT",
-    tags: ["UAE", "DoH Abu Dhabi", "Malaffi", "Genomics"],
-    keywords: [
-      "doh abu dhabi responsible ai standard",
-      "uae healthcare ai policy",
-      "emirati genome programme",
-      "malaffi pharmacogenomics",
-      "riayati malaffi nabidh integration",
-      "abu dhabi healthcare ai regulation",
-      "uae precision medicine",
-      "health ai compliance uae",
-    ],
+    tags: ["UAE","Healthcare AI","DoH Abu Dhabi","Malaffi"],
+    keywords: ["ai in healthcare uae","ai in healthcare dubai","ai in uae's healthcare system","doh abu dhabi responsible ai standard","dha artificial intelligence policy","ai clinician framework abu dhabi","uae healthcare ai regulation","emirati genome programme","malaffi ai risk profile"],
     date: "2026-11-06",
+    updated: "2026-11-19",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1530497610245-94d3c16cda28?w=1600&q=80",
-    imageAlt: "Scientist working in a laboratory, representing genomic sequencing and precision medicine in the UAE",
-    content: `The UAE is doing something few health systems have managed: connecting a national genome programme, emirate-level health information exchanges and a formal AI standard into one working system. In Abu Dhabi, a doctor can already see a consenting patient's pharmacogenomic report inside Malaffi, the emirate's health information exchange. And since October 2025, every licensed healthcare entity in Abu Dhabi falls under the Department of Health's Responsible AI Standard.
+    imageAlt: "Scientist working in a laboratory, representing AI, genomics and precision medicine in UAE healthcare",
+    content: `**AI in healthcare in the UAE** is already part of the system, not a pilot. Abu Dhabi's health information exchange, Malaffi, runs an AI risk profile that estimates each patient's risk of common chronic diseases. Pharmacogenomic results from the Emirati Genome Programme reach doctors through the same exchange. And every licensed healthcare entity in Abu Dhabi has been under the Department of Health's Responsible AI Standard since October 2025.
 
-For hospitals, clinics and software vendors serving the UAE, this changes what "compliant" means. It is no longer only about licensing, coding and pushing data to the right exchange. It is about how AI is governed and how genomic insights reach the point of care.
+The UAE regulates AI in healthcare through its three health authorities rather than one national AI law: DoH in Abu Dhabi, DHA in Dubai and MOHAP federally and in the Northern Emirates. Each has its own policy, data exchange and expectations, and all sit on top of a federal health data law that keeps patient data in the country.
 
-This post explains what is in place in 2026 and what providers and vendors should do. If you are choosing hospital software for the UAE, start with our guide to [hospital management systems in the UAE](/blogs/hospital-management-system-in-uae), which covers DHA, DOH, MOHAP and NABIDH basics.
+This guide explains how AI is used in UAE healthcare in 2026, what each regulator requires, how the data exchanges and genome programme fit in, and what hospitals, clinics and software vendors should do now.
 
-## The three exchanges, now connected
+## How AI is used in UAE healthcare today
 
-The UAE has three health information exchanges, each run by a different authority:
+The UAE's AI use cases fall into three tiers.
 
-| Exchange | Authority | Coverage |
+| Tier | Examples | Who runs it |
 |---|---|---|
-| Malaffi | Department of Health (DoH) Abu Dhabi | Abu Dhabi emirate |
-| NABIDH | Dubai Health Authority (DHA) | Dubai |
-| Riayati | Ministry of Health and Prevention (MOHAP) / Emirates Health Services | Federal, Northern Emirates |
+| System level | Malaffi patient risk profile; population analytics; genomics-linked research | Regulators and their data companies |
+| Provider level | Imaging triage, clinical documentation, chatbots and patient intake, scheduling, revenue cycle checks | Hospitals and clinic groups, through vendors |
+| Research level | AI clinician research, genomics trials, health language models | Research institutes and approved partners |
 
-In January 2023 the authorities announced successful integration between Riayati, Malaffi and NABIDH ([WAM report](https://www.wam.ae/en/details/1395303123922)), so clinicians in one emirate can access relevant records created in another. Later phases extended that, for example letting Abu Dhabi clinical users see records from facilities in the Northern Emirates through Riayati.
+At system level, DoH and Malaffi announced a Patient Risk Profile in 2022 that scores patients against prevalent chronic conditions such as diabetes, heart failure, kidney disease and hypertension, plus acute events like heart attack and stroke ([DoH announcement](https://www.doh.gov.ae/en/news/Department-of-Health-and-Malaffi-use-AI-to-predict-patients-future-risk-of-disease-in-Abu-Dhabi)). By 2025, DoH described it as an AI-powered risk profile covering 14 diseases across Abu Dhabi hospitals and clinics, positioned as support for physicians rather than a replacement.
 
-Each exchange still has its own onboarding, profiles and rules. Dubai's DHA, for instance, published version 2 of its standards for interoperability and data exchange in 2025. A provider operating in more than one emirate needs to meet each exchange's requirements, even though the data now flows between them.
+At federal level, MOHAP and Emirates Health Services have showcased projects such as an AI assistant that interviews patients before they meet a doctor and AI-assisted imaging, and MOHAP runs an AI Office focused on adoption, ethics and staff training.
 
-## The Emirati Genome Programme
+For a broader view of what works clinically, see our [AI in healthcare examples](/blogs/ai-in-healthcare-examples).
 
-The Emirati Genome Programme is a national effort to sequence the genomes of Emirati citizens and use that data for preventive and personalised care. By April 2025, more than 800,000 Emiratis had contributed samples, according to [The National](https://www.thenationalnews.com/news/uae/2025/04/17/more-than-800000-emiratis-contribute-to-uae-genome-programme-to-boost-health-of-the-nation), and reporting in 2026 describes sequenced data for more than 800,000 citizens.
+## The regulators and their AI policies
 
-Three developments make it relevant to everyday care, not only research:
+### DoH Abu Dhabi: the most detailed rules
 
-- **Pharmacogenomics at the point of care.** In October 2023, DoH and M42 announced a collaboration under which physicians can access pharmacogenomic reports for consenting programme participants through Malaffi ([DoH announcement](https://www.doh.gov.ae/en/news/doh-and-m42-collaborate-to-enhance-precision-medicine-capabilities-in-the-emirate)). A prescriber can see whether a patient's genes affect how they metabolise a drug before writing the prescription.
-- **Linked research.** Genetic data linked to health records enables population studies. A study published in February 2026 used programme data to map variation in the risk of inherited vision loss.
-- **Clinical trials.** M42 has launched genomics-based trials, including one focused on Alzheimer's prevention.
+- **2018 AI policy.** DoH issued a policy on AI in healthcare in 2018, described as the region's first, setting minimum requirements for AI used by licensed providers, including validation and audits.
+- **Responsible AI Standard (October 2025).** Document DoH/ST/DDGO/RAI/V1/2025, owned by DoH's Data and Digital Governance Office, applies to DoH and all licensed healthcare entities in Abu Dhabi. Legal summaries describe requirements for formal AI policies, governance structures, data protection impact assessments, audit rights over third-party AI vendors, and AI literacy training. Obtain the official text from DoH before mapping obligations.
+- **Global AI governance declaration (April 2025).** At Abu Dhabi Global Health Week, DoH convened international officials to shape a declaration on AI governance principles for healthcare.
+- **AI Clinician Framework (October 2026).** DoH published a framework setting out how AI clinician systems may eventually be authorised to perform clinical activities that would otherwise need a licensed clinician, starting with governed research in Abu Dhabi's "living lab" and requiring physician oversight and referral safeguards ([WAM report](https://www.wam.ae/en/article/17hh7ki-doh-publishes-clinician-framework-guide)). Future DoH policies will define which activities qualify and what evidence is needed.
 
-> **Key takeaway:** In Abu Dhabi, genomics is becoming a data feed in the clinical record, not a separate lab test. Hospital systems that cannot display or act on that feed will fall behind clinically.
+### DHA Dubai: principles and oversight
 
-## AI policy: from the 2018 policy to the 2025 Responsible AI Standard
+Dubai Health Authority launched its AI policy for healthcare in September 2021. It applies to AI solutions used by medical facilities, specialists, drug manufacturers, health insurers, public health centres and researchers, and requires AI to be safe, secure and subject to supervision and monitoring by professional users, in line with UAE and Dubai laws ([Khaleej Times](https://www.khaleejtimes.com/business/tech/dubai-policy-launched-to-regulate-artificial-intelligence-in-healthcare)). DHA has since issued guidance on AI and data protection, and its NABIDH exchange sets the data standards AI tools in Dubai will draw on.
 
-Abu Dhabi was early. DoH issued a policy on AI in healthcare in 2018, described at the time as the region's first, which set minimum requirements for AI used by licensed providers, including validation and regular audits of AI functionality.
+### MOHAP: federal direction
 
-In October 2025, DoH published a new **Responsible AI Standard** (document DoH/ST/DDGO/RAI/V1/2025), issued by its Data and Digital Governance Office. It applies to DoH and all licensed healthcare entities in Abu Dhabi, including hospitals, clinics, research institutions and their affiliates, and its stated aim is to turn responsible AI principles into operational directives with ongoing evaluation for patient and community safety.
+MOHAP held a forum on the ethics of AI in healthcare in February 2025 and, in February 2026, a workshop to develop a National Policy for the Promotion of Smart Health Services and AI in the Health Sector. It has also signed a 2024 agreement with AI71 on generative AI for healthcare. Expect federal policy to keep developing; check MOHAP's site before any federal-sector deployment.
 
-Alongside it, at Abu Dhabi Global Health Week in April 2025, DoH convened international officials to shape a declaration on AI governance principles for healthcare, with emphasis on transparent testing, responsible data access and agile regulation.
+| Regulator | Area | Key AI instrument | Exchange |
+|---|---|---|---|
+| DoH | Abu Dhabi | 2018 policy; Responsible AI Standard 2025; AI Clinician Framework 2026 | Malaffi |
+| DHA | Dubai | AI policy for healthcare 2021; later AI and data protection guidance | NABIDH |
+| MOHAP / EHS | Federal, Northern Emirates | AI Office; national AI policy in development | Riayati |
 
-We have not seen the full text of the 2025 standard in public summaries, so providers should obtain it directly from DoH. Based on the policy direction, these are the areas to prepare for:
+> **Key takeaway:** In the UAE, "which emirate?" is the first AI compliance question. A tool approved for a Dubai clinic still needs review against DoH rules before it runs in Abu Dhabi.
 
-1. **Inventory.** Knowing every AI system in use, including AI features inside EMR, imaging and revenue cycle products.
-2. **Validation before use.** Evidence that a model performs acceptably on the population you serve.
-3. **Ongoing monitoring.** Tracking performance, drift and incidents after go-live, not only at procurement.
-4. **Transparency.** Clinicians and, where appropriate, patients knowing when AI contributed to a decision.
-5. **Accountability.** A named owner for each AI system and a route to report problems.
+## The data underneath: Malaffi, NABIDH, Riayati and the federal law
 
-## AI already running on Malaffi data
+AI is only as good as the data it learns from and reads. The UAE's three exchanges are Malaffi (DoH, Abu Dhabi), NABIDH (DHA, Dubai) and Riayati (MOHAP and EHS). In January 2023 the authorities announced integration between them, so clinicians can access relevant records across emirates. Each exchange still has its own onboarding and technical rules; our guide to [EMR software in the UAE](/blogs/emr-software-uae) covers them.
 
-DoH has also been using AI at system level. Reports in 2025 described a patient risk profiling capability rolled out across Abu Dhabi hospitals and clinics, built on Malaffi data, and a health-focused large language model, Med42, developed in Abu Dhabi to help clinicians work with medical information.
+Two consequences for AI:
 
-For providers, the implication is that the regulator is also a sophisticated AI user. Expect questions about data quality in what you submit to Malaffi, because downstream models depend on it.
+- **Data quality is a clinical safety issue.** Risk models running on exchange data depend on what providers submit. Poor coding or late submissions weaken everyone's predictions.
+- **Data must stay in the country.** Federal Law No. 2 of 2019 restricts storing or processing health data outside the UAE except in permitted cases. An AI feature that sends patient data to a model hosted abroad is a cross-border transfer. Our guide to [cloud computing in healthcare and data residency](/blogs/health-data-residency-india-uae-cloud) explains the exceptions.
 
-## What this means for providers
+> **Watch out:** AI features arrive quietly inside software updates. A transcription or summarisation feature calling a model hosted outside the UAE can put a provider in breach without anyone noticing. Ask every vendor where inference runs.
 
-| Area | What to do |
+## The Emirati Genome Programme and precision medicine
+
+The Emirati Genome Programme aims to sequence the genomes of Emirati citizens for preventive and personalised care. More than 800,000 Emiratis had contributed samples by April 2025, according to [The National](https://www.thenationalnews.com/news/uae/2025/04/17/more-than-800000-emiratis-contribute-to-uae-genome-programme-to-boost-health-of-the-nation).
+
+The link to everyday care is pharmacogenomics. Under a DoH and M42 collaboration announced in October 2023, physicians can access pharmacogenomic reports for consenting programme participants through Malaffi. A prescriber can see whether a patient's genes affect how they process a drug before prescribing.
+
+For hospital software this creates a concrete design task:
+
+1. At registration, check whether the exchange holds a pharmacogenomic report for the patient, respecting consent.
+2. Store a reference and a short structured summary of relevant gene-drug findings.
+3. When a drug on the hospital's gene-drug watch list is ordered, show a short alert with a link to the full report.
+4. Record the prescriber's decision: proceed, change dose or switch drug.
+
+The watch list must come from the hospital's pharmacy and therapeutics committee using recognised guidance, not from the software vendor. Keep alerts few and specific, or clinicians learn to ignore them.
+
+## What UAE healthcare providers must do
+
+| Area | Action |
 |---|---|
-| AI governance | Create an AI register and assign owners; obtain and map the DoH Responsible AI Standard |
-| Vendor contracts | Require disclosure of AI features, validation data, update process and incident reporting |
-| Malaffi data quality | Audit coding and completeness of what you send; downstream AI depends on it |
-| Pharmacogenomics | Make sure clinicians know how to access PGx reports in Malaffi and build prescribing alerts where your EMR allows |
-| Consent | Respect programme consent status; do not repurpose genomic data outside its consented use |
-| Data residency | Keep health data in the UAE unless a specific legal exception applies |
+| AI inventory | List every AI system, including AI features inside EMR, imaging, dictation and billing products |
+| Governance | Assign a named owner per AI system; set up an AI committee; map the DoH standard or DHA policy to owners |
+| Validation | Ask for evidence the model performs on a population like yours; run a local pilot before scaling |
+| Monitoring | Track performance, overrides and incidents after go-live, not only at purchase |
+| Transparency | Make AI-assisted content visible to clinicians; tell patients where appropriate |
+| Data residency | Confirm inference, logs and backups stay in the UAE |
+| Vendor contracts | Require AI disclosure, audit rights, update notice and incident reporting |
+| Training | Brief clinicians and staff on what each tool does and does not do |
 
-The last row deserves emphasis. The UAE's federal health data law restricts storing or processing health data outside the country except in permitted cases. Any AI tool that sends patient data to a model hosted abroad needs careful review. We cover this in detail in our guide to [health data residency in India and the UAE](/blogs/health-data-residency-india-uae-cloud).
+A practical 90-day start:
 
-> **Watch out:** Many AI features arrive quietly inside existing software updates. A transcription or summarisation feature that calls a model hosted outside the UAE can put a provider in breach of data rules without anyone noticing. Ask every vendor where inference runs.
+1. Build the AI register, starting with your five largest software vendors.
+2. Obtain the regulator's current AI document for your emirate and assign each requirement an owner.
+3. Audit your Malaffi, NABIDH or Riayati submissions for completeness and coding errors.
+4. Ask every vendor in writing where AI inference runs and whether AI features can be switched off per facility.
+5. Pick one bounded use case, such as clinical documentation drafts or appointment intake, and pilot it with logging and clinician review.
 
-## What this means for software vendors
+Our [hospital AI governance framework](/blogs/hospital-ai-governance-framework) gives templates for the register and committee.
 
-If you build or sell clinical software in the UAE, three capabilities are becoming baseline:
+## What software vendors must build
 
-- **Exchange-native integration** with Malaffi, NABIDH and Riayati, with clean coding and complete encounter data, not a once-a-day batch upload.
-- **Ability to surface external clinical data,** such as pharmacogenomic results, at the moment of prescribing or ordering.
-- **AI governance features:** a way to switch AI functions on or off per facility, log AI-generated content, show clinicians what was AI-assisted, and export evidence for audits.
+If you sell clinical software in the UAE, four capabilities are becoming baseline:
 
-At Algon, we build hospital systems for UAE providers with in-country hosting, exchange integration through our [healthcare integration](/healthcare/healthcare-integration) layer, and AI features designed for clinician review and logging, as described on our [clinical documentation AI](/healthcare/clinical-documentation-ai) page.
+- **Exchange-native integration** with Malaffi, NABIDH and Riayati, sending complete, well-coded encounter data close to real time.
+- **External data at the point of care**, such as pharmacogenomic results, shown at ordering and prescribing.
+- **AI governance features:** per-facility switches for AI functions, logs of AI-generated content, visible labels on AI-assisted text, and exportable evidence for audits.
+- **In-country AI endpoints** for any model that touches identifiable patient data.
 
-## How to start in the next 90 days
+> **Tip:** Design one integration layer with emirate-specific adapters instead of three separate integrations. It is cheaper to maintain as each exchange updates its rules.
 
-1. **List every AI system** in your facility, including features inside larger products, and record where each processes data.
-2. **Get the DoH Responsible AI Standard** (Abu Dhabi) and map each requirement to an owner.
-3. **Review your Malaffi or NABIDH submissions** for completeness and coding errors.
-4. **Brief prescribers** on accessing pharmacogenomic reports where relevant.
-5. **Update vendor contracts** to cover AI disclosure, in-country processing and incident reporting.
+## How Algon builds AI for UAE healthcare
 
-> **Tip:** Start the AI register with your top five vendors. Most AI exposure in a hospital sits inside a handful of large products.
+Algon builds hospital systems and healthcare AI features for providers in the UAE, India and the US. For UAE work we start by agreeing the emirate, the regulator's AI requirements and the data flows, and name an owner for each AI feature on both sides. Hosting and model endpoints are set up in the UAE, AI output is logged and labelled for clinician review, and exchange integration runs through a shared [healthcare integration](/healthcare/healthcare-integration) layer.
 
-## Worked example: a pharmacogenomic prescribing alert
-
-Consider a 150-bed private hospital in Abu Dhabi with its own EMR, connected to Malaffi. A clinician is about to prescribe a drug whose effect is known to vary with a patient's genotype. Today, the clinician would have to remember to open Malaffi, find the pharmacogenomic report and read it. Most will not, especially in a busy OPD.
-
-A better design, where the EMR and exchange integration allow it:
-
-1. When a patient is registered, the EMR checks whether Malaffi holds a pharmacogenomic report for them, respecting consent status.
-2. If one exists, the EMR stores a reference and a short structured summary of the relevant gene-drug findings.
-3. When a clinician orders a drug on the hospital's gene-drug watch list, the EMR shows a short alert with the relevant finding and a link to the full report.
-4. The clinician's decision, to proceed, change dose or switch drug, is recorded.
-
-The clinical content of the watch list must come from the hospital's pharmacy and therapeutics committee, using recognised pharmacogenomic guidance, not from the software vendor. The software's job is to make the right information appear at the right moment and to log what happened. Keep alerts few and specific; an EMR that fires generic warnings on every prescription trains clinicians to ignore all of them.
-
-## Common mistakes providers make
-
-- **Treating the exchanges as a reporting obligation.** Sending data late or poorly coded makes the shared record less useful for everyone, including your own clinicians when patients return.
-- **Assuming AI rules apply only to "AI products".** AI features embedded in imaging, dictation or revenue cycle tools are in scope too.
-- **Ignoring consent nuances.** Genomic data carries heightened sensitivity. Access should follow programme consent exactly, and staff training should say so.
-- **Building separate integrations per emirate from scratch.** The exchanges differ, but a shared integration layer with emirate-specific adapters is cheaper to maintain.
+We build in short cycles on the hospital's existing process, reusing proven modules from earlier hospital builds, and keep code and accounts in the client's name. Our team in Kochi, India works with daily overlap with UAE hours. For an example of AI inside a hospital system, see the [patient portal and AI layer](/work/hospital-os-patient-portal-ai) of a hospital operating system we built. Learn more about [AI agents in healthcare](/healthcare/ai-agents-in-healthcare) and [clinical documentation AI](/healthcare/clinical-documentation-ai), or read how to pick an [AI development company in Dubai and the UAE](/blogs/ai-development-company-dubai-uae).
 
 ## Conclusion
 
-The UAE, and Abu Dhabi in particular, is moving from digitising records to using them: genomic insights in the exchange, AI risk models on top of it, and a formal Responsible AI Standard governing how providers use AI. The exchanges are connected, the genome programme is past 800,000 participants, and expectations of providers are rising.
-
-For hospitals and vendors, the work is concrete: govern AI with an inventory and owners, keep data in-country, submit clean data to the exchanges, and make sure clinicians can act on genomic information. If you are building or replacing clinical software for the UAE, [talk to us](/contact) about doing it with these requirements designed in from the start.`,
+AI in healthcare in the UAE is moving from principles to operating rules. Abu Dhabi has the most detailed regime, with a 2018 policy, the 2025 Responsible AI Standard and the 2026 AI Clinician Framework. Dubai's 2021 policy sets principles and oversight, and MOHAP is developing national policy. Underneath sit connected exchanges, a genome programme past 800,000 participants and a federal law that keeps health data in the country. For providers and vendors the work is concrete: an AI register with owners, in-country inference, clean exchange data, validated and monitored models, and contracts that make vendors disclose their AI.`,
     faq: [
-      {
-        q: "What is the DoH Abu Dhabi Responsible AI Standard?",
-        a: "It is a standard published by the Department of Health Abu Dhabi in October 2025 (DoH/ST/DDGO/RAI/V1/2025) that applies to DoH and all licensed healthcare entities in Abu Dhabi. It translates responsible AI principles into operational requirements, with ongoing evaluation for patient safety.",
-      },
-      {
-        q: "How many people are in the Emirati Genome Programme?",
-        a: "More than 800,000 Emiratis had contributed to the programme by April 2025, according to The National, and 2026 reporting describes sequenced data for over 800,000 citizens.",
-      },
-      {
-        q: "Can doctors see genomic data in Malaffi?",
-        a: "Yes, for consenting participants. Under a DoH and M42 collaboration announced in October 2023, physicians can access pharmacogenomic reports for Emirati Genome Programme participants through Malaffi.",
-      },
-      {
-        q: "Are Malaffi, NABIDH and Riayati connected?",
-        a: "Yes. UAE health authorities announced integration between Riayati, Malaffi and NABIDH in January 2023, allowing clinicians to access relevant records across emirates. Each exchange still has its own onboarding and technical requirements.",
-      },
-      {
-        q: "Can UAE hospitals use AI tools hosted outside the UAE?",
-        a: "Only with care. The UAE's federal health data law restricts storing or processing health data outside the country except in permitted cases. Any AI tool sending patient data to servers abroad should be reviewed against the law and the relevant emirate's rules.",
-      },
-      {
-        q: "Did Abu Dhabi have an AI policy before 2025?",
-        a: "Yes. DoH issued a policy on AI in healthcare in 2018, described as the region's first, setting minimum requirements such as validation and regular audits for AI used by licensed providers. The 2025 Responsible AI Standard builds on that foundation.",
-      },
+      { q: "How is AI used in healthcare in the UAE?", a: "At system level, Abu Dhabi's Malaffi exchange runs an AI patient risk profile covering 14 diseases. Providers use AI for imaging triage, clinical documentation, patient intake, scheduling and billing checks. Federal bodies have showcased AI patient-interview assistants and AI-assisted imaging." },
+      { q: "Who regulates AI in healthcare in the UAE?", a: "The three health authorities: the Department of Health (DoH) in Abu Dhabi, the Dubai Health Authority (DHA) in Dubai, and the Ministry of Health and Prevention (MOHAP) federally and in the Northern Emirates. Each has its own AI policies, and all operate under the federal health data law." },
+      { q: "What is the DoH Abu Dhabi Responsible AI Standard?", a: "A standard published in October 2025 (DoH/ST/DDGO/RAI/V1/2025) that applies to DoH and all licensed healthcare entities in Abu Dhabi. It turns responsible AI principles into operational requirements such as governance, impact assessments, vendor oversight and training." },
+      { q: "What is the DoH AI Clinician Framework?", a: "Published in October 2026, it sets out how AI clinician systems may eventually be authorised to perform clinical activities that would otherwise require a licensed clinician. It starts with governed research and requires physician oversight; later policies will define permitted activities and evidence thresholds." },
+      { q: "Does Dubai have an AI policy for healthcare?", a: "Yes. DHA launched an AI policy for healthcare in September 2021. It covers AI used by facilities, specialists, drug manufacturers, insurers, public health centres and researchers, and requires AI to be safe, secure and supervised by professional users." },
+      { q: "Can UAE hospitals use AI tools hosted outside the UAE?", a: "Only with care. Federal Law No. 2 of 2019 restricts storing or processing health data outside the UAE except in permitted cases. Sending identifiable patient data to a model abroad is a cross-border transfer and should be reviewed against the law and the emirate's rules." },
     ],
-    cta: {
-      title: "Build UAE-ready clinical software",
-      text: "We build hospital systems for UAE providers with in-country hosting, Malaffi and NABIDH integration, and governed AI features.",
-      href: "/healthcare/healthcare-integration",
-    },
+    cta: {"title":"Building AI for a UAE hospital or clinic?","text":"We build governed AI features and hospital systems with UAE hosting, exchange integration and clinician review built in.","href":"/healthcare/ai-agents-in-healthcare"},
   },
   {
     slug: "seha-virtual-hospital-virtual-care-model",
     title: "Seha Virtual Hospital: Lessons From Saudi Arabia's Virtual Care Model",
     metaTitle: "Seha Virtual Hospital: Lessons for Hospital Groups",
-    description:
-      "How Saudi Arabia's Seha Virtual Hospital supports 242+ hospitals with tele-ICU, telestroke and virtual tumour boards, and what hospital groups can copy.",
-    excerpt:
-      "Seha Virtual Hospital is the world's largest virtual healthcare provider by Guinness record. Its service lines and operating model offer a practical blueprint for hospital groups in India and the Gulf.",
+    description: "How Saudi Arabia's Seha Virtual Hospital supports 242+ hospitals with tele-ICU, telestroke and virtual tumour boards, and what hospital groups can copy.",
+    excerpt: "Seha Virtual Hospital is the world's largest virtual healthcare provider by Guinness record. Its service lines and operating model offer a practical blueprint for hospital groups in India and the Gulf.",
     category: "Hospital Management",
-    tags: ["Virtual Hospital", "Saudi Arabia", "Tele-ICU", "GCC"],
-    keywords: [
-      "seha virtual hospital",
-      "virtual hospital model",
-      "saudi virtual hospital",
-      "tele icu virtual rounds",
-      "telestroke program",
-      "virtual care command centre",
-      "gcc digital health",
-      "virtual hospital for hospital groups",
-    ],
+    tags: ["Virtual Hospital","Saudi Arabia","Tele-ICU","GCC"],
+    keywords: ["seha virtual hospital","virtual hospital model","saudi virtual hospital","tele icu virtual rounds","telestroke program","virtual care command centre","gcc digital health","virtual hospital for hospital groups"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1504439468489-c8920d796a29?w=1600&q=80",
@@ -1049,57 +876,24 @@ Seha Virtual Hospital shows that a virtual hospital is an operating model, not a
 
 Start with one pathway, make the data visible across sites, and measure clinical outcomes. If you are planning a group-level virtual care service, [talk to us](/contact) about building it into your hospital system rather than bolting it on.`,
     faq: [
-      {
-        q: "What is Seha Virtual Hospital?",
-        a: "Seha Virtual Hospital is a virtual hospital run by Saudi Arabia's Ministry of Health that delivers specialist care remotely into physical hospitals. The Ministry says it supports more than 242 hospitals across 48 main specialties and 68 subspecialties.",
-      },
-      {
-        q: "When did Seha Virtual Hospital launch?",
-        a: "It launched in February 2022 with a live network of 130 connected hospitals and has expanded since. Guinness World Records recognises it as the largest virtual healthcare provider in the world.",
-      },
-      {
-        q: "What services does a virtual hospital provide?",
-        a: "Seha Virtual Hospital's services include daily virtual ICU rounds, telestroke, virtual emergency support, specialty clinics, virtual cardiac and oncology multidisciplinary teams, teleradiology, remote EEG and remote monitoring for heart failure.",
-      },
-      {
-        q: "Can a private hospital group build a virtual hospital?",
-        a: "Yes, at smaller scale. A group with one tertiary hub and several smaller sites can start with one pathway, such as virtual ICU rounds or tumour boards, using a shared patient record, clinical video and access to vitals, labs and imaging across sites.",
-      },
-      {
-        q: "What is tele-ICU?",
-        a: "Tele-ICU means intensivists reviewing and advising on ICU patients remotely, typically through daily structured rounds and on-call support, using video and live access to monitors, labs, medications and imaging.",
-      },
-      {
-        q: "Is Seha Virtual Hospital accredited?",
-        a: "Yes. The Saudi Ministry of Health states that it was the first virtual hospital to receive Diamond-level accreditation from Accreditation Canada.",
-      },
+      { q: "What is Seha Virtual Hospital?", a: "Seha Virtual Hospital is a virtual hospital run by Saudi Arabia's Ministry of Health that delivers specialist care remotely into physical hospitals. The Ministry says it supports more than 242 hospitals across 48 main specialties and 68 subspecialties." },
+      { q: "When did Seha Virtual Hospital launch?", a: "It launched in February 2022 with a live network of 130 connected hospitals and has expanded since. Guinness World Records recognises it as the largest virtual healthcare provider in the world." },
+      { q: "What services does a virtual hospital provide?", a: "Seha Virtual Hospital's services include daily virtual ICU rounds, telestroke, virtual emergency support, specialty clinics, virtual cardiac and oncology multidisciplinary teams, teleradiology, remote EEG and remote monitoring for heart failure." },
+      { q: "Can a private hospital group build a virtual hospital?", a: "Yes, at smaller scale. A group with one tertiary hub and several smaller sites can start with one pathway, such as virtual ICU rounds or tumour boards, using a shared patient record, clinical video and access to vitals, labs and imaging across sites." },
+      { q: "What is tele-ICU?", a: "Tele-ICU means intensivists reviewing and advising on ICU patients remotely, typically through daily structured rounds and on-call support, using video and live access to monitors, labs, medications and imaging." },
+      { q: "Is Seha Virtual Hospital accredited?", a: "Yes. The Saudi Ministry of Health states that it was the first virtual hospital to receive Diamond-level accreditation from Accreditation Canada." },
     ],
-    cta: {
-      title: "Plan a virtual care service for your hospital group",
-      text: "We build shared records, clinical video workflows and cross-site data access so hub specialists can care for patients at every site.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Plan a virtual care service for your hospital group","text":"We build shared records, clinical video workflows and cross-site data access so hub specialists can care for patients at every site.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "tefca-smart-on-fhir-cms-interoperability-rules",
     title: "US Interoperability in 2026: TEFCA, SMART on FHIR and CMS Payer APIs",
     metaTitle: "TEFCA, SMART on FHIR and CMS-0057-F Explained (2026)",
-    description:
-      "What US interoperability requires in 2026: TEFCA and its 11 QHINs, SMART on FHIR app launch, CMS-0057-F payer APIs due 2027 and CMS Aligned Networks.",
-    excerpt:
-      "TEFCA has moved from pilot to hundreds of millions of documents, CMS-0057-F sets FHIR API deadlines for January 2027, and SMART on FHIR is the way apps plug in. A practical guide for builders.",
+    description: "What US interoperability requires in 2026: TEFCA and its 11 QHINs, SMART on FHIR app launch, CMS-0057-F payer APIs due 2027 and CMS Aligned Networks.",
+    excerpt: "TEFCA has moved from pilot to hundreds of millions of documents, CMS-0057-F sets FHIR API deadlines for January 2027, and SMART on FHIR is the way apps plug in. A practical guide for builders.",
     category: "Healthcare IT",
-    tags: ["TEFCA", "SMART on FHIR", "CMS", "Interoperability"],
-    keywords: [
-      "tefca",
-      "tefca qhin",
-      "smart on fhir",
-      "cms-0057-f",
-      "cms interoperability and prior authorization final rule",
-      "prior authorization api 2027",
-      "cms aligned networks",
-      "fhir payer api requirements",
-    ],
+    tags: ["TEFCA","SMART on FHIR","CMS","Interoperability"],
+    keywords: ["tefca","tefca qhin","smart on fhir","cms-0057-f","cms interoperability and prior authorization final rule","prior authorization api 2027","cms aligned networks","fhir payer api requirements"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=1600&q=80",
@@ -1225,57 +1019,24 @@ US interoperability in 2026 rests on three pillars: TEFCA for network-to-network
 
 For builders, the to-do list is concrete: SMART v2, US Core 6.1.0, Da Vinci prior authorisation, Bulk FHIR and a QHIN partner. If you need a team to build or extend FHIR capabilities for the US market, [contact us](/contact).`,
     faq: [
-      {
-        q: "What is TEFCA?",
-        a: "TEFCA, the Trusted Exchange Framework and Common Agreement, is the US national framework for exchanging health information between networks. Exchange went live on 12 December 2023, and there are now 11 designated QHINs.",
-      },
-      {
-        q: "How much data has been exchanged through TEFCA?",
-        a: "According to ASTP/ONC, about 10 million documents were exchanged before 2025 and 464 million by the end of 2025, with over 71,000 sites or organisations participating through the QHINs.",
-      },
-      {
-        q: "What are the CMS-0057-F deadlines?",
-        a: "Prior authorisation decision timeframes of 72 hours for expedited and 7 calendar days for standard requests applied from 1 January 2026. The Patient Access, Provider Access, Payer-to-Payer and Prior Authorization FHIR APIs are due by 1 January 2027.",
-      },
-      {
-        q: "Who must comply with CMS-0057-F?",
-        a: "Medicare Advantage organisations, state Medicaid and CHIP programmes, and qualified health plans on the federally facilitated exchanges. Traditional Medicare fee-for-service is not covered, and drugs are excluded from the prior authorisation API requirements.",
-      },
-      {
-        q: "What is SMART on FHIR?",
-        a: "SMART on FHIR is a standard that lets apps launch inside or alongside an EHR, authenticate with OAuth 2.0 and OpenID Connect, and access FHIR data with scoped permissions. The ONC HTI-1 rule made SMART App Launch v2 the certification baseline, with v1 no longer accepted from 1 January 2026.",
-      },
-      {
-        q: "What are CMS Aligned Networks?",
-        a: "They are networks that pledged, under the CMS Health Tech Ecosystem initiative launched on 30 July 2025, to meet the CMS Interoperability Framework criteria. Twenty-one networks made the initial pledge, alongside EHR vendors committing to clipboard-free patient data intake.",
-      },
+      { q: "What is TEFCA?", a: "TEFCA, the Trusted Exchange Framework and Common Agreement, is the US national framework for exchanging health information between networks. Exchange went live on 12 December 2023, and there are now 11 designated QHINs." },
+      { q: "How much data has been exchanged through TEFCA?", a: "According to ASTP/ONC, about 10 million documents were exchanged before 2025 and 464 million by the end of 2025, with over 71,000 sites or organisations participating through the QHINs." },
+      { q: "What are the CMS-0057-F deadlines?", a: "Prior authorisation decision timeframes of 72 hours for expedited and 7 calendar days for standard requests applied from 1 January 2026. The Patient Access, Provider Access, Payer-to-Payer and Prior Authorization FHIR APIs are due by 1 January 2027." },
+      { q: "Who must comply with CMS-0057-F?", a: "Medicare Advantage organisations, state Medicaid and CHIP programmes, and qualified health plans on the federally facilitated exchanges. Traditional Medicare fee-for-service is not covered, and drugs are excluded from the prior authorisation API requirements." },
+      { q: "What is SMART on FHIR?", a: "SMART on FHIR is a standard that lets apps launch inside or alongside an EHR, authenticate with OAuth 2.0 and OpenID Connect, and access FHIR data with scoped permissions. The ONC HTI-1 rule made SMART App Launch v2 the certification baseline, with v1 no longer accepted from 1 January 2026." },
+      { q: "What are CMS Aligned Networks?", a: "They are networks that pledged, under the CMS Health Tech Ecosystem initiative launched on 30 July 2025, to meet the CMS Interoperability Framework criteria. Twenty-one networks made the initial pledge, alongside EHR vendors committing to clipboard-free patient data intake." },
     ],
-    cta: {
-      title: "Build FHIR and SMART apps for the US market",
-      text: "We build SMART on FHIR apps, FHIR APIs and payer and provider integrations, with testing against real EHR sandboxes.",
-      href: "/healthcare/healthcare-integration",
-    },
+    cta: {"title":"Build FHIR and SMART apps for the US market","text":"We build SMART on FHIR apps, FHIR APIs and payer and provider integrations, with testing against real EHR sandboxes.","href":"/healthcare/healthcare-integration"},
   },
   {
     slug: "hospital-ransomware-protection-lessons",
     title: "Hospital Ransomware Protection: Lessons From Change Healthcare and AIIMS",
     metaTitle: "Hospital Ransomware Protection: Lessons and Controls",
-    description:
-      "What Change Healthcare, Synnovis and AIIMS Delhi teach about hospital ransomware: how attacks spread, controls that matter, CERT-In duties and a 90-day plan.",
-    excerpt:
-      "Three ransomware attacks, three lessons: missing MFA, flat networks and no manual fallback. A practical control list and 90-day plan for hospitals in India and the Gulf.",
+    description: "What Change Healthcare, Synnovis and AIIMS Delhi teach about hospital ransomware: how attacks spread, controls that matter, CERT-In duties and a 90-day plan.",
+    excerpt: "Three ransomware attacks, three lessons: missing MFA, flat networks and no manual fallback. A practical control list and 90-day plan for hospitals in India and the Gulf.",
     category: "Healthcare IT",
-    tags: ["Ransomware", "Cybersecurity", "CERT-In", "Hospital IT"],
-    keywords: [
-      "hospital ransomware protection",
-      "ransomware attack on hospitals",
-      "change healthcare ransomware lessons",
-      "aiims delhi ransomware",
-      "hospital cybersecurity controls",
-      "cert-in 6 hour reporting hospital",
-      "healthcare cyber resilience",
-      "hospital downtime procedures",
-    ],
+    tags: ["Ransomware","Cybersecurity","CERT-In","Hospital IT"],
+    keywords: ["hospital ransomware protection","ransomware attack on hospitals","change healthcare ransomware lessons","aiims delhi ransomware","hospital cybersecurity controls","cert-in 6 hour reporting hospital","healthcare cyber resilience","hospital downtime procedures"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1600&q=80",
@@ -1391,217 +1152,177 @@ AIIMS Delhi, Change Healthcare and Synnovis show that hospital ransomware is a p
 
 Start with the 90-day plan, give someone senior ownership, and report progress to the board like any other clinical risk. If you want help designing resilience into your hospital systems, [contact us](/contact).`,
     faq: [
-      {
-        q: "How do ransomware attacks get into hospitals?",
-        a: "Common entry points are remote access portals without multi-factor authentication, phishing emails, unpatched internet-facing systems and vendor support accounts. In the Change Healthcare attack, attackers used a remote access portal that lacked MFA.",
-      },
-      {
-        q: "What happened in the AIIMS Delhi ransomware attack?",
-        a: "In November 2022, ransomware hit AIIMS Delhi's e-Hospital servers. About 1.3 TB of data on five servers was reported encrypted, digital services were disrupted for about two weeks, and online registration resumed on 6 December 2022. Improper network segmentation was reported as a factor in the spread.",
-      },
-      {
-        q: "How many people were affected by the Change Healthcare breach?",
-        a: "The total reported to the US Office for Civil Rights was revised to 192.7 million individuals in July 2025, making it the largest healthcare data breach reported in the US.",
-      },
-      {
-        q: "Do Indian hospitals have to report cyber incidents to CERT-In?",
-        a: "CERT-In's April 2022 directions require covered entities to report specified cyber incidents within six hours of noticing them and to retain ICT system logs for 180 days. Hospitals should confirm how the directions apply to them and prepare reporting procedures in advance.",
-      },
-      {
-        q: "What is the most important ransomware control for a hospital?",
-        a: "There is no single control, but multi-factor authentication on every remote and privileged access path, combined with immutable backups that have been restore-tested, addresses the most common failure points seen in major incidents.",
-      },
-      {
-        q: "What are hospital downtime procedures?",
-        a: "Downtime procedures are planned manual workflows for registration, orders, lab, pharmacy, medication administration and billing that let a hospital keep operating safely when its systems are unavailable. They should include paper forms, read-only access to key patient data and regular drills.",
-      },
+      { q: "How do ransomware attacks get into hospitals?", a: "Common entry points are remote access portals without multi-factor authentication, phishing emails, unpatched internet-facing systems and vendor support accounts. In the Change Healthcare attack, attackers used a remote access portal that lacked MFA." },
+      { q: "What happened in the AIIMS Delhi ransomware attack?", a: "In November 2022, ransomware hit AIIMS Delhi's e-Hospital servers. About 1.3 TB of data on five servers was reported encrypted, digital services were disrupted for about two weeks, and online registration resumed on 6 December 2022. Improper network segmentation was reported as a factor in the spread." },
+      { q: "How many people were affected by the Change Healthcare breach?", a: "The total reported to the US Office for Civil Rights was revised to 192.7 million individuals in July 2025, making it the largest healthcare data breach reported in the US." },
+      { q: "Do Indian hospitals have to report cyber incidents to CERT-In?", a: "CERT-In's April 2022 directions require covered entities to report specified cyber incidents within six hours of noticing them and to retain ICT system logs for 180 days. Hospitals should confirm how the directions apply to them and prepare reporting procedures in advance." },
+      { q: "What is the most important ransomware control for a hospital?", a: "There is no single control, but multi-factor authentication on every remote and privileged access path, combined with immutable backups that have been restore-tested, addresses the most common failure points seen in major incidents." },
+      { q: "What are hospital downtime procedures?", a: "Downtime procedures are planned manual workflows for registration, orders, lab, pharmacy, medication administration and billing that let a hospital keep operating safely when its systems are unavailable. They should include paper forms, read-only access to key patient data and regular drills." },
     ],
-    cta: {
-      title: "Build resilience into your hospital systems",
-      text: "We design hospital software and infrastructure with MFA, audit logging, tested backups and downtime views built in.",
-      href: "/healthcare/devops-in-healthcare",
-    },
+    cta: {"title":"Build resilience into your hospital systems","text":"We design hospital software and infrastructure with MFA, audit logging, tested backups and downtime views built in.","href":"/healthcare/devops-in-healthcare"},
   },
   {
     slug: "health-data-residency-india-uae-cloud",
-    title: "Health Data Residency in India and the UAE: Cloud Rules for Hospitals",
-    metaTitle: "Health Data Residency in India and UAE: Cloud Rules",
-    description:
-      "Where can hospital data live? India's DPDP cross-border rules and MeitY empanelment vs the UAE health data law and Resolution 51, plus a cloud checklist.",
-    excerpt:
-      "India and the UAE take opposite approaches to health data leaving the country. Here is what each requires, how it affects cloud HMS, AI tools and offshore support, and how to design for both.",
+    title: "Cloud Computing in Healthcare: Benefits, Use Cases, Compliance and Cost",
+    metaTitle: "Cloud Computing in Healthcare: Benefits, Compliance, Cost",
+    description: "Cloud computing in healthcare: benefits, use cases, healthcare cloud solutions, HIPAA, UK, UAE and India data residency rules, real costs and migration steps.",
+    excerpt: "What cloud computing in healthcare really involves: where it helps, which healthcare cloud solutions fit, the data residency rules in the US, UK, UAE and India, and what it costs.",
     category: "Healthcare IT",
-    tags: ["Data Residency", "Cloud", "DPDP", "UAE Health Data Law"],
-    keywords: [
-      "health data residency india",
-      "uae health data law",
-      "health data localisation uae",
-      "dpdp cross border data transfer",
-      "meity empanelled cloud",
-      "ministerial resolution 51 of 2021",
-      "hospital cloud data residency",
-      "federal law no 2 of 2019 health data",
-    ],
+    tags: ["Cloud","Data Residency","HIPAA","UAE Health Data Law"],
+    keywords: ["cloud computing in healthcare","healthcare cloud solutions","benefits of cloud computing in healthcare","cloud computing in healthcare examples","hipaa compliant cloud","healthcare cloud migration","health data residency india","uae health data law","is cloud hosting less expensive than on premise for hospitals"],
     date: "2026-11-06",
+    updated: "2026-11-19",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1600&q=80",
-    imageAlt: "Rows of servers in a data centre, representing in-country cloud hosting for hospital health data",
-    content: `Health data residency is the question of where patient data is allowed to be stored and processed. For hospitals moving to cloud HMS, adopting AI tools or using offshore support teams, it has become one of the first questions to answer, and India and the UAE answer it very differently.
+    imageAlt: "Rows of servers in a data centre, representing cloud computing and in-country hosting for healthcare data",
+    content: `**Cloud computing in healthcare** means running clinical and business systems, such as the hospital management system, EHR, imaging archive, patient apps and analytics, on infrastructure rented from a cloud provider instead of servers in the hospital. Done well, it gives hospitals and clinics better uptime, off-site backups, faster rollouts and access from anywhere. Done carelessly, it moves patient data to the wrong country or leaves it badly configured.
 
-The UAE starts from a default of localisation: health data must stay in the country unless a specific exception applies. India starts from a default of permission: personal data may be transferred abroad unless the government restricts a destination, with sector rules layered on top. A hospital group operating in both, or a vendor like us serving both, has to design for the stricter case without breaking the more flexible one.
+The deciding questions are rarely technical. They are where the data is allowed to live, who is responsible for which security controls, and whether the total cost really beats a server room. Those answers differ in the United States, the United Kingdom, the UAE and India.
 
-This guide explains both regimes as of late 2026, how they affect common hospital technology decisions, and gives a practical checklist. For the broader privacy obligations in India, see our [DPDP Act checklist for hospitals](/blogs/hospital-data-security-dpdp-act).
+This guide covers what healthcare cloud solutions look like in 2026, the main use cases, security and compliance by region including data residency, honest cost comparisons and a migration plan. If you only need to decide between a cloud and an on-premise hospital system, our [cloud vs on-premise hospital management system](/blogs/cloud-vs-on-premise-hospital-management-system) comparison is the shorter read.
 
-## The UAE: localisation by default
+## What is cloud computing in healthcare?
 
-The UAE's Federal Law No. 2 of 2019 on the use of information and communications technology in health fields (the Health Data Law) is the starting point. Its Article 13 provides that health data relating to health services provided in the UAE may not be stored, processed, generated or transferred outside the country, except in cases set by a decision of the health authority in coordination with the Ministry of Health and Prevention.
+> **Definition:** Cloud computing in healthcare is the use of remotely hosted, on-demand computing, storage and software services to store, process and share health data and run healthcare applications, paid for by use or subscription rather than owned hardware.
 
-Those cases were set out in Ministerial Resolution No. 51 of 2021, which lists permitted exceptions for cross-border transfer and overseas processing, such as treatment of patients abroad, medical samples and pharmacovigilance ([Baker McKenzie summary](https://insightplus.bakermckenzie.com/bm/data-technology/united-arab-emirates-health-data-law-permitted-transfers-of-health-data)). Several exceptions carry conditions, including encryption to recognised standards and keeping a copy of the data inside the UAE.
+Healthcare cloud services come in three main forms:
 
-Key points from legal commentary:
-
-- **Scope:** the law applies to health data from UAE patients relating to healthcare services provided in the UAE.
-- **Exceptions are narrow:** unless a transfer clearly fits a listed exception, it needs further approval from the relevant health authority.
-- **Emirate rules add detail:** Abu Dhabi's Department of Health applies strict localisation requirements to licensed entities and has said its rules are aligned with the federal law. Dubai's DHA has its own policies.
-
-> **Key takeaway:** In the UAE, assume patient data must be stored and processed in-country. Treat every cross-border flow, including AI inference and offshore support access, as needing a specific legal basis.
-
-## India: permission by default, with layers
-
-India's general regime is the Digital Personal Data Protection Act, 2023. Section 16 allows transfers outside India except to countries the Central Government restricts by notification, often described as a "negative list" approach. The DPDP Rules were notified on 13 November 2025, with most obligations, including the cross-border framework and breach notification, phased in over 18 months to around May 2027 ([AZB & Partners update](https://www.azbpartners.com/bank/update-indias-digital-personal-data-protection-framework-comes-into-effect/)).
-
-On top of DPDP, several other layers can apply to hospitals:
-
-| Layer | What it means for hospitals |
-|---|---|
-| DPDP Act and Rules | Transfers allowed unless restricted; hospital remains responsible for processors abroad; breach duties apply |
-| Sectoral laws | DPDP does not override stricter sectoral rules that require data to stay in India |
-| Government projects | Government cloud procurement uses MeitY-empanelled providers, audited by STQC, with data in India |
-| CERT-In directions | Logs for 180 days; incident reporting within 6 hours |
-| ABDM | Records exchanged through ABDM follow its consent and health data management policies |
-| Contracts | Insurers, government schemes and corporate clients may require in-India hosting |
-
-### MeitY empanelment, explained
-
-MeitY empanelment is the process by which cloud providers are approved for government workloads. Providers are audited by the Standardisation Testing and Quality Certification (STQC) directorate against MeitY's security requirements, and empanelment requires that services and data are hosted in India. Reports in 2025 put the number of empanelled providers at 26.
-
-Private hospitals are not legally required to use MeitY-empanelled clouds. But if you run government scheme work, host data for a public hospital, or want an easy answer to a procurement question about security and residency, choosing an empanelled provider and an Indian region removes a lot of friction.
-
-> **Tip:** For Indian hospitals, hosting in an Indian cloud region is rarely a cost penalty today and avoids most future questions. Make it your default and treat offshore processing as an exception you document.
-
-## How this affects common decisions
-
-| Decision | India | UAE |
+| Model | What you rent | Healthcare examples |
 |---|---|---|
-| Cloud HMS hosting | Indian region recommended; empanelled provider for government work | UAE region required by default |
-| Backups and disaster recovery | Second Indian region preferred | Second site in UAE; offshore DR only within an exception |
-| AI tools (LLM APIs, transcription) | Allowed with DPDP compliance; check contracts and sector rules | Inference must run in-country unless an exception applies |
-| Offshore support / development | Allowed with processor contracts and controls | Access to identifiable health data from abroad is a transfer; avoid or restrict |
-| Analytics and data warehouses | Prefer in-country; de-identify where possible | In-country; de-identified data may still need review |
-| Email and messaging with patient data | Check processor location; minimise PHI in messages | Check processor location; minimise PHI in messages |
+| SaaS (software as a service) | A finished application | Cloud HMS or EHR, telemedicine platform, cloud PACS |
+| PaaS (platform as a service) | Managed databases, runtimes, AI services | Managed PostgreSQL for a hospital app, FHIR server, model hosting |
+| IaaS (infrastructure as a service) | Virtual servers, storage, networks | Hosting a custom hospital system, imaging storage, backups |
 
-The AI row is where most hospitals are exposed right now. A transcription, summarisation or chatbot feature that sends patient data to a model hosted in another country may be fine in India with the right contracts and notices, and a problem in the UAE. Our post on [UAE healthcare AI policy](/blogs/uae-healthcare-ai-and-genomics-policy) covers the governance side.
+Most hospitals use all three at once, often without a clear map: the billing system is SaaS, the custom patient app runs on PaaS, and backups go to IaaS storage.
 
-## Designing for both: an architecture pattern
+## Benefits of cloud computing in healthcare
 
-For hospital groups and vendors operating in both countries, the pattern we use at Algon is straightforward:
+The benefits are real, but each has a condition attached.
 
-1. **One codebase, separate deployments.** The same application runs in an Indian region for Indian hospitals and a UAE region for UAE hospitals. Patient data never shares a database across countries.
-2. **Regional AI endpoints.** AI features call models hosted in the same country as the data, or are switched off where that is not possible.
-3. **De-identified engineering data.** Development and testing use synthetic or properly de-identified data, so offshore engineers do not need access to real patient records.
-4. **Break-glass support access.** Where production support needs access, it is time-limited, logged, approved and, for the UAE, performed by in-country staff or within a documented legal basis.
-5. **Centralised, data-free operations.** Monitoring, metrics and deployment pipelines can be shared across regions as long as they carry no patient data.
+- **Availability and backups.** Cloud regions offer multiple data centres, automated backups and point-in-time restore. The condition: someone must configure and test them.
+- **Access across sites.** Multi-branch groups, visiting consultants and telemedicine all work from one system without site-to-site VPN projects.
+- **Faster rollout and updates.** A new clinic can be live in days, and updates reach every site at once.
+- **Scalable storage.** Imaging, scanned records and audit logs grow every year; cloud storage grows with them and can tier older data to cheaper archive classes.
+- **Security tooling.** Encryption at rest, key management, identity controls and audit logs are built in. They still have to be switched on and monitored.
+- **Access to AI and analytics.** Managed AI services, data warehouses and FHIR servers are far easier to adopt on a cloud platform.
+- **Less hardware risk.** No server room to cool, no failed disks at 2 a.m., no five-year hardware refresh.
 
-This is the same approach we take to [cloud and AWS architecture](/product-engineering/aws-and-cloud) and [DevOps in healthcare](/healthcare/devops-in-healthcare) generally: keep the data where it must be, and move code and metrics freely.
+> **Key takeaway:** The cloud removes hardware problems, not responsibility. Configuration, access control and data location remain the hospital's job.
 
-> **Watch out:** Logs are data. Application logs that capture patient names, phone numbers or diagnoses and ship them to a monitoring service abroad can breach UAE rules and complicate DPDP compliance. Scrub logs at source.
+## Cloud computing in healthcare: examples and use cases
 
-## Worked example: a Kerala hospital group with a Dubai clinic
+| Use case | What runs in the cloud | Watch for |
+|---|---|---|
+| Hospital management system / EHR | The full HIS as SaaS or self-hosted | Internet dependency at wards; offline fallback |
+| Imaging (PACS/VNA) | Image archive, viewer, sharing with referrers | Upload bandwidth and storage growth |
+| Telemedicine and patient apps | Video, booking, portals | Consent, identity, data location |
+| Analytics and dashboards | Data warehouse fed by the HMS | De-identification, access control |
+| AI and LLM features | Transcription, summarisation, chatbots | Where inference runs; residency rules |
+| Backup and disaster recovery | Copies of on-premise systems | Restore testing, encryption |
+| Integration engine | HL7/FHIR interfaces between systems | Monitoring and retry logic |
+| Research and genomics | Large datasets and compute | Consent scope and governance |
 
-Consider a hospital group with three hospitals in Kerala and one outpatient clinic in Dubai serving the Malayali community there. Management wants one HMS, one dashboard and one AI documentation tool across all four sites. How should residency shape the design?
+For patient-facing builds, see [patient portal development](/blogs/patient-portal-development); for AI, the residency question below is the one most hospitals miss.
 
-- **Patient records:** Kerala hospitals run on a deployment in an Indian cloud region. The Dubai clinic runs on a separate deployment of the same software in a UAE region, configured for DHA and NABIDH requirements. There is no shared patient database.
-- **Patients who move between countries:** when a Dubai patient is referred to a Kerala hospital for surgery, records are shared with the patient's consent as part of treatment, through a documented transfer rather than a database link. Treatment of a patient abroad is the kind of case the UAE exceptions contemplate, but the legal basis and conditions should be confirmed with counsel before go-live.
-- **Group dashboard:** each deployment publishes aggregated, non-identifiable metrics (OPD volumes, revenue, wait times) to a group reporting store. Management sees one dashboard without patient-level data crossing borders.
-- **AI documentation:** Indian sites use a model endpoint hosted in India. The Dubai clinic uses an endpoint hosted in the UAE, or the feature stays off until one is available.
-- **Support:** the vendor's engineering team in Kochi works on code and on Indian production systems under contract. Production access for the Dubai deployment is limited to in-country staff or a tightly controlled, approved process.
+## Types of healthcare cloud solutions
 
-The result costs slightly more to run than a single global deployment, but it gives clean answers to every regulator, auditor and patient question in both countries. It also mirrors the [multi-specialty, multi-site setups](/blogs/multi-specialty-hospital-management-software) many Indian groups are already moving towards.
+"Healthcare cloud solutions" covers four quite different things:
 
-## Questions to ask your HMS or cloud vendor
+1. **Hyperscale cloud platforms** (AWS, Microsoft Azure, Google Cloud, Oracle). Raw infrastructure and managed services; you or your partner build on top.
+2. **Healthcare-specific cloud offerings** from those providers or specialists, adding FHIR APIs, health data services or compliance templates.
+3. **SaaS healthcare applications**, where the vendor runs the cloud for you. You choose the vendor, and the vendor chooses the region.
+4. **Managed cloud and DevOps partners**, who design, run and monitor the environment for a hospital or health-tech company.
 
-1. In which country and region is our production data stored? Backups? Disaster recovery?
-2. Which sub-processors handle our data, and where are they located?
-3. Do any features, especially AI, send data outside the country? Can they be disabled?
-4. Who can access production data, from where, and how is that access logged?
-5. Are logs and monitoring data scrubbed of patient identifiers?
-6. For India: are you MeitY-empanelled, or hosted on an empanelled provider? For the UAE: how do you meet the Health Data Law and DoH or DHA requirements?
-7. What happens to our data, including backups, when the contract ends?
+Whichever route you take, ask the same question first: in which country and region will production data, backups and logs live?
 
-## Common mistakes
+## Security, compliance and data residency by region
 
-- **Assuming "cloud" means "abroad".** Major cloud providers have Indian and UAE regions. Residency is a configuration choice.
-- **Forgetting the tail.** The main database is in-country, but backups, logs, email, analytics and AI calls go elsewhere.
-- **Treating de-identification as a checkbox.** Removing names is not de-identification if dates, locations and rare diagnoses remain.
-- **No data map.** You cannot answer a regulator or a patient if you do not know where data flows. Draw it once and keep it updated.
+Every major cloud runs on a **shared responsibility model**: the provider secures the physical data centre and core platform; the customer secures accounts, configuration, access, data and applications. Most healthcare cloud breaches come from the customer side: public storage buckets, shared admin logins, missing logging.
+
+### United States: HIPAA
+
+Under HHS guidance, a covered entity can use a cloud provider for electronic protected health information only with a HIPAA business associate agreement (BAA) in place, and a provider that stores only encrypted data, without the key, is still a business associate ([HHS on HIPAA and cloud computing](https://www.hhs.gov/hipaa/for-professionals/special-topics/cloud-computing)). A service level agreement does not replace the BAA. Our [HIPAA compliant app development](/blogs/hipaa-compliant-app-development) checklist covers the application side.
+
+### United Kingdom: NHS guidance and UK GDPR
+
+NHS and DHSC guidance published in 2018 allows health and care organisations to use public cloud, including hosting outside the UK in permitted cases, provided they assess and mitigate the risks themselves. Organisations also complete the Data Security and Protection Toolkit and follow UK GDPR for international transfers.
+
+### UAE: localisation by default
+
+Federal Law No. 2 of 2019 (the Health Data Law) provides in Article 13 that health data relating to health services provided in the UAE may not be stored, processed or transferred outside the country, except in cases set by the health authorities. Ministerial Resolution No. 51 of 2021 lists those exceptions, several with conditions such as encryption and keeping a copy in the UAE ([Baker McKenzie summary](https://insightplus.bakermckenzie.com/bm/data-technology/united-arab-emirates-health-data-law-permitted-transfers-of-health-data)). Abu Dhabi's Department of Health applies strict localisation to licensed entities. In practice, UAE health workloads need a UAE cloud region.
+
+### India: permitted by default, with layers
+
+The DPDP Act 2023 allows transfers abroad unless the government restricts a destination. The DPDP Rules were notified on 13 November 2025, with most obligations phasing in over 18 months, to around May 2027 ([AZB & Partners](https://www.azbpartners.com/bank/update-indias-digital-personal-data-protection-framework-comes-into-effect/)). On top sit CERT-In directions (incident reporting within 6 hours, 180 days of logs), MeitY empanelment for government workloads, ABDM consent rules, and insurer or government contracts that often require hosting in India. See our [DPDP Act checklist for hospitals](/blogs/hospital-data-security-dpdp-act).
+
+| Decision | US | UK | UAE | India |
+|---|---|---|---|---|
+| Production hosting | Any region with a BAA | Risk-assessed; UK region simplest | UAE region required by default | Indian region recommended |
+| AI inference on patient data | BAA-covered service | DPIA and transfer basis | In-country unless an exception applies | Allowed with DPDP compliance; check contracts |
+| Offshore support access | Under BAA and controls | Transfer safeguards | Treated as a transfer; restrict | Processor contracts and controls |
+
+> **Watch out:** Logs are data. Application logs carrying patient names or diagnoses, shipped to a monitoring tool in another country, can break UAE rules and complicate everywhere else. Scrub logs at source.
+
+## Is cloud hosting less expensive than on-premise for hospitals?
+
+Often, but not always. Cloud is usually cheaper for small and mid-size hospitals once you count everything an on-premise setup really needs: servers, storage, UPS, cooling, backup hardware, licences, annual maintenance and the IT staff time to run it, replaced every five years or so. It can be more expensive for very large, steady workloads, or when nobody manages the bill.
+
+A worked, indicative example for a 100-bed hospital running its HMS on a cloud platform:
+
+| Item | Indicative monthly cost |
+|---|---|
+| Application and database servers (production) | USD 300 to 900 |
+| Backups, second-zone recovery | USD 80 to 250 |
+| Imaging storage, 10 TB in standard object storage | Around USD 230 at about USD 0.023 per GB-month (less in archive tiers) |
+| Monitoring, logging, security tools | USD 50 to 200 |
+| Total | About USD 660 to 1,580 (roughly ₹58,000 to ₹1.4 lakh; AED 2,400 to 5,800) |
+
+Add the people: someone must patch, monitor and review costs, whether in-house or a managed partner. Prices vary by region and provider; UAE and India regions are often priced slightly differently from US regions. The common cost mistakes are oversized servers left running, no storage lifecycle rules, and data transfer charges nobody modelled.
+
+> **Tip:** Set budgets and alerts on day one, and review the cloud bill monthly for the first six months. Most savings come from right-sizing in that window.
+
+## How to migrate hospital systems to the cloud
+
+1. **Map data and flows.** List every system, what patient data it holds, and where data moves: interfaces, backups, reports, AI tools.
+2. **Decide residency per country** before choosing a provider or SaaS vendor.
+3. **Choose the model:** move to a SaaS product, rehost your existing system, or modernise it. See our [legacy application modernization guide](/blogs/legacy-application-modernization-guide).
+4. **Design security first:** single sign-on, role-based access, encryption, private networking to lab and PACS devices, and logging.
+5. **Plan connectivity:** dual internet links at each site, and an offline or downtime procedure for wards and pharmacy.
+6. **Migrate in waves:** non-clinical workloads and backups first, then the main system on a low-volume weekend with a tested rollback.
+7. **Run and review:** monitor uptime, restore backups quarterly, and right-size costs.
+
+For hospitals operating in more than one country, the pattern that works is one codebase with separate in-country deployments, regional AI endpoints, de-identified data for development, and logged, time-limited support access. Monitoring and deployment pipelines can be shared as long as they carry no patient data. The governance side for AI in the Gulf is covered in our [AI in healthcare UAE](/blogs/uae-healthcare-ai-and-genomics-policy) guide.
+
+## How Algon builds healthcare cloud solutions
+
+Algon designs, builds and runs cloud environments for hospital systems and health-tech products on AWS and other major clouds. We start by mapping your systems and data flows and agreeing a named owner for each piece: hosting, backups, access, monitoring and cost reviews. Residency is decided per country before anything is built, so an Indian hospital runs in an Indian region and a UAE clinic in a UAE region, from the same codebase.
+
+Work runs in short cycles: the environment, then a pilot workload, then the main system with a tested rollback. We reuse proven infrastructure templates, pipelines and monitoring from earlier healthcare builds, and the cloud accounts, code and keys are created in the client's name. Our team in Kochi, India overlaps with UAE and US working hours for go-lives and support.
+
+The [hospital operating system we built for a specialty hospital](/work/hospital-os-billing-admin-analytics) shows the kind of system we host and support. See [AWS and cloud services](/product-engineering/aws-and-cloud) and [DevOps in healthcare](/healthcare/devops-in-healthcare) for how we work.
 
 ## Conclusion
 
-The UAE and India sit at opposite ends on health data residency. The UAE requires health data to stay in-country unless a listed exception under Resolution 51 of 2021 applies. India permits transfers by default under the DPDP Act, with obligations phasing in towards May 2027 and sectoral, government and contractual requirements that often push data back into India anyway.
-
-The safe design for both is the same: in-country hosting by default, regional AI endpoints, de-identified engineering data, logged and limited support access, and a data map. If you are planning a cloud HMS or AI rollout across India and the Gulf, [talk to us](/contact) about building residency in from day one.`,
+Cloud computing in healthcare is now the default for new hospital systems, patient apps and analytics, and the benefits in uptime, backups and multi-site access are real. The work is in the details: a BAA in the US, risk assessment in the UK, in-country hosting in the UAE, and DPDP, CERT-In and contractual layers in India. Map your data, decide residency first, configure security deliberately, and manage the bill from the first month.`,
     faq: [
-      {
-        q: "Can UAE health data be stored outside the UAE?",
-        a: "Generally no. Federal Law No. 2 of 2019 restricts storing, processing or transferring health data relating to healthcare services in the UAE outside the country, except in cases permitted by the health authorities, which are listed in Ministerial Resolution No. 51 of 2021 and often carry conditions.",
-      },
-      {
-        q: "Does India require health data to be stored in India?",
-        a: "The DPDP Act 2023 allows transfers abroad unless the government restricts a destination, so there is no general localisation rule for private hospitals. However, sectoral rules, government project requirements, CERT-In directions and contracts can require data to stay in India.",
-      },
-      {
-        q: "What is MeitY cloud empanelment?",
-        a: "It is the process by which cloud service providers are approved for Indian government workloads after audits by the STQC directorate. Empanelment requires services and data to be hosted in India. Private hospitals are not required to use empanelled providers, but it simplifies government and procurement requirements.",
-      },
-      {
-        q: "When do the DPDP cross-border rules come into force?",
-        a: "The DPDP Rules were notified on 13 November 2025. Most obligations, including the cross-border framework and breach notification, phase in over 18 months, to around May 2027.",
-      },
-      {
-        q: "Can hospitals use AI tools hosted abroad?",
-        a: "In India, possibly, with DPDP-compliant processor contracts, notices and attention to sectoral or contractual restrictions. In the UAE, sending identifiable health data to a model hosted abroad is a cross-border transfer that generally needs to fit a permitted exception.",
-      },
-      {
-        q: "Can offshore teams support a UAE hospital system?",
-        a: "Access to identifiable UAE health data from abroad is treated as a transfer, so it should be avoided or tightly restricted. Common approaches are de-identified data for development, in-country support staff for production access, and logged, time-limited access within a documented legal basis.",
-      },
+      { q: "What is cloud computing in healthcare?", a: "It is the use of remotely hosted, on-demand computing, storage and software to run healthcare applications and store health data, such as a cloud hospital management system, EHR, imaging archive, telemedicine platform or analytics, instead of servers owned and run by the hospital." },
+      { q: "What are the benefits of cloud computing in healthcare?", a: "Better availability and off-site backups, access across sites, faster rollouts, storage that scales with imaging and records, built-in security tooling, and easier access to analytics and AI. Each depends on correct configuration; the cloud provider does not configure your security for you." },
+      { q: "Is cloud hosting less expensive than on-premise for hospitals?", a: "For most small and mid-size hospitals, yes, once servers, backup hardware, power, cooling, maintenance and IT staff time are counted. For very large, steady workloads, or when nobody manages the cloud bill, on-premise can be cheaper." },
+      { q: "Is cloud computing HIPAA compliant?", a: "A cloud service can be used for protected health information under HIPAA if the provider signs a business associate agreement and the customer configures the required safeguards. HHS guidance says a provider storing only encrypted data is still a business associate." },
+      { q: "Can UAE health data be stored in the cloud?", a: "Yes, in a cloud region inside the UAE. Federal Law No. 2 of 2019 restricts storing or processing health data outside the country except in cases listed in Ministerial Resolution No. 51 of 2021, which often carry conditions." },
+      { q: "Does India require health data to be stored in India?", a: "The DPDP Act 2023 allows transfers abroad unless the government restricts a destination, so there is no general localisation rule for private hospitals. Sector rules, government projects, CERT-In directions and contracts often require data to stay in India anyway." },
     ],
-    cta: {
-      title: "Design your cloud HMS for India and the UAE",
-      text: "We build hospital systems with in-country hosting, regional AI endpoints and logged support access for both markets.",
-      href: "/product-engineering/aws-and-cloud",
-    },
+    cta: {"title":"Planning a healthcare cloud move?","text":"We map your data, decide residency per country, and build and run the cloud setup for your hospital system or health product.","href":"/product-engineering/aws-and-cloud"},
   },
   {
     slug: "medical-device-cybersecurity-iomt-hospitals",
     title: "Medical Device Cybersecurity for Hospitals: Securing IoMT in 2026",
     metaTitle: "Medical Device Cybersecurity for Hospitals (IoMT 2026)",
-    description:
-      "Medical device cybersecurity for hospitals: the Contec monitor case, FDA 524B and SBOMs, IEC 81001-5-1, MDS2 and a practical IoMT security plan.",
-    excerpt:
-      "Patient monitors, infusion pumps and PACS workstations are now the softest targets on hospital networks. What changed in regulation, what to demand from vendors, and how to secure devices you cannot patch.",
+    description: "Medical device cybersecurity for hospitals: the Contec monitor case, FDA 524B and SBOMs, IEC 81001-5-1, MDS2 and a practical IoMT security plan.",
+    excerpt: "Patient monitors, infusion pumps and PACS workstations are now the softest targets on hospital networks. What changed in regulation, what to demand from vendors, and how to secure devices you cannot patch.",
     category: "Healthcare IT",
-    tags: ["IoMT", "Medical Devices", "Cybersecurity", "SBOM"],
-    keywords: [
-      "medical device cybersecurity",
-      "iomt security hospitals",
-      "connected medical device security",
-      "fda 524b cyber device",
-      "medical device sbom",
-      "iec 81001-5-1",
-      "mds2 form",
-      "securing legacy medical devices",
-    ],
+    tags: ["IoMT","Medical Devices","Cybersecurity","SBOM"],
+    keywords: ["medical device cybersecurity","iomt security hospitals","connected medical device security","fda 524b cyber device","medical device sbom","iec 81001-5-1","mds2 form","securing legacy medical devices"],
     date: "2026-11-06",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=1600&q=80",
@@ -1724,36 +1445,14 @@ Medical device cybersecurity is now a core hospital risk. Too many devices run u
 
 Hospitals cannot patch their way out. They can inventory, segment, allow-list, control vendor access, monitor and buy better. Start with imaging and lab, write security into procurement, and make biomedical engineering and IT one team. If you want help securing device integrations around your hospital system, [contact us](/contact).`,
     faq: [
-      {
-        q: "What is IoMT security?",
-        a: "IoMT security is the protection of networked medical devices, such as patient monitors, infusion pumps, imaging equipment and lab analysers, from cyber threats. It combines device inventory, network segmentation, controlled vendor access, monitoring and secure procurement.",
-      },
-      {
-        q: "What was the Contec CMS8000 issue?",
-        a: "In January 2025, the FDA and CISA warned that Contec CMS8000 patient monitors made remote access requests to a hard-coded IP address and transmitted patient data in plain text to a hard-coded public IP address. The FDA advised disconnecting affected devices from networks where possible.",
-      },
-      {
-        q: "What is a medical device SBOM?",
-        a: "A software bill of materials lists the software components in a device, including third-party and open-source components. Under FDA Section 524B, manufacturers of cyber devices must provide one in premarket submissions, which helps hospitals check devices against newly disclosed vulnerabilities.",
-      },
-      {
-        q: "What is the MDS2 form?",
-        a: "The Manufacturer Disclosure Statement for Medical Device Security is a standard form in which manufacturers describe a device's security capabilities, such as authentication, encryption, logging and patching. It is useful in procurement but should be verified against the deployed device.",
-      },
-      {
-        q: "How do you secure medical devices that cannot be patched?",
-        a: "Place them on segmented networks, allow only the specific connections they need, block outbound internet access, route vendor remote access through a controlled MFA path, monitor their traffic and plan replacement for the highest-risk devices.",
-      },
-      {
-        q: "What is IEC 81001-5-1?",
-        a: "IEC 81001-5-1 is an international standard that defines security activities across the lifecycle of health software, including secure development, maintenance and vulnerability handling. Hospitals can ask vendors for evidence of conformance during procurement.",
-      },
+      { q: "What is IoMT security?", a: "IoMT security is the protection of networked medical devices, such as patient monitors, infusion pumps, imaging equipment and lab analysers, from cyber threats. It combines device inventory, network segmentation, controlled vendor access, monitoring and secure procurement." },
+      { q: "What was the Contec CMS8000 issue?", a: "In January 2025, the FDA and CISA warned that Contec CMS8000 patient monitors made remote access requests to a hard-coded IP address and transmitted patient data in plain text to a hard-coded public IP address. The FDA advised disconnecting affected devices from networks where possible." },
+      { q: "What is a medical device SBOM?", a: "A software bill of materials lists the software components in a device, including third-party and open-source components. Under FDA Section 524B, manufacturers of cyber devices must provide one in premarket submissions, which helps hospitals check devices against newly disclosed vulnerabilities." },
+      { q: "What is the MDS2 form?", a: "The Manufacturer Disclosure Statement for Medical Device Security is a standard form in which manufacturers describe a device's security capabilities, such as authentication, encryption, logging and patching. It is useful in procurement but should be verified against the deployed device." },
+      { q: "How do you secure medical devices that cannot be patched?", a: "Place them on segmented networks, allow only the specific connections they need, block outbound internet access, route vendor remote access through a controlled MFA path, monitor their traffic and plan replacement for the highest-risk devices." },
+      { q: "What is IEC 81001-5-1?", a: "IEC 81001-5-1 is an international standard that defines security activities across the lifecycle of health software, including secure development, maintenance and vulnerability handling. Hospitals can ask vendors for evidence of conformance during procurement." },
     ],
-    cta: {
-      title: "Secure device integrations around your hospital system",
-      text: "We build integration layers that keep medical devices segmented, logged and away from your core hospital database.",
-      href: "/healthcare/healthcare-integration",
-    },
+    cta: {"title":"Secure device integrations around your hospital system","text":"We build integration layers that keep medical devices segmented, logged and away from your core hospital database.","href":"/healthcare/healthcare-integration"},
   },
 ]
 export default posts

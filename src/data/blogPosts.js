@@ -5,7 +5,9 @@
 //   { slug, title, metaTitle, description, excerpt, category, tags: [],
 //     keywords: [], date: "YYYY-MM-DD", author: "healthcare" | "ai" | "engineering",
 //     image, imageAlt, content: `markdown`, faq: [{ q, a }], cta: { title, text, href },
-//     featured? }
+//     featured?, updated?: "YYYY-MM-DD" }
+// `updated` marks a substantial rewrite: it becomes the sitemap's lastmod and the
+// structured data's dateModified (so Google re-crawls), and shows on the page.
 // The URL is /blogs/<slug>; the sitemap, metadata and structured data are all
 // generated from these fields. Markdown subset: see src/lib/blogMarkdown.js.
 //
@@ -57,6 +59,7 @@ function normalize(post) {
     words,
     readTime: `${Math.max(1, Math.round(words / 220))} min read`,
     dateLabel: dateLabel(post.date),
+    ...(post.updated ? { updatedLabel: dateLabel(post.updated) } : {}),
   }
 }
 
@@ -92,6 +95,8 @@ export function toSummary(p) {
     tags: p.tags,
     date: p.date,
     dateLabel: p.dateLabel,
+    updated: p.updated,
+    updatedLabel: p.updatedLabel,
     readTime: p.readTime,
     image: p.image,
     imageAlt: p.imageAlt || p.title,

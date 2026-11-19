@@ -4,22 +4,11 @@ const posts = [
     slug: "opd-management-system",
     title: "OPD Management System: How to Cut OPD Waiting Time Step by Step",
     metaTitle: "OPD Management System: Cut OPD Waiting Time",
-    description:
-      "How an OPD management system cuts waiting time: token flow, consultation screens, orders and billing in one flow, with a checklist for Indian hospitals.",
-    excerpt:
-      "Where OPD time is really lost, and how a well-designed OPD management system fixes tokens, consultations, orders and billing in one connected flow.",
+    description: "How an OPD management system cuts waiting time: token flow, consultation screens, orders and billing in one flow, with a checklist for Indian hospitals.",
+    excerpt: "Where OPD time is really lost, and how a well-designed OPD management system fixes tokens, consultations, orders and billing in one connected flow.",
     category: "Hospital Management",
-    tags: ["OPD", "HMS", "Patient Flow", "Waiting Time"],
-    keywords: [
-      "opd management system",
-      "opd management software",
-      "how to reduce opd waiting time",
-      "outpatient management system",
-      "opd software for hospitals",
-      "opd token system",
-      "opd billing software",
-      "e-prescription software india",
-    ],
+    tags: ["OPD","HMS","Patient Flow","Waiting Time"],
+    keywords: ["opd management system","opd management software","how to reduce opd waiting time","outpatient management system","opd software for hospitals","opd token system","opd billing software","e-prescription software india"],
     date: "2026-10-31",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1600&q=80",
@@ -174,57 +163,24 @@ A custom OPD module costs more upfront but fits the way your doctors work. At Al
 
 An OPD management system earns its place by shortening the gaps between steps: registration to token, token to consultation, order to result, and result back to the doctor. Map your real patient flow first, give every step an owner, measure waiting time automatically, and then pick or build software that fits that flow. The consultation screen matters, but the corridor is where your patients spend their morning.`,
     faq: [
-      {
-        q: "What is an OPD management system?",
-        a: "It is software that runs the outpatient department end to end: appointments, registration, tokens, vitals, consultation notes, orders, prescriptions, billing and follow-up, with each step handing the patient to the next.",
-      },
-      {
-        q: "How can a hospital reduce OPD waiting time?",
-        a: "Separate new registrations from check-ins, issue doctor-wise tokens, merge appointments and walk-ins by a clear rule, add a review lane for patients returning with results, and remove repeat trips to billing by linking orders to payment.",
-      },
-      {
-        q: "What is the token system in OPD?",
-        a: "A token is the patient's place in a specific doctor's queue. In a good system it moves through states such as waiting, vitals done, with doctor, sent for tests and back for review, and is shown on display screens and the patient's phone.",
-      },
-      {
-        q: "Is OPD waiting time a NABH quality indicator?",
-        a: "Waiting time for outpatient consultation has long been part of the quality indicators NABH-accredited hospitals monitor. Check the indicator list in the current NABH edition your hospital is assessed against. An OPD system that timestamps each step makes this measurement automatic.",
-      },
-      {
-        q: "Can an OPD system work with ABHA and ABDM?",
-        a: "Yes, if it is integrated with ABDM. Patients can share their ABHA details by QR scan at registration, and records can be linked to their ABHA for consented sharing.",
-      },
-      {
-        q: "Should a small hospital buy OPD software or build it?",
-        a: "A small general OPD can often start with off-the-shelf software. Hospitals with specialty-specific flows or plans to connect OPD tightly with IPD, pharmacy and billing usually benefit from a system shaped around their own workflow.",
-      },
+      { q: "What is an OPD management system?", a: "It is software that runs the outpatient department end to end: appointments, registration, tokens, vitals, consultation notes, orders, prescriptions, billing and follow-up, with each step handing the patient to the next." },
+      { q: "How can a hospital reduce OPD waiting time?", a: "Separate new registrations from check-ins, issue doctor-wise tokens, merge appointments and walk-ins by a clear rule, add a review lane for patients returning with results, and remove repeat trips to billing by linking orders to payment." },
+      { q: "What is the token system in OPD?", a: "A token is the patient's place in a specific doctor's queue. In a good system it moves through states such as waiting, vitals done, with doctor, sent for tests and back for review, and is shown on display screens and the patient's phone." },
+      { q: "Is OPD waiting time a NABH quality indicator?", a: "Waiting time for outpatient consultation has long been part of the quality indicators NABH-accredited hospitals monitor. Check the indicator list in the current NABH edition your hospital is assessed against. An OPD system that timestamps each step makes this measurement automatic." },
+      { q: "Can an OPD system work with ABHA and ABDM?", a: "Yes, if it is integrated with ABDM. Patients can share their ABHA details by QR scan at registration, and records can be linked to their ABHA for consented sharing." },
+      { q: "Should a small hospital buy OPD software or build it?", a: "A small general OPD can often start with off-the-shelf software. Hospitals with specialty-specific flows or plans to connect OPD tightly with IPD, pharmacy and billing usually benefit from a system shaped around their own workflow." },
     ],
-    cta: {
-      title: "Find where your OPD loses time",
-      text: "We map your outpatient flow with your team, name the owner of each step and show where a connected OPD system would shorten the wait.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Find where your OPD loses time","text":"We map your outpatient flow with your team, name the owner of each step and show where a connected OPD system would shorten the wait.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "ipd-and-bed-management-software",
     title: "Bed Management System for Hospitals: A Practical IPD Software Guide",
     metaTitle: "Bed Management System for Hospitals: IPD Guide",
-    description:
-      "A practical guide to a hospital bed management system and IPD software: admissions, live bed status, transfers, housekeeping turnaround and occupancy reports.",
-    excerpt:
-      "How IPD and bed management software keeps admissions, transfers, housekeeping and billing in step, so beds are never empty while patients wait.",
+    description: "A practical guide to a hospital bed management system and IPD software: admissions, live bed status, transfers, housekeeping turnaround and occupancy reports.",
+    excerpt: "How IPD and bed management software keeps admissions, transfers, housekeeping and billing in step, so beds are never empty while patients wait.",
     category: "Hospital Management",
-    tags: ["IPD", "Bed Management", "HMS", "Admissions"],
-    keywords: [
-      "bed management system hospital",
-      "ipd management software",
-      "hospital bed management software",
-      "inpatient management system",
-      "ipd software india",
-      "bed occupancy tracking",
-      "hospital admission discharge transfer system",
-      "ward management software",
-    ],
+    tags: ["IPD","Bed Management","HMS","Admissions"],
+    keywords: ["bed management system hospital","ipd management software","hospital bed management software","inpatient management system","ipd software india","bed occupancy tracking","hospital admission discharge transfer system","ward management software"],
     date: "2026-10-24",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=1600&q=80",
@@ -364,57 +320,24 @@ That is why we build IPD and bed management as part of a wider [hospital managem
 
 A hospital bed management system pays for itself when it turns invisible beds into visible ones. Track a clear set of bed states, make every hand-off a status change, measure turnaround and discharge-to-exit time, and connect IPD with nursing, billing and discharge. The result is shorter waits in casualty, fewer billing errors on transfers, and an occupancy number you can trust.`,
     faq: [
-      {
-        q: "What is a bed management system in a hospital?",
-        a: "It is software that tracks the live status of every bed (available, reserved, occupied, discharge ordered, vacated, cleaning, blocked) so admissions, wards and housekeeping work from the same picture.",
-      },
-      {
-        q: "What is the difference between IPD software and bed management?",
-        a: "Bed management is one part of IPD software. IPD software covers the whole inpatient stay: admission, ward rounds, nursing, transfers, orders, billing and discharge, with bed status as the foundation.",
-      },
-      {
-        q: "How is bed occupancy rate calculated?",
-        a: "Divide occupied bed-days in a period by available bed-days in the same period and multiply by 100. For example, 2,700 occupied bed-days out of 3,000 available is 90 percent occupancy.",
-      },
-      {
-        q: "What is bed turnaround time?",
-        a: "It is the time between a patient vacating a bed and the bed being clean and available for the next patient. Timestamped bed states in the software make it measurable.",
-      },
-      {
-        q: "How does IPD software handle ICU transfers in billing?",
-        a: "Each transfer records the time and the new bed, and the system switches room tariff, nursing charges and visit fees from that moment based on your tariff rules, so the running bill stays accurate.",
-      },
-      {
-        q: "Can housekeeping update bed status from a phone?",
-        a: "Yes, in a well-designed system. Housekeeping receives a prioritised task list and marks cleaning started and bed ready from a mobile screen, which updates the bed board instantly.",
-      },
+      { q: "What is a bed management system in a hospital?", a: "It is software that tracks the live status of every bed (available, reserved, occupied, discharge ordered, vacated, cleaning, blocked) so admissions, wards and housekeeping work from the same picture." },
+      { q: "What is the difference between IPD software and bed management?", a: "Bed management is one part of IPD software. IPD software covers the whole inpatient stay: admission, ward rounds, nursing, transfers, orders, billing and discharge, with bed status as the foundation." },
+      { q: "How is bed occupancy rate calculated?", a: "Divide occupied bed-days in a period by available bed-days in the same period and multiply by 100. For example, 2,700 occupied bed-days out of 3,000 available is 90 percent occupancy." },
+      { q: "What is bed turnaround time?", a: "It is the time between a patient vacating a bed and the bed being clean and available for the next patient. Timestamped bed states in the software make it measurable." },
+      { q: "How does IPD software handle ICU transfers in billing?", a: "Each transfer records the time and the new bed, and the system switches room tariff, nursing charges and visit fees from that moment based on your tariff rules, so the running bill stays accurate." },
+      { q: "Can housekeeping update bed status from a phone?", a: "Yes, in a well-designed system. Housekeeping receives a prioritised task list and marks cleaning started and bed ready from a mobile screen, which updates the bed board instantly." },
     ],
-    cta: {
-      title: "See where your beds are waiting",
-      text: "We walk your admission-to-discharge path with your team and show how a connected IPD and bed management system would free capacity.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"See where your beds are waiting","text":"We walk your admission-to-discharge path with your team and show how a connected IPD and bed management system would free capacity.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "hospital-billing-software-india",
     title: "Hospital Billing Software in India: Charge Capture, GST and Insurance",
     metaTitle: "Hospital Billing Software in India: A Practical Guide",
-    description:
-      "Hospital billing software explained for Indian hospitals: charge capture at source, packages, GST on healthcare vs taxable items, deposits and TPA billing.",
-    excerpt:
-      "What good hospital billing software does in India: captures charges where they happen, handles packages, deposits, GST and insurance, and closes the final bill fast.",
+    description: "Hospital billing software explained for Indian hospitals: charge capture at source, packages, GST on healthcare vs taxable items, deposits and TPA billing.",
+    excerpt: "What good hospital billing software does in India: captures charges where they happen, handles packages, deposits, GST and insurance, and closes the final bill fast.",
     category: "Hospital Management",
-    tags: ["Billing", "GST", "Insurance", "HMS"],
-    keywords: [
-      "hospital billing software",
-      "hospital billing software india",
-      "hospital billing system",
-      "ipd billing software",
-      "gst on hospital services",
-      "hospital package billing",
-      "tpa billing software",
-      "medical billing software india",
-    ],
+    tags: ["Billing","GST","Insurance","HMS"],
+    keywords: ["hospital billing software","hospital billing software india","hospital billing system","ipd billing software","gst on hospital services","hospital package billing","tpa billing software","medical billing software india"],
     date: "2026-10-17",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1600&q=80",
@@ -562,57 +485,24 @@ At Algon we build billing as part of a connected [hospital management system](/h
 
 Good hospital billing software in India captures charges where care happens, handles multiple tariffs and packages, applies GST through reviewed rules, manages deposits and insurance limits live, and closes the final bill quickly. Start by finding where your revenue leaks today, fix charge capture at source, and choose software that makes the running bill trustworthy at every point in the stay.`,
     faq: [
-      {
-        q: "Is GST applicable on hospital bills in India?",
-        a: "Healthcare services by clinical establishments are exempt from GST. Exceptions include non-ICU room rent above ₹5,000 per day (5 percent without input tax credit), cosmetic procedures and retail pharmacy sales. Confirm your treatment with your CA.",
-      },
-      {
-        q: "Are medicines given to inpatients taxed under GST?",
-        a: "Medicines and consumables supplied to an inpatient as part of treatment are generally treated as part of the exempt healthcare service. Over-the-counter sales to outpatients are taxable at the product's applicable rate.",
-      },
-      {
-        q: "What is charge capture at source in hospital billing?",
-        a: "It means each department creates the charge when it delivers the service: the lab when a test is ordered, the pharmacy when medicine is issued, the ward when a doctor visits. The billing team reviews instead of hunting for charges.",
-      },
-      {
-        q: "How does hospital billing software handle packages?",
-        a: "Packages are stored with defined inclusions and exclusions. The system tracks services against the package during the stay and flags anything outside it, such as extra days or implants, so it can be billed and explained to the family.",
-      },
-      {
-        q: "Can hospital billing software manage TPA and insurance claims?",
-        a: "Yes. A good system handles pre-authorisation, tracks the approved amount against the running bill, separates non-payable items, sends final authorisation requests and tracks claim settlement and deductions.",
-      },
-      {
-        q: "How can a hospital reduce revenue leakage?",
-        a: "Capture charges at source, record transfers and doctor visits in the system as they happen, put package rules in the software, require approval for discounts, and review an unbilled services report every day.",
-      },
+      { q: "Is GST applicable on hospital bills in India?", a: "Healthcare services by clinical establishments are exempt from GST. Exceptions include non-ICU room rent above ₹5,000 per day (5 percent without input tax credit), cosmetic procedures and retail pharmacy sales. Confirm your treatment with your CA." },
+      { q: "Are medicines given to inpatients taxed under GST?", a: "Medicines and consumables supplied to an inpatient as part of treatment are generally treated as part of the exempt healthcare service. Over-the-counter sales to outpatients are taxable at the product's applicable rate." },
+      { q: "What is charge capture at source in hospital billing?", a: "It means each department creates the charge when it delivers the service: the lab when a test is ordered, the pharmacy when medicine is issued, the ward when a doctor visits. The billing team reviews instead of hunting for charges." },
+      { q: "How does hospital billing software handle packages?", a: "Packages are stored with defined inclusions and exclusions. The system tracks services against the package during the stay and flags anything outside it, such as extra days or implants, so it can be billed and explained to the family." },
+      { q: "Can hospital billing software manage TPA and insurance claims?", a: "Yes. A good system handles pre-authorisation, tracks the approved amount against the running bill, separates non-payable items, sends final authorisation requests and tracks claim settlement and deductions." },
+      { q: "How can a hospital reduce revenue leakage?", a: "Capture charges at source, record transfers and doctor visits in the system as they happen, put package rules in the software, require approval for discounts, and review an unbilled services report every day." },
     ],
-    cta: {
-      title: "Find out where your billing leaks",
-      text: "We review how charges move from ward, OT, lab and pharmacy to the final bill, and show where a connected billing system would close the gaps.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Find out where your billing leaks","text":"We review how charges move from ward, OT, lab and pharmacy to the final bill, and show where a connected billing system would close the gaps.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "pharmacy-management-system-for-hospitals",
     title: "Hospital Pharmacy Management System: Batches, Expiry and Schedule H1",
     metaTitle: "Hospital Pharmacy Management System: A Full Guide",
-    description:
-      "How a hospital pharmacy management system handles batch and expiry, Schedule H, H1 and X registers, ward indents and dispensing tied to prescriptions.",
-    excerpt:
-      "What a hospital pharmacy management system must do in India: batch and expiry control, Schedule H1 and X registers, ward indents, returns and stock tied to prescriptions.",
+    description: "How a hospital pharmacy management system handles batch and expiry, Schedule H, H1 and X registers, ward indents and dispensing tied to prescriptions.",
+    excerpt: "What a hospital pharmacy management system must do in India: batch and expiry control, Schedule H1 and X registers, ward indents, returns and stock tied to prescriptions.",
     category: "Hospital Management",
-    tags: ["Pharmacy", "Schedule H1", "Inventory", "HMS"],
-    keywords: [
-      "hospital pharmacy management system",
-      "pharmacy management system for hospitals",
-      "hospital pharmacy software",
-      "schedule h1 register software",
-      "pharmacy batch and expiry tracking",
-      "ward indent system",
-      "ip pharmacy software",
-      "pharmacy software india",
-    ],
+    tags: ["Pharmacy","Schedule H1","Inventory","HMS"],
+    keywords: ["hospital pharmacy management system","pharmacy management system for hospitals","hospital pharmacy software","schedule h1 register software","pharmacy batch and expiry tracking","ward indent system","ip pharmacy software","pharmacy software india"],
     date: "2026-10-10",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=1600&q=80",
@@ -762,57 +652,24 @@ At Algon, we build pharmacy as one part of a connected [hospital management syst
 
 A hospital pharmacy management system should do far more than sell medicines. It should connect prescribing, dispensing, administration and billing; track every batch to its expiry and its patient; generate Schedule H1 and X records from real transactions; and run ward indents and returns without leakage. Get those links right and the pharmacy becomes one of the most reliable parts of the hospital, rather than the place where stock and revenue quietly disappear.`,
     faq: [
-      {
-        q: "What is a hospital pharmacy management system?",
-        a: "It is software that runs a hospital's pharmacy across OP sales, IP ward indents, OT kits and emergency issues, with batch and expiry tracking, scheduled drug records, and links to prescriptions, nursing and billing.",
-      },
-      {
-        q: "What details are recorded in a Schedule H1 register?",
-        a: "The prescriber's name and address, the patient's name, the drug name and the quantity supplied. The register must be maintained for three years and be available for inspection.",
-      },
-      {
-        q: "What is FEFO in pharmacy?",
-        a: "FEFO means first expiry, first out. The system suggests dispensing the batch with the earliest expiry date first, which reduces expired stock write-offs.",
-      },
-      {
-        q: "How do ward indents work in a hospital pharmacy system?",
-        a: "The ward raises an indent against a patient and medication order, the pharmacy issues it and charges the patient, the ward acknowledges receipt, and unused items are returned and credited after verification.",
-      },
-      {
-        q: "Can hospital pharmacy software trace a recalled batch?",
-        a: "Yes, if batch numbers are captured at receipt and at every issue. The system can then list every patient who received a given batch and when.",
-      },
-      {
-        q: "Does NABH require specific pharmacy controls?",
-        a: "NABH standards include medication management requirements such as handling high-alert medicines, look-alike and sound-alike drugs, safe storage and prescription practices. Software that builds these checks in makes compliance easier to demonstrate.",
-      },
+      { q: "What is a hospital pharmacy management system?", a: "It is software that runs a hospital's pharmacy across OP sales, IP ward indents, OT kits and emergency issues, with batch and expiry tracking, scheduled drug records, and links to prescriptions, nursing and billing." },
+      { q: "What details are recorded in a Schedule H1 register?", a: "The prescriber's name and address, the patient's name, the drug name and the quantity supplied. The register must be maintained for three years and be available for inspection." },
+      { q: "What is FEFO in pharmacy?", a: "FEFO means first expiry, first out. The system suggests dispensing the batch with the earliest expiry date first, which reduces expired stock write-offs." },
+      { q: "How do ward indents work in a hospital pharmacy system?", a: "The ward raises an indent against a patient and medication order, the pharmacy issues it and charges the patient, the ward acknowledges receipt, and unused items are returned and credited after verification." },
+      { q: "Can hospital pharmacy software trace a recalled batch?", a: "Yes, if batch numbers are captured at receipt and at every issue. The system can then list every patient who received a given batch and when." },
+      { q: "Does NABH require specific pharmacy controls?", a: "NABH standards include medication management requirements such as handling high-alert medicines, look-alike and sound-alike drugs, safe storage and prescription practices. Software that builds these checks in makes compliance easier to demonstrate." },
     ],
-    cta: {
-      title: "Trace your prescriptions from doctor to bill",
-      text: "We map your pharmacy flows with your team and show how a connected pharmacy module would cut expiry losses and unbilled issues.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Trace your prescriptions from doctor to bill","text":"We map your pharmacy flows with your team and show how a connected pharmacy module would cut expiry losses and unbilled issues.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "laboratory-information-system-for-hospitals",
     title: "Laboratory Information System for Hospitals: Barcodes, Analysers, NABL",
     metaTitle: "Laboratory Information System (LIS) for Hospitals",
-    description:
-      "A laboratory information system for hospitals explained: sample barcoding, analyser interfacing, result validation, TAT tracking and NABL-ready records.",
-    excerpt:
-      "How a hospital LIS works from order to report: barcoded samples, analyser interfaces, validation, turnaround tracking and the records NABL assessors look for.",
+    description: "A laboratory information system for hospitals explained: sample barcoding, analyser interfacing, result validation, TAT tracking and NABL-ready records.",
+    excerpt: "How a hospital LIS works from order to report: barcoded samples, analyser interfaces, validation, turnaround tracking and the records NABL assessors look for.",
     category: "Hospital Management",
-    tags: ["LIS", "Laboratory", "NABL", "Integration"],
-    keywords: [
-      "laboratory information system",
-      "lis software for hospitals",
-      "hospital lab management software",
-      "lab analyser interfacing",
-      "sample barcoding system",
-      "nabl lab software",
-      "pathology lab software india",
-      "lab turnaround time tracking",
-    ],
+    tags: ["LIS","Laboratory","NABL","Integration"],
+    keywords: ["laboratory information system","lis software for hospitals","hospital lab management software","lab analyser interfacing","sample barcoding system","nabl lab software","pathology lab software india","lab turnaround time tracking"],
     date: "2026-10-03",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1530497610245-94d3c16cda28?w=1600&q=80",
@@ -964,57 +821,24 @@ At Algon we build the lab module as part of a connected [hospital management sys
 
 A laboratory information system earns its value in two places: barcoding that ties every tube to the right patient, and analyser interfacing that removes manual transcription. Add a clear validation chain, segment-wise turnaround tracking and connections to billing and the doctor's screen, and the lab becomes faster and safer. NABL accreditation still depends on your quality system, but a good LIS makes the evidence part of everyday work.`,
     faq: [
-      {
-        q: "What is a laboratory information system (LIS)?",
-        a: "An LIS is software that manages lab tests from order to report: sample collection and barcoding, analyser interfacing, result validation, reporting, billing and delivery of results to doctors and patients.",
-      },
-      {
-        q: "What is analyser interfacing in an LIS?",
-        a: "It is a direct connection between lab machines and the LIS, usually using ASTM or HL7 v2. In a bidirectional setup the analyser reads the sample barcode, gets the test list from the LIS and sends results back automatically.",
-      },
-      {
-        q: "Is LIS software required for NABL accreditation?",
-        a: "NABL accredits labs against ISO 15189 and does not mandate specific software. A good LIS makes traceability, QC records, validation and critical value communication easier to demonstrate.",
-      },
-      {
-        q: "How do you measure lab turnaround time?",
-        a: "Split it into pre-analytical (order to receipt), analytical (receipt to result) and post-analytical (result to release). Track each segment by priority and department to find where delays occur.",
-      },
-      {
-        q: "What are critical values in a lab system?",
-        a: "Results outside safe limits that need immediate action. The LIS flags them and alerts the ordering doctor or ward, and the communication is documented.",
-      },
-      {
-        q: "Can an existing lab system be connected to a new HMS?",
-        a: "Often yes. If the current LIS works well inside the lab, it can usually be integrated with the hospital system for orders, results and billing instead of being replaced.",
-      },
+      { q: "What is a laboratory information system (LIS)?", a: "An LIS is software that manages lab tests from order to report: sample collection and barcoding, analyser interfacing, result validation, reporting, billing and delivery of results to doctors and patients." },
+      { q: "What is analyser interfacing in an LIS?", a: "It is a direct connection between lab machines and the LIS, usually using ASTM or HL7 v2. In a bidirectional setup the analyser reads the sample barcode, gets the test list from the LIS and sends results back automatically." },
+      { q: "Is LIS software required for NABL accreditation?", a: "NABL accredits labs against ISO 15189 and does not mandate specific software. A good LIS makes traceability, QC records, validation and critical value communication easier to demonstrate." },
+      { q: "How do you measure lab turnaround time?", a: "Split it into pre-analytical (order to receipt), analytical (receipt to result) and post-analytical (result to release). Track each segment by priority and department to find where delays occur." },
+      { q: "What are critical values in a lab system?", a: "Results outside safe limits that need immediate action. The LIS flags them and alerts the ordering doctor or ward, and the communication is documented." },
+      { q: "Can an existing lab system be connected to a new HMS?", a: "Often yes. If the current LIS works well inside the lab, it can usually be integrated with the hospital system for orders, results and billing instead of being replaced." },
     ],
-    cta: {
-      title: "Connect your lab to the rest of the hospital",
-      text: "Share your analyser list and we will show how orders, barcodes, results and billing can flow without manual transcription.",
-      href: "/healthcare/healthcare-integration",
-    },
+    cta: {"title":"Connect your lab to the rest of the hospital","text":"Share your analyser list and we will show how orders, barcodes, results and billing can flow without manual transcription.","href":"/healthcare/healthcare-integration"},
   },
   {
     slug: "operation-theatre-management-software",
     title: "Operation Theatre Management System: Scheduling, Safety and Consumables",
     metaTitle: "Operation Theatre Management System: OT Guide",
-    description:
-      "An operation theatre management system guide: OT scheduling, pre-op readiness, the WHO surgical safety checklist, implants, consumables and OT utilisation.",
-    excerpt:
-      "How OT management software keeps theatres on schedule and safe: booking, pre-op readiness, WHO checklist, implant and consumable tracking, and utilisation reports.",
+    description: "An operation theatre management system guide: OT scheduling, pre-op readiness, the WHO surgical safety checklist, implants, consumables and OT utilisation.",
+    excerpt: "How OT management software keeps theatres on schedule and safe: booking, pre-op readiness, WHO checklist, implant and consumable tracking, and utilisation reports.",
     category: "Hospital Management",
-    tags: ["Operation Theatre", "OT Scheduling", "Patient Safety", "HMS"],
-    keywords: [
-      "operation theatre management system",
-      "ot management software",
-      "ot scheduling software",
-      "surgery scheduling system",
-      "who surgical safety checklist software",
-      "ot consumables tracking",
-      "implant tracking hospital",
-      "ot utilisation report",
-    ],
+    tags: ["Operation Theatre","OT Scheduling","Patient Safety","HMS"],
+    keywords: ["operation theatre management system","ot management software","ot scheduling software","surgery scheduling system","who surgical safety checklist software","ot consumables tracking","implant tracking hospital","ot utilisation report"],
     date: "2026-09-26",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1551076805-e1869033e561?w=1600&q=80",
@@ -1162,57 +986,24 @@ That is why we treat the OT as one connected part of a wider [hospital managemen
 
 An operation theatre management system earns its place by keeping theatres on schedule and every surgery traceable. Schedule with realistic durations and turnover times, surface pre-op gaps the evening before, build the WHO Surgical Safety Checklist into the case flow, track implants and consumables to the patient, and review a short set of OT metrics every week. The theatre will run on time more often, and the bill will reflect the surgery that actually happened.`,
     faq: [
-      {
-        q: "What is an operation theatre management system?",
-        a: "It is software that manages surgery from booking to billing: OT scheduling, pre-op readiness, the surgical safety checklist, anaesthesia and operation records, implants and consumables, post-op orders and charges.",
-      },
-      {
-        q: "What are the three phases of the WHO Surgical Safety Checklist?",
-        a: "Sign In before induction of anaesthesia, Time Out before skin incision, and Sign Out before the patient leaves the operating room.",
-      },
-      {
-        q: "How do you calculate OT utilisation?",
-        a: "Divide the theatre time used for cases (or booked, depending on your definition) by the total available theatre time in the period, and express it as a percentage. Agree one definition and use it consistently.",
-      },
-      {
-        q: "How can a hospital reduce same-day surgery cancellations?",
-        a: "Track pre-op readiness for every booked case and send a summary of pending items, such as PAC, investigations, consent, blood or implants, to the OT coordinator the evening before surgery.",
-      },
-      {
-        q: "Why should implants be tracked by batch and serial number?",
-        a: "So every implant can be traced to the patient who received it. This is essential for recalls, insurance claims and billing accuracy.",
-      },
-      {
-        q: "Can OT software capture vitals from monitors automatically?",
-        a: "Where the monitors and anaesthesia machines support data export, yes. It requires device-by-device integration, so confirm your equipment's capabilities first.",
-      },
+      { q: "What is an operation theatre management system?", a: "It is software that manages surgery from booking to billing: OT scheduling, pre-op readiness, the surgical safety checklist, anaesthesia and operation records, implants and consumables, post-op orders and charges." },
+      { q: "What are the three phases of the WHO Surgical Safety Checklist?", a: "Sign In before induction of anaesthesia, Time Out before skin incision, and Sign Out before the patient leaves the operating room." },
+      { q: "How do you calculate OT utilisation?", a: "Divide the theatre time used for cases (or booked, depending on your definition) by the total available theatre time in the period, and express it as a percentage. Agree one definition and use it consistently." },
+      { q: "How can a hospital reduce same-day surgery cancellations?", a: "Track pre-op readiness for every booked case and send a summary of pending items, such as PAC, investigations, consent, blood or implants, to the OT coordinator the evening before surgery." },
+      { q: "Why should implants be tracked by batch and serial number?", a: "So every implant can be traced to the patient who received it. This is essential for recalls, insurance claims and billing accuracy." },
+      { q: "Can OT software capture vitals from monitors automatically?", a: "Where the monitors and anaesthesia machines support data export, yes. It requires device-by-device integration, so confirm your equipment's capabilities first." },
     ],
-    cta: {
-      title: "Keep your theatres on schedule",
-      text: "We follow real cases from booking to billing with your OT team and show where a connected OT module would prevent delays and cancellations.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Keep your theatres on schedule","text":"We follow real cases from booking to billing with your OT team and show where a connected OT module would prevent delays and cancellations.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "nursing-management-system",
     title: "Nursing Management Software: eMAR, Care Tasks, Vitals and SBAR Handover",
     metaTitle: "Nursing Management Software: eMAR, Vitals, Handover",
-    description:
-      "Nursing management software explained: eMAR, care task lists, vitals and early warning scores, SBAR shift handover and nurse staffing for Indian hospitals.",
-    excerpt:
-      "What nursing management software should do on the ward: medication rounds with eMAR, care tasks, vitals with early warning scores and structured SBAR handovers.",
+    description: "Nursing management software explained: eMAR, care task lists, vitals and early warning scores, SBAR shift handover and nurse staffing for Indian hospitals.",
+    excerpt: "What nursing management software should do on the ward: medication rounds with eMAR, care tasks, vitals with early warning scores and structured SBAR handovers.",
     category: "Hospital Management",
-    tags: ["Nursing", "eMAR", "Patient Safety", "IPD"],
-    keywords: [
-      "nursing management software",
-      "nursing management system",
-      "emar software",
-      "electronic medication administration record",
-      "nursing documentation software",
-      "sbar handover",
-      "nursing care plan software",
-      "vitals charting software",
-    ],
+    tags: ["Nursing","eMAR","Patient Safety","IPD"],
+    keywords: ["nursing management software","nursing management system","emar software","electronic medication administration record","nursing documentation software","sbar handover","nursing care plan software","vitals charting software"],
     date: "2026-09-19",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=1600&q=80",
@@ -1361,450 +1152,352 @@ At Algon we build nursing as part of a connected [hospital management system](/h
 
 Nursing management software should make the shift easier to run, not add a layer of documentation. Build it around the nurse's worklist: eMAR fed from electronic prescriptions, care tasks with due times, bedside vitals with early warning scores, and a structured SBAR handover. Give supervisors a live view of workload, roll out one ward at a time, and the record will finally keep pace with the care.`,
     faq: [
-      {
-        q: "What is nursing management software?",
-        a: "It is software that supports ward nursing: worklists, medication administration (eMAR), care tasks, vitals and charts, assessments, nursing notes, shift handover and supervisor views of workload.",
-      },
-      {
-        q: "What is eMAR in nursing?",
-        a: "eMAR stands for electronic medication administration record. It shows each patient's active medication orders with due times and lets nurses record whether each dose was given, held or refused, with reasons.",
-      },
-      {
-        q: "What does SBAR stand for in nursing handover?",
-        a: "Situation, Background, Assessment and Recommendation. It is a structured way to hand over a patient so the incoming nurse receives complete and consistent information.",
-      },
-      {
-        q: "What is an early warning score?",
-        a: "A score calculated from vital signs, such as NEWS2, that helps identify patients who are deteriorating. The system calculates it automatically and triggers escalation when it crosses agreed thresholds.",
-      },
-      {
-        q: "Do nurses need tablets for nursing software to work?",
-        a: "Bedside devices make a big difference. If nurses can only document at a nursing station desktop, they tend to batch entries at the end of the shift, which reduces accuracy.",
-      },
-      {
-        q: "Should eMAR and electronic prescribing go live together?",
-        a: "Yes. If doctors write paper orders and nurses transcribe them into the eMAR, transcription errors remain. Electronic prescribing feeding the eMAR directly removes that step.",
-      },
+      { q: "What is nursing management software?", a: "It is software that supports ward nursing: worklists, medication administration (eMAR), care tasks, vitals and charts, assessments, nursing notes, shift handover and supervisor views of workload." },
+      { q: "What is eMAR in nursing?", a: "eMAR stands for electronic medication administration record. It shows each patient's active medication orders with due times and lets nurses record whether each dose was given, held or refused, with reasons." },
+      { q: "What does SBAR stand for in nursing handover?", a: "Situation, Background, Assessment and Recommendation. It is a structured way to hand over a patient so the incoming nurse receives complete and consistent information." },
+      { q: "What is an early warning score?", a: "A score calculated from vital signs, such as NEWS2, that helps identify patients who are deteriorating. The system calculates it automatically and triggers escalation when it crosses agreed thresholds." },
+      { q: "Do nurses need tablets for nursing software to work?", a: "Bedside devices make a big difference. If nurses can only document at a nursing station desktop, they tend to batch entries at the end of the shift, which reduces accuracy." },
+      { q: "Should eMAR and electronic prescribing go live together?", a: "Yes. If doctors write paper orders and nurses transcribe them into the eMAR, transcription errors remain. Electronic prescribing feeding the eMAR directly removes that step." },
     ],
-    cta: {
-      title: "Make the ward shift easier to run",
-      text: "We spend time on your wards with nurses and supervisors and show how eMAR, care tasks and handovers could fit how they already work.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Make the ward shift easier to run","text":"We spend time on your wards with nurses and supervisors and show how eMAR, care tasks and handovers could fit how they already work.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "hospital-inventory-management-software",
-    title: "Hospital Inventory Management System: Stores, Purchase and Consumption",
-    metaTitle: "Hospital Inventory Management System: A Guide",
-    description:
-      "A guide to hospital inventory management systems: central and sub-stores, indents, purchase, GRN, consignment implants, reorder levels and consumption control.",
-    excerpt:
-      "How hospital inventory software controls stores, indents, purchase and consumption, so wards never run out and money is not tied up in expiring stock.",
+    title: "Hospital Inventory Management System: Software, Process and KPIs (2026 Guide)",
+    metaTitle: "Hospital Inventory Management System & Software (2026)",
+    description: "How a hospital inventory management system works: stores, indents, purchase, reorder levels, implants, barcodes, KPIs and how to choose inventory software.",
+    excerpt: "A practical guide to inventory management in hospitals: the process flow from purchase to patient, the features hospital inventory management software needs, KPIs with formulas, and regional rules for India, the UAE and the US.",
     category: "Hospital Management",
-    tags: ["Inventory", "Stores", "Purchase", "HMS"],
-    keywords: [
-      "hospital inventory management system",
-      "hospital inventory management software",
-      "hospital stores management software",
-      "medical supplies inventory software",
-      "hospital purchase management",
-      "indent management system hospital",
-      "abc ved analysis hospital",
-      "hospital consumables tracking",
-    ],
+    tags: ["Inventory","Hospital Stores","Supply Chain","HMS"],
+    keywords: ["hospital inventory management system","hospital inventory management software","inventory management software for hospitals","hospital inventory management","inventory management in hospital","hospital stock management system","hospital material management system","hospital inventory tracking system","abc ved analysis hospital","hospital inventory management process flow"],
     date: "2026-09-12",
+    updated: "2026-11-19",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=1600&q=80",
-    imageAlt: "Medicines and medical supplies arranged on a hospital store shelf",
-    content: `A **hospital inventory management system** tracks every consumable, drug, implant and supply from purchase to the point of use: what you have, where it is, when it expires, who used it, and on which patient. It runs the central store, the sub-stores in wards and theatres, indents between them, purchase orders to suppliers, and the consumption reports that tell management where the money goes.
+    imageAlt: "Medicines and medical supplies on a hospital store shelf, tracked by a hospital inventory management system",
+    content: `A **hospital inventory management system** is software that tracks every drug, consumable, implant and supply from the supplier to the patient: what you hold, where it sits, when it expires, who used it, and whether it was billed. It runs the central store, department and ward sub-stores, internal indents, purchase orders and goods receipt, and the consumption reports that show management where the money goes.
 
-Inventory is one of a hospital's largest controllable costs, and one of the least visible. Stock sits in a central store, a pharmacy, an OT store, an ICU cupboard and a dozen ward shelves. Some of it expires unnoticed, some is used and never charged, and some runs out at exactly the wrong moment, leading to emergency local purchases at higher prices.
+It matters because supplies are one of a hospital's biggest controllable costs. The American Hospital Association reports that supplies made up 18% of US hospital expenses in 2025, about $297 billion, after a 9.9% rise in supply spending that year ([AHA Costs of Caring](https://www.aha.org/costsofcaring)). The pattern is similar everywhere: stock is spread across a dozen locations, some expires unseen, some is used and never charged, and some runs out at the worst moment.
 
-This guide explains how hospital inventory should be structured, how indents and purchase should flow, how to set reorder levels, how to handle implants and consignment stock, and which reports actually help control cost.
+This guide explains inventory management in a hospital step by step: the process flow, store structure, reorder levels, implants and barcodes, the KPIs to track, the features inventory management software for hospitals must have, and how to choose between a standalone tool, an ERP and an inventory module inside your hospital management system.
 
-## Why hospital inventory is hard to control
+## Why inventory management in hospitals is harder than in retail
 
-Hospital inventory is different from retail or factory inventory in a few important ways.
+- **Thousands of items** with different rules: drugs, surgical consumables, implants, reagents, linen, housekeeping and stationery.
+- **Many stock points:** central store, pharmacy, OT, ICU, wards, lab and emergency each hold stock.
+- **Batch, expiry and traceability:** most clinical items expire, and implants must be traceable to the patient.
+- **Patient billing:** a missing issue entry is lost revenue, not just lost stock.
+- **Clinical risk:** a stock-out in the ICU is a safety event, so staff hoard, which hides true consumption.
 
-- **Thousands of items:** drugs, surgical consumables, implants, lab reagents, linen, housekeeping supplies and stationery, each with different rules.
-- **Many locations:** a central store feeds pharmacy, OT, ICU, wards, lab and casualty, each holding its own stock.
-- **Batch and expiry:** most clinical items expire, and some must be traceable to the patient.
-- **Patient billing:** many items are charged to patients, so a missing issue entry is lost revenue, not just lost stock.
-- **Urgency:** a stock-out in the ICU is a clinical risk, so staff hoard, which hides true consumption.
+> **Key takeaway:** Hospital inventory control is mostly about visibility across locations. You cannot reduce stock you cannot see.
 
-When stores are run on spreadsheets or a standalone stock package, each of these becomes a manual reconciliation. Hospital inventory management software is meant to remove that reconciliation by recording each movement as it happens.
+## The hospital inventory management process flow
 
-> **Key takeaway:** Inventory control in a hospital is mostly about visibility across locations. You cannot reduce stock you cannot see.
+Most hospitals follow the same flow, whatever software they use. Each step should be one recorded transaction.
+
+1. **Demand:** the system flags items below reorder level, or a department raises a requisition.
+2. **Purchase requisition and approval** by value and category.
+3. **Purchase order** to the supplier at contracted rates.
+4. **Goods receipt note (GRN):** quantity, batch, expiry, rate and free goods checked against the PO.
+5. **Quality check** and acceptance or rejection.
+6. **Put-away** in the central store with location and batch.
+7. **Indent and issue** to departments and wards, first expiry first out (FEFO).
+8. **Consumption** against a patient (chargeable) or a department (non-chargeable).
+9. **Billing** of patient-chargeable items, automatically.
+10. **Returns, write-offs and physical audit** with approvals.
+11. **Invoice matching** of PO, GRN and supplier bill before payment.
+
+When any step happens on paper and is entered later, the balances drift and the reports stop being trusted.
 
 ## Structuring stores: central, sub-stores and points of use
 
-A clear store structure is the foundation. Most hospitals benefit from a hub-and-spoke model.
-
 | Store level | Examples | Holds | Replenished by |
 |---|---|---|---|
-| Central store | Main medical and general store | Bulk stock for the hospital | Purchase orders to suppliers |
-| Department stores | Pharmacy, OT store, lab store | Working stock for a department | Indents to central store |
-| Sub-stores | Ward, ICU, casualty cupboards | A few days of common items | Indents or par-level top-ups |
-| Point of use | Crash carts, procedure trolleys | Fixed emergency sets | Checklist-based replenishment |
+| Central store | Main medical and general store | Bulk stock | Purchase orders |
+| Department stores | Pharmacy, OT store, lab store | Working stock | Indents to central store |
+| Ward sub-stores | Ward, ICU, emergency cupboards | A few days of common items | Par-level top-ups |
+| Point of use | Crash carts, procedure trolleys | Fixed sets | Checklist replenishment |
 
-Each location is a stock point in the system with its own balance. An item issued from the central store to a ward is not "consumed"; it has moved. It is consumed only when it is used on a patient or written off. That distinction is what makes consumption reports meaningful.
+Each location is a stock point with its own balance. An item moved from central store to a ward has not been consumed; it has moved. It is consumed only when used on a patient or written off. That distinction is what makes consumption reports meaningful.
 
-## Indents: moving stock inside the hospital
+**Indents versus par levels.** Indents (internal requests) suit departments with variable demand. For wards with predictable use, **par levels** work better: each ward has a set quantity per item, and the store tops it up on a fixed schedule. Hoarding falls when wards trust that stock will arrive.
 
-An indent is an internal request for stock from one location to another. Indents done on paper are slow and leave no trail. In software they become a controlled workflow.
+> **Tip:** Review ward par levels monthly against actual consumption. Pars set once and never revisited become the next source of overstock.
 
-1. The ward or department raises an indent in the system, selecting items and quantities.
-2. The request is approved by the department head where your policy needs it.
-3. The store sees pending indents by priority, issues what is available, and records partial issues.
-4. Batch and expiry are recorded on the issue, using first expiry, first out.
-5. The receiving department acknowledges receipt in the system.
-6. Unfulfilled items are flagged for purchase or follow-up.
+## Reorder levels, safety stock, and ABC-VED analysis
 
-For sub-stores with predictable usage, **par levels** work better than indents. Each ward has a set quantity for each common item; the store tops up to that level on a fixed schedule. This reduces hoarding because staff trust that stock will arrive.
+The standard reorder level formula is:
 
-> **Tip:** Set par levels for ward sub-stores and review them monthly against actual consumption. Hoarding drops when wards trust that replenishment is regular.
+**Reorder level = (average daily consumption x lead time in days) + safety stock**
 
-## Purchase: from requisition to goods receipt
+Worked example: an IV cannula is used at about 40 units a day and the supplier takes 5 days to deliver. Lead-time demand is 200 units. With 3 days of safety stock (120 units), the reorder level is 320. When stock falls to 320, the system suggests an order. For vital items with unreliable suppliers, raise safety stock; for slow, cheap items, lower it.
 
-Purchasing should be driven by data, approved by the right people, and recorded in a way that finance can reconcile.
+Two classic classifications decide where to focus:
 
-- **Reorder suggestions:** the system lists items below their reorder level, with suggested quantities based on consumption.
-- **Purchase requisition:** stores raise a requisition from the suggestions, adjusted by the store in-charge.
-- **Approval:** approval limits by amount and category, for example, routine consumables by the purchase manager, capital items by management.
-- **Purchase order:** sent to the supplier with agreed rates, taxes and delivery terms.
-- **Goods receipt note (GRN):** quantity, batch, expiry, rate and free goods recorded against the PO, with variances flagged.
-- **Quality check:** items that fail inspection are rejected and returned with a record.
-- **Invoice matching:** PO, GRN and supplier invoice matched before payment.
+- **ABC analysis** ranks items by annual spend. A few A-items make up most of the spend and need tight control.
+- **VED analysis** ranks items by clinical criticality: Vital, Essential, Desirable. Vital items must never stock out, even when cheap.
+- **FSN analysis** adds movement: Fast, Slow and Non-moving, which flags dead stock.
 
-Rate contracts with regular suppliers should be stored in the system so POs use agreed prices automatically. GST on purchases needs to be captured correctly for input credit where it applies, and the purchase data should flow to your accounting software rather than being re-entered.
+Combined, these form a matrix. High-spend vital items (stents, certain antibiotics) get daily monitoring and backup suppliers. Low-spend desirable items get simple bulk ordering. Good software calculates ABC and FSN from real data and lets clinicians tag VED.
 
-## Reorder levels, ABC and VED analysis
+## Implants, consignment stock and barcodes
 
-Reorder levels are the numbers that stop stock-outs without overstocking. A simple and widely used approach sets them from average daily consumption and supplier lead time.
-
-A worked example: if a ward consumes about 40 units of an IV cannula a day, and the supplier takes 5 days to deliver, you need about 200 units to cover the lead time. Add a safety stock, say 3 days or 120 units, and the reorder level is 320. When stock falls to 320, the system suggests an order.
-
-Two classic analyses help decide where to focus.
-
-- **ABC analysis** ranks items by annual spend. A-items are the small number of items that make up most of the spend and deserve tight control; C-items are many low-value items that need simpler rules.
-- **VED analysis** ranks items by clinical criticality: Vital, Essential and Desirable. Vital items must never stock out, even if they are low value.
-
-Combining the two gives a practical matrix. High-spend vital items get careful monitoring and reliable suppliers. Low-spend desirable items can be ordered in bulk with simple rules. Your inventory software should calculate ABC from real data and let clinicians tag VED.
-
-## Implants and consignment stock
-
-Implants such as orthopaedic hardware, cardiac stents and intraocular lenses are high-value and often held on consignment: the supplier keeps stock at the hospital and bills only what is used.
+Implants such as orthopaedic hardware, cardiac stents and intraocular lenses are high-value and often held on consignment: the supplier owns the stock until it is used.
 
 | Requirement | What the system should do |
 |---|---|
-| Consignment receipt | Record items as supplier-owned, not hospital stock |
-| Usage | Record the implant against the patient and surgery, with batch, lot and serial number |
-| Billing | Charge the patient or package automatically on use |
-| Supplier billing | Generate a usage report for the supplier to invoice |
-| Traceability | Find every patient who received a given lot |
-| Returns | Return unused or near-expiry consignment stock with a record |
+| Consignment receipt | Record as supplier-owned, not hospital stock |
+| Usage | Link to patient and surgery with lot and serial number |
+| Patient billing | Charge on use, at the regulated or contracted price |
+| Supplier billing | Usage report for the supplier to invoice |
+| Recall traceability | Find every patient who received a given lot |
+| Returns | Return unused or near-expiry stock with a record |
 
-This links closely to the OT, where implant usage is recorded at surgery. Our guide to [operation theatre management software](/blogs/operation-theatre-management-software) covers procedure kits and implant documentation.
+**Barcodes make this reliable.** GS1 barcodes on most medicines and devices carry the product code, batch, expiry and often serial number, so scanning at GRN, issue and use removes manual typing. In the US, devices carry a Unique Device Identifier, and the FDA's [Global UDI Database (GUDID)](https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/global-unique-device-identification-database-gudid) lets hospitals look up the device behind a scanned code. Our guide to [operation theatre management software](/blogs/operation-theatre-management-software) covers recording implants at surgery.
 
 > **Watch out:** If consignment implants are recorded only on the supplier's delivery challan, you have no traceability and a high risk of billing disputes. Record them in the system at the moment of use.
 
-## Consumption and patient charging
+## Hospital inventory KPIs and formulas
 
-Issued stock is only half the story. The question management actually asks is: what was consumed, by which department, for which patient, and was it billed?
+| KPI | Formula | What it tells you |
+|---|---|---|
+| Inventory turnover | Annual consumption value / average inventory value | How fast stock moves |
+| Days of inventory on hand | Average inventory value / average daily consumption value | Cash tied up in stock |
+| Stock-out rate | Indent lines not fulfilled / total indent lines | Service level to wards |
+| Expiry write-off | Value expired / total consumption value | Waste from overstock |
+| Issued but not billed | Chargeable items issued to patients without a bill line | Revenue leakage |
+| Emergency purchase share | Local or emergency purchase value / total purchase value | Planning quality |
+| Supplier fill rate | Lines delivered in full and on time / lines ordered | Supplier reliability |
+| Audit variance | Physical count minus system balance, by value | Data discipline |
 
-- **Patient-chargeable items** should be issued against the patient's IPD number, so the charge reaches the bill at once.
-- **Non-chargeable items** (housekeeping supplies, stationery) are expensed to the department.
-- **Ward-level consumption** is recorded as items are used, or reconciled at the end of each shift from sub-store balances.
-- **Returns** from wards are credited back to the store and, where relevant, to the patient bill.
+Track these by store and by month. Consumption per patient-day by ward, and consumables per procedure by surgeon, usually reveal more savings than supplier negotiation. Our post on the [hospital KPIs dashboard](/blogs/hospital-kpis-dashboard) shows how to present them alongside clinical and financial numbers.
 
-When this works, the hospital can compare consumption per patient-day by ward, or consumables per procedure by surgeon. Those comparisons often reveal more savings than any supplier negotiation. Charge capture is covered in depth in our [hospital billing software](/blogs/hospital-billing-software-india) guide, and pharmacy-specific stock rules in our [pharmacy management system](/blogs/pharmacy-management-system-for-hospitals) guide.
+## Features of hospital inventory management software
 
-### Reports that help control cost
+A checklist for evaluating inventory management software for hospitals:
 
-- Stock on hand by location and value
-- Near-expiry and expired items by location
-- Items below reorder level and pending POs
-- Consumption by department, per patient-day and per procedure
-- Issued but not billed for chargeable items
-- Fast, slow and non-moving items
-- Supplier performance: delivery time, rejections and rate variance
-- Physical stock audit variances
-
-These reports work best when management can see them without asking. Our [health data analysis](/healthcare/health-data-analysis) work brings inventory, billing and clinical data together on a single dashboard.
-
-## Hospital inventory management system checklist
-
-- Multiple store locations with separate balances
+- Multiple stores with separate balances and transfer rules
 - Indents with approval, partial issue and acknowledgement
-- Par levels for sub-stores
-- Batch, expiry and FEFO on every movement
-- Reorder levels from consumption and lead time
-- ABC and VED classification
-- Purchase requisition, PO, GRN and invoice matching
-- Rate contracts and supplier records
+- Par levels and automatic replenishment lists
+- Batch, expiry and FEFO on every movement, with near-expiry alerts
+- Reorder levels from real consumption and lead time
+- ABC, VED and FSN classification
+- Requisition, PO, GRN, quality check and three-way invoice matching
+- Rate contracts and supplier performance records
+- Barcode or GS1 scanning at receipt, issue and point of use
 - Consignment stock with patient-level implant tracking
-- Patient-linked issues flowing to billing
-- Physical audit and adjustment with approvals
-- Export or integration with accounting software
+- Patient-linked issues flowing straight to the bill
+- Physical audit and adjustments with approval trails
+- Export or integration with your accounting system or ERP
+- Mobile or tablet issue screens for wards and OT
 
-## Choosing or building inventory software
+## Standalone, ERP, or part of your hospital management system?
 
-Generic inventory software handles stock and purchase well but rarely understands patients, packages or consignment implants. Hospital inventory management software has to connect to the patient record and the bill, or it becomes another system to reconcile.
+| Option | Strengths | Weaknesses | Best for |
+|---|---|---|---|
+| Standalone inventory tool | Quick to start, low cost | No link to patients or billing; double entry | Small clinics, single stores |
+| ERP (finance and supply chain) | Strong purchase, finance and multi-entity controls | Rarely knows patients, packages or implants at the bedside | Large groups with central procurement |
+| Inventory module inside the HMS | Issues link to patient, OT and bill automatically | Purchase depth varies by product | Most hospitals of 50 to 500 beds |
+| HMS plus ERP, integrated | Clinical capture plus finance control | Integration must be designed well | Multi-hospital groups |
 
-At Algon we build stores and purchase as part of a connected [hospital management system](/healthcare/hospital-management-system), so an item issued in the OT appears on the patient's bill and in the consumption report at the same moment. If you already use an ERP for purchase and finance, [healthcare integration](/healthcare/healthcare-integration) can connect it to the clinical side instead of replacing it.
+The deciding question is simple: when a nurse uses a chargeable item on a patient, does it reach the bill and the consumption report without anyone re-typing it? If not, you will keep reconciling by hand. If you already run an ERP, [healthcare integration](/healthcare/healthcare-integration) can connect it to the clinical side instead of replacing it.
+
+## Regional rules that shape hospital inventory software
+
+- **India:** NABH standards expect documented procurement, storage, expiry and recall processes. Drug stores must follow Drugs and Cosmetics Rules record-keeping (for example, Schedule H1 registers in the pharmacy), and NPPA price ceilings on coronary stents and knee implants mean the billed price must respect the regulated cap. GST input credit needs clean purchase data. See our [hospital pharmacy management system](/blogs/pharmacy-management-system-for-hospitals) guide for pharmacy-specific rules.
+- **UAE:** Tatmeen, the national drug track-and-trace platform launched in 2023 by MOHAP, DOH Abu Dhabi and the Dubai Health Authority, follows GS1 serialisation standards and connects manufacturers, distributors and pharmacies ([Khaleej Times report](https://khaleejtimes.com/lifestyle/health/uae-national-drug-tracking-system-launched-platform-to-track-trace-pharmaceutical-products)). Hospital stores should be able to scan serialised packs at receipt and dispensing. VAT and bilingual documents also need support.
+- **United States:** UDI capture for implants, group purchasing organisation contract pricing, and charge capture for chargeable supplies are the common requirements.
+
+## How Algon builds hospital inventory management systems
+
+Algon Solutions builds stores, purchase and consumption as part of a connected hospital system, so an item issued in the OT appears on the patient's bill and in the consumption report at the same moment. We begin by walking your stores with the store in-charge, pharmacist and finance team, then build on the process you already run rather than replacing it wholesale. Each module has a named owner on our team, and we deliver in short cycles so your staff test real screens early.
+
+We reuse proven building blocks from earlier work, including the pharmacy, inpatient and lab modules of the hospital operating system we built for a specialty hospital in Kerala ([inpatient, pharmacy and lab case study](/work/hospital-os-ipd-pharmacy-lab)). Our India-based team overlaps with UAE and US working hours, and code, cloud accounts and data stay in the hospital's name. See our [hospital management system](/healthcare/hospital-management-system) page for how inventory fits the wider platform.
 
 ## Conclusion
 
-A hospital inventory management system controls cost by making stock visible across every location and every movement. Structure your stores clearly, move stock through indents and par levels, drive purchase from real consumption, track implants to the patient, and link every chargeable issue to the bill. Do that, and stock-outs, expiries and unbilled consumables all become numbers you can see and reduce.`,
+A hospital inventory management system controls cost by making stock visible across every location and every movement. Map the process flow, structure your stores, set reorder levels from real consumption, track implants to the patient with barcodes, link every chargeable issue to the bill, and review a handful of KPIs monthly. Stock-outs, expiries and unbilled consumables then become numbers you can see and reduce.`,
     faq: [
-      {
-        q: "What is a hospital inventory management system?",
-        a: "It is software that tracks drugs, consumables, implants and supplies across the central store, department stores and ward sub-stores, covering indents, purchase, goods receipt, batch and expiry, consumption and patient charging.",
-      },
-      {
-        q: "What is the difference between an indent and a purchase order?",
-        a: "An indent is an internal request for stock from one hospital location to another, such as a ward requesting from the central store. A purchase order is an external order from the hospital to a supplier.",
-      },
-      {
-        q: "How do you calculate a reorder level for hospital supplies?",
-        a: "Multiply average daily consumption by supplier lead time in days, then add a safety stock. For example, 40 units a day with a 5-day lead time and 3 days of safety stock gives a reorder level of 320 units.",
-      },
-      {
-        q: "What is ABC and VED analysis in hospitals?",
-        a: "ABC analysis ranks items by annual spend so high-value items get tighter control. VED analysis ranks items by clinical criticality as Vital, Essential or Desirable, so vital items never stock out.",
-      },
-      {
-        q: "How should consignment implants be managed?",
-        a: "Record them as supplier-owned stock on receipt, record usage against the patient and surgery with batch and serial numbers, charge the patient automatically, and generate usage reports for supplier billing.",
-      },
-      {
-        q: "What are par levels in hospital inventory?",
-        a: "A par level is a fixed quantity of an item that a ward or sub-store should hold. The store tops up to that level on a set schedule, which reduces indents and hoarding.",
-      },
+      { q: "What is a hospital inventory management system?", a: "It is software that tracks drugs, consumables, implants and supplies across the central store, department stores and ward sub-stores, covering indents, purchase, goods receipt, batch and expiry, consumption, patient billing and reports." },
+      { q: "What is the process of inventory management in a hospital?", a: "Demand or reorder alert, purchase requisition and approval, purchase order, goods receipt and quality check, put-away, indent and issue to departments, consumption against a patient or department, billing, returns and audits, then invoice matching before payment." },
+      { q: "How do you calculate a reorder level for hospital supplies?", a: "Multiply average daily consumption by supplier lead time in days, then add safety stock. For example, 40 units a day with a 5-day lead time and 3 days of safety stock gives a reorder level of 320 units." },
+      { q: "What is ABC and VED analysis in hospital inventory?", a: "ABC analysis ranks items by annual spend so high-value items get tighter control. VED analysis ranks items by clinical criticality as Vital, Essential or Desirable, so vital items never stock out. Hospitals usually combine the two in a matrix." },
+      { q: "Which KPIs should a hospital track for inventory?", a: "Inventory turnover, days of inventory on hand, stock-out rate, expiry write-off, issued-but-not-billed items, emergency purchase share, supplier fill rate and physical audit variance." },
+      { q: "Should hospital inventory be in the HMS or a separate ERP?", a: "Most hospitals benefit from inventory inside the HMS, because issues link to patients and bills automatically. Large groups with central procurement often add an ERP and integrate it with the HMS rather than running stores in two places." },
     ],
-    cta: {
-      title: "See where your stock and money go",
-      text: "We map your stores, indents and purchase flow with your team and show how a connected inventory module would cut expiries and unbilled consumption.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"See where your stock and money go","text":"We map your stores, indents and purchase flow with your team and show how a connected inventory module would cut expiries, stock-outs and unbilled consumption.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "patient-queue-management-system",
-    title: "Hospital Queue Management System: Tokens, Displays and WhatsApp Updates",
-    metaTitle: "Hospital Queue Management System: Tokens & Displays",
-    description:
-      "How a hospital queue management system works: doctor-wise tokens, TV displays, announcements, WhatsApp and SMS updates, and wait-time reports for every counter.",
-    excerpt:
-      "A practical guide to hospital queue management: token rules, display screens, voice announcements and WhatsApp updates that keep patients informed and corridors calm.",
+    title: "Patient Queue Management System: OPD Tokens, Displays and Wait Times",
+    metaTitle: "Patient Queue Management System for Hospital OPDs (2026)",
+    description: "How a patient queue management system works in hospital OPDs: token rules, displays, WhatsApp updates, ABHA check-in, wait-time estimates, costs and KPIs.",
+    excerpt: "A practical guide to patient queue management in hospitals and OPDs: how token systems work, the rules that make queues feel fair, displays and WhatsApp updates, real costs, and the KPIs that show whether waits are falling.",
     category: "Hospital Management",
-    tags: ["Queue Management", "OPD", "WhatsApp", "Patient Experience"],
-    keywords: [
-      "hospital queue management system",
-      "patient queue management system",
-      "token system for hospital",
-      "opd token display system",
-      "clinic queue management software",
-      "whatsapp queue updates hospital",
-      "hospital token display screen",
-      "patient waiting time management",
-    ],
+    tags: ["Queue Management","OPD","Patient Flow","Token System","Patient Experience"],
+    keywords: ["patient queue management system","opd queue management system","hospital queue management system","queue management system in hospital","patient queue management software","token system for hospital","token display system for hospitals","doctor queue management system","patient queuing system","reduce opd waiting time"],
     date: "2026-09-05",
+    updated: "2026-11-19",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1600&q=80",
-    imageAlt: "Hospital corridor where patients wait between counters and consultation rooms",
-    content: `A **hospital queue management system** tells every patient where they stand and when it will be their turn, and tells staff where the queue is building. It issues tokens, shows them on display screens, announces them, sends updates to patients' phones, and records how long people wait at every counter.
+    imageAlt: "Hospital corridor where OPD patients wait between counters and consultation rooms",
+    content: `A **patient queue management system** issues each patient a token for a specific doctor or counter, calls tokens in a fair and visible order, shows the queue on display screens and patients' phones, and records how long people wait at every step. In a hospital OPD it covers registration, consultation, billing, lab, radiology and pharmacy, so one visit is one tracked journey instead of five separate crowds.
 
-A crowded waiting area is often a symptom of missing information, not just too many patients. When patients do not know how long they will wait, they crowd the doctor's door, ask the receptionist every ten minutes, and get upset when someone who arrived later goes in first. Much of that tension disappears when the queue is visible and fair.
+The value is not only shorter waits. Most waiting-room anger comes from not knowing: patients crowd the doctor's door, ask the front desk every ten minutes, and object when someone who arrived later goes in first. A good OPD queue management system replaces that uncertainty with information, and gives managers timestamped data on where the delays really are.
 
-This guide explains how queue management works in a hospital, how to design token rules, what to show on displays, how to use WhatsApp and SMS updates properly, and how to measure whether your queues are actually getting shorter.
+This guide explains how a hospital queue management system works, the token rules that make queues feel fair, displays, announcements and WhatsApp updates, self check-in with ABHA, honest wait-time estimates, costs, and the KPIs to track.
 
-## Where queues form in a hospital
+## How a patient queue management system works
 
-Most people think of the doctor's queue, but a patient often joins four or five queues in one OPD visit.
+A typical flow in a hospital or clinic OPD:
+
+1. **Check-in:** the patient registers at the counter, at a kiosk, by scanning a QR code, or by confirming an appointment on WhatsApp.
+2. **Token issue:** the system issues a token for the right doctor or service point, following rules for appointments, walk-ins and priority.
+3. **Waiting:** the token appears on display screens and the patient receives a message with their position.
+4. **Calling:** the doctor or counter clicks "next"; the screen updates and an announcement plays.
+5. **Hand-off:** after consultation, the same patient is moved into the billing, lab or pharmacy queue without a new token.
+6. **Recording:** every step is timestamped, so wait and service times are measured, not guessed.
+
+## Types of hospital queue management systems
+
+| Type | What it is | Good for | Limitation |
+|---|---|---|---|
+| Token display hardware | Wireless keypad and LED or LCD token screen | Single-doctor clinics, one counter | No patient data, no reports, no phone updates |
+| Standalone queue software | Cloud token software with TV displays, SMS and analytics | Multi-counter clinics, diagnostic centres | Patients entered twice; no link to appointments or bills |
+| Virtual queue / mobile | Patients join and track the queue on their phone | Wait-anywhere OPDs, follow-up visits | Needs smartphone use and messaging setup |
+| Integrated with the HMS | Tokens driven by registration, appointments, orders and payment | Hospitals with several departments | Depends on the HMS supporting it well |
+
+Most hospitals end up with a combination: integrated tokens for the journey, TV displays in waiting areas, and WhatsApp updates for patients who want to wait elsewhere.
+
+## Where queues form in a hospital OPD
+
+A patient often joins four or five queues in one visit. The OPD queue management system should cover the ones that cause most complaints first.
 
 | Queue point | Typical cause of delay | What helps |
 |---|---|---|
-| Registration | All patients arriving at the same time | Separate counters, pre-registration |
-| Doctor consultation | Late start, mixed appointments and walk-ins | Doctor-wise tokens, clear merge rules |
-| Billing | Payment for each order separately | Single payment for all orders |
-| Lab sample collection | Fasting samples all at 8 am | Token by collection type, more staff early |
-| Radiology | Scans needing preparation | Scheduled slots and preparation instructions |
-| Pharmacy | Prescriptions arriving in bursts | Prescription sent ahead electronically |
+| Registration | Everyone arriving at opening time | Pre-registration links, ABHA QR check-in, separate counters |
+| Doctor consultation | Late start, mixed appointments and walk-ins | Doctor-wise tokens, clear merge rules, doctor status on screen |
+| Billing | Paying for each order separately | One payment for all orders, pay at the doctor's desk or online |
+| Lab sample collection | Fasting samples at 8 am | Token by sample type, more staff early |
+| Radiology | Scans needing preparation | Scheduled slots and preparation messages |
+| Pharmacy | Prescriptions arriving in bursts | Electronic prescriptions sent ahead |
 
-A hospital queue management system should cover all of these, or at least the ones that cause most complaints, with one token or patient ID that moves from queue to queue.
+Our guide to the [OPD management system](/blogs/opd-management-system) covers the rest of the OPD workflow, from appointments to prescriptions.
 
-## Designing token rules that feel fair
+## Token rules that feel fair
 
-Fairness matters more to patients than speed. A patient who waits 40 minutes in a clearly fair queue complains less than one who waits 20 minutes and sees others go ahead without explanation. Token rules should be simple enough for staff to explain in one sentence.
+Fairness matters more to patients than raw speed. Someone who waits 40 minutes in a visibly fair queue complains less than someone who waits 20 minutes and sees others skip ahead. Rules should be simple enough for staff to explain in one sentence.
 
-1. **Tokens per doctor or service point,** not one shared number for the whole department.
-2. **A clear rule for appointments and walk-ins,** such as alternating, or appointments within a time window going first.
-3. **Priority lanes** for emergencies, senior citizens, pregnant women or differently abled patients, shown openly on the display.
+1. **Tokens per doctor or counter,** never one shared number series for a whole department.
+2. **A clear merge rule for appointments and walk-ins,** such as two appointments then one walk-in, or appointments within a 15-minute window going first.
+3. **Visible priority lanes** for emergencies, senior citizens, pregnant women and patients with disabilities.
 4. **A review lane** for patients returning with test results, so they do not restart at the back.
-5. **No-show handling:** a missed token can be recalled after the next few patients, not lost.
-6. **Transfers between queues** without losing place, for example, from vitals to the doctor.
+5. **Missed tokens** recalled after the next few patients rather than cancelled.
+6. **Transfers between queues** (vitals to doctor, doctor to lab) without losing place.
 
-Write these rules down and display them in the waiting area. When a patient asks "why did they go first?", staff can point to the rule.
+Print the rules and display them in the waiting area. When a patient asks "why did they go first?", staff can point to the rule.
 
 > **Key takeaway:** Patients accept waiting when the queue is visible and the rules are clear. Most queue complaints are really about fairness, not time.
 
-## Display screens and announcements
+## Displays, announcements and privacy
 
-Displays turn the queue into shared information. A good display shows enough to answer the patient's question at a glance and nothing more.
+A good display answers the patient's question at a glance: doctor or counter name, room number, the token being served, the next few tokens, and doctor status (available, on break, in surgery, not yet arrived). Modern displays run in a web browser on ordinary smart TVs, so proprietary hardware is optional.
 
-- Doctor or counter name and room number
-- Current token being served
-- Next few tokens
-- Doctor status: available, on break, in surgery, not yet arrived
-- Approximate wait, if your data supports a reasonable estimate
+Voice announcements help patients who are not watching the screen. Use the languages your patients speak: Malayalam and English in Kerala, Hindi or the state language elsewhere in India, Arabic and English in the UAE. Announce token and room only.
 
-Displays can run on ordinary smart TVs or low-cost devices with a browser, so there is no need for expensive proprietary hardware. Place them where patients actually wait, not just above the counter.
+> **Watch out:** Do not show or announce patient names in public areas. "Token 23, Room 4" protects privacy; a full name tells everyone who is seeing which specialist. This matters under India's DPDP Act, the UAE's health data rules, HIPAA in the US and UK GDPR.
 
-Voice announcements help patients who are not watching the screen. In Kerala, announcements in Malayalam and English are usually expected; elsewhere, use the regional language your patients speak. Keep announcements short: token number and room. Avoid announcing patient names in public areas where privacy is a concern.
+> **Tip:** Show "doctor not yet arrived" or "in emergency surgery" on the display. It turns an unexplained delay into information and saves the front desk dozens of questions.
 
-> **Tip:** Show "doctor not yet arrived" on the display. It turns an unexplained delay into information and saves the front desk dozens of questions.
+## WhatsApp and SMS queue updates
 
-## WhatsApp and SMS updates
+Phone updates let patients wait in the cafeteria, their car or at home and return when their turn is near. This relieves a crowded waiting area more than extra chairs. Useful messages, in order:
 
-Phone updates let patients wait somewhere else, such as the cafeteria, the car or at home, and come back when their turn is close. This takes pressure off the waiting area more than any extra chairs.
+1. Token confirmation with doctor, room and queue position.
+2. "Your turn is coming up" when a set number of patients are ahead.
+3. A delay notice with a revised estimate if the doctor is running late.
+4. Directions to the next step (lab, billing, pharmacy).
 
-Useful messages in sequence:
+On WhatsApp, business-initiated messages use the WhatsApp Business Platform with pre-approved templates and patient opt-in. In India, transactional SMS also needs sender IDs and templates registered on the DLT platform under TRAI rules. Keep clinical details out of queue messages. Our guide to [WhatsApp automation for hospitals and clinics](/blogs/whatsapp-automation-for-hospitals-and-clinics) covers templates, opt-in and costs.
 
-1. Token confirmation with the doctor's name, room and current queue position.
-2. A "your turn is coming up" alert when a set number of patients are ahead.
-3. A delay notice if the doctor is running late, with a revised estimate.
-4. Directions to the next step after consultation (lab, billing, pharmacy).
-5. Report-ready or follow-up reminders later.
+## Self check-in, kiosks and ABHA Scan and Register
 
-On WhatsApp, business-initiated messages go through the WhatsApp Business Platform using pre-approved message templates, and patients should have opted in. In India, transactional SMS also requires sender IDs and templates registered on the DLT platform under TRAI rules. Both take a little setup time, so start early.
+Self-service shortens the counter queue, but only for some patients.
 
-Under India's DPDP Act 2023, patient phone numbers are personal data. Collect consent for messaging at registration, use numbers only for the purposes you stated, and avoid putting diagnosis or sensitive details in queue messages. For more on messaging workflows, see our guide to [WhatsApp automation for hospitals and clinics](/blogs/whatsapp-automation-for-hospitals-and-clinics), and our [patient engagement](/healthcare/patient-engagement) service page.
+- **QR check-in:** patients with appointments scan a code at the entrance or confirm on WhatsApp and receive a token.
+- **Pre-registration links:** new patients fill details on their phone before arriving.
+- **Kiosks:** useful for returning patients in high-volume OPDs, with a staff member nearby.
+- **ABHA Scan and Register (India):** patients scan a QR code at the counter to share their ABHA profile and get a token without filling forms. The National Health Authority reports more than 25 crore OPD registration transactions through the service, used at about 30,800 facilities ([BioVoice News, August 2026](https://biovoicenews.com/abha-scan-register-25-crore-opd-registrations/)).
 
-> **Watch out:** Do not send clinical details in queue updates. A token number, doctor name and room are enough.
+Older patients and first-time visitors will still need the counter. For the digital side of registration, see our [patient onboarding](/healthcare/patient-onboarding) work and the guide to [online appointment booking for clinics](/blogs/online-appointment-booking-system-for-clinics).
 
 ## Estimating waiting time honestly
 
-Patients want a number. Giving a wrong number is worse than giving none. Wait estimates should be calculated from real data, not guessed.
+Patients want a number, and a wrong number is worse than none. A simple, defensible estimate is:
 
-- Use each doctor's recent average consultation time, separately for new and review patients.
-- Count only patients actually present and checked in, not all booked appointments.
-- Adjust when the doctor checks in late or takes a break.
-- Show a range ("about 20 to 30 minutes") rather than a precise time.
+**Estimated wait = patients ahead who are checked in x the doctor's recent average consultation time**
 
-If your data is not yet good enough for estimates, show queue position instead. "You are number 6" is honest and still useful. As your [OPD management system](/blogs/opd-management-system) collects timestamps, estimates can be added later.
+Worked example: six checked-in patients are ahead, and the doctor's average over the last two weeks is 7 minutes for review patients and 12 for new ones. With four reviews and two new patients ahead, the estimate is (4 x 7) + (2 x 12) = 52 minutes, shown as "about 45 to 60 minutes". Recalculate when the doctor starts late or takes a break, count only patients who are physically checked in, and show a range rather than an exact time. If your data is not good enough yet, show queue position instead: "You are number 6" is honest and still useful.
 
-## Kiosks, QR check-in and self-service
+## What a patient queue management system costs
 
-Self-service reduces load at the front desk, but only for some patients.
+- **Token display hardware (India):** marketplace listings for wireless hospital token displays run from roughly ₹1,000 to ₹30,000 per unit (about $12 to $350), depending on size, voice calling and network features. Hardware alone gives you no reports or phone updates.
+- **Cloud queue software:** prices vary widely. Qminder, for example, publishes plans from $869 a month (Business, 25 users, unlimited locations) ([Qminder pricing](https://www.qminder.com/pricing/)); other vendors price per location and add setup fees, SMS charges and hardware.
+- **Queue module inside your HMS:** usually part of the front-desk and OPD modules, with ordinary smart TVs as displays. The real cost is configuration and messaging fees.
 
-- **QR check-in:** patients with appointments scan a QR code at the entrance or reply on WhatsApp to confirm arrival and receive their token.
-- **Kiosks:** useful for returning patients in high-volume OPDs, if a staff member is nearby to help.
-- **Pre-registration links:** new patients fill details on their phone before arriving.
-- **ABHA QR scan:** where the hospital is integrated with ABDM, scanning the patient's ABHA can speed up registration.
+For UAE hospitals, budget for Arabic and English displays and announcements; for US and UK providers, check that the vendor will sign the relevant data processing or business associate agreement.
 
-Older patients and first-time visitors will still need the counter. Self-service should shorten the counter queue, not replace it. Our post on [online appointment booking for clinics](/blogs/online-appointment-booking-system-for-clinics) covers the booking side of this, and [patient onboarding](/healthcare/patient-onboarding) covers digital registration.
+## KPIs: is your OPD queue getting shorter?
 
-## Measuring whether queues are improving
+A queue system records every token event, which gives you data most hospitals have never had. Review weekly for the first three months:
 
-A queue management system records every token event, which gives you data most hospitals have never had.
-
-- Average and longest wait at each counter, by hour of day
-- Wait for consultation by doctor and by day of week
+- Average and 90th-percentile wait at each counter, by hour of day
+- Wait for consultation by doctor and day of week
 - Doctor start time versus scheduled start
+- Total visit time from check-in to pharmacy exit
 - No-show rate for appointments
-- Share of patients who received phone updates
-- Patient complaints about waiting, before and after
+- Share of patients receiving phone updates
+- Complaints about waiting, before and after
 
-Review these weekly for the first few months. Most hospitals find that a small number of doctors, hours or counters cause most of the waiting. Fixing those, often by adjusting schedules or staffing rather than software, delivers the biggest gains. If you want to see these alongside other operational numbers, our post on the [hospital KPIs dashboard](/blogs/hospital-kpis-dashboard) explains how.
+Most hospitals find that a few doctors, hours or counters cause most of the waiting, and the fix is often a schedule or staffing change, not more software. Our posts on the [hospital KPIs dashboard](/blogs/hospital-kpis-dashboard) and [hospital command centres and patient flow](/blogs/hospital-command-centre-patient-flow) show how to present these numbers.
 
-### Common mistakes with hospital queues
+## Common mistakes with hospital queues
 
-**One shared token number for a whole department.** When five doctors share one number series, patients see token 47 called and assume they are next at token 48, even if 48 belongs to a different doctor. Doctor-wise series remove this confusion.
+- One token series shared by five doctors, so patients cannot tell whose turn it is.
+- Displays mounted facing staff, not where patients sit.
+- Too many messages: two or three well-timed updates are enough.
+- Staff quietly sending known patients ahead, which destroys trust in the display.
+- Forgetting the evening OPD, when fewer staff run the same counters.
 
-**Displays the patients cannot see.** A screen mounted above the reception desk, facing the staff, helps nobody. Walk the waiting area and check the display is readable from where patients sit.
+## How Algon builds patient queue management systems
 
-**Announcing full names.** Calling "Token 23, Mr. Rajesh Kumar, Room 4" in a crowded hall exposes who is visiting which specialist. Use token numbers and room numbers in public announcements.
+Algon Solutions builds queues as part of the front desk and OPD in a connected hospital system, so registration, appointments, payments and orders drive tokens automatically and a patient moves from doctor to billing to pharmacy without a new number. We start by observing your OPD at its busiest hour with the front-desk lead and a duty doctor, then shape token rules around how your departments already work. Each part (check-in, tokens, displays, WhatsApp updates, reports) has a named owner on our team, and we release in short cycles so staff try it in a live OPD early.
 
-**Sending too many messages.** Patients mute or block a hospital that sends six messages per visit. Two or three well-timed updates are enough.
-
-**Letting staff bypass the system.** If a receptionist quietly sends a known patient in ahead of the queue, the display loses credibility at once. Use a visible priority lane for genuine exceptions instead.
-
-**Forgetting the evening OPD.** Many Indian hospitals run evening consultations with fewer staff. Make sure displays, announcements and messages work the same way after 5 pm.
-
-## Hospital queue management system checklist
-
-- Tokens per doctor and per service point
-- Configurable rules for appointments, walk-ins, priority and review patients
-- Recall for missed tokens and transfers between queues
-- Browser-based displays on ordinary TVs
-- Voice announcements in Malayalam, English or your regional language
-- WhatsApp and SMS updates using approved templates
-- Consent capture for messaging
-- Doctor status and delay notices
-- QR check-in and pre-registration
-- Wait-time reports by counter, doctor and hour
-
-## Standalone queue software or part of the HMS?
-
-A standalone token system is quick to install, but it does not know about appointments, orders, payments or doctor check-in, so staff end up entering the same patient twice. A queue built into the hospital system moves the patient automatically from registration to doctor to billing to pharmacy.
-
-At Algon we build queues as part of the front desk and OPD in a connected [hospital management system](/healthcare/hospital-management-system), with WhatsApp updates handled through the same workflows. For smaller practices, the same approach is part of our [clinic automation](/healthcare/clinic-automation) work.
+We reuse proven modules from earlier work, such as the patient records and OPD module of the hospital operating system we built for a specialty hospital in Kerala ([patient records and OPD case study](/work/hospital-os-patient-records-opd)). Our India-based team overlaps with UAE and US hours, and code and accounts stay in your name. See our [hospital management system](/healthcare/hospital-management-system) and [patient engagement](/healthcare/patient-engagement) pages.
 
 ## Conclusion
 
-A hospital queue management system calms the waiting area by making the queue visible and fair. Issue tokens per doctor and counter, write simple merge and priority rules, put clear displays where patients wait, send WhatsApp updates so people can wait elsewhere, and measure waiting time by counter and hour. The waiting will not vanish, but the frustration around it will drop sharply.`,
+A patient queue management system calms an OPD by making the queue visible, fair and measurable. Issue tokens per doctor and counter, write simple merge and priority rules, put displays where patients actually wait, send a few WhatsApp updates so people can wait elsewhere, and track wait times by counter and hour. The waiting will not disappear, but the frustration around it will drop sharply, and you will finally know where the delays are.`,
     faq: [
-      {
-        q: "What is a hospital queue management system?",
-        a: "It is software that issues tokens, shows them on displays, announces them, sends updates to patients' phones and records waiting times across registration, consultation, billing, lab and pharmacy.",
-      },
-      {
-        q: "How does a token system work in a hospital OPD?",
-        a: "Each patient gets a token for a specific doctor or counter. Tokens are called in order according to set rules for appointments, walk-ins and priority patients, and the current token is shown on screens and sent to patients' phones.",
-      },
-      {
-        q: "Can hospitals send queue updates on WhatsApp?",
-        a: "Yes, through the WhatsApp Business Platform using pre-approved message templates and with the patient's opt-in. Messages should contain token and room details, not clinical information.",
-      },
-      {
-        q: "Do token display screens need special hardware?",
-        a: "No. Modern queue displays can run in a web browser on ordinary smart TVs or low-cost streaming devices connected to the hospital network.",
-      },
-      {
-        q: "How do you handle emergency patients in a token queue?",
-        a: "Use a visible priority lane for emergencies and other priority groups, and show it on the display so waiting patients understand why someone was called ahead.",
-      },
-      {
-        q: "Is SMS registration required for hospital token messages in India?",
-        a: "Yes. Business SMS in India must use sender IDs and message templates registered on the DLT platform under TRAI regulations.",
-      },
+      { q: "What is a patient queue management system?", a: "It is software that issues tokens for doctors and counters, calls them in a fair order, shows the queue on screens and patients' phones, and records waiting times across registration, consultation, billing, lab and pharmacy." },
+      { q: "How does an OPD queue management system work?", a: "Patients check in at a counter, kiosk or QR code and get a token for a specific doctor. Tokens are called by rules for appointments, walk-ins and priority, shown on displays and sent by WhatsApp or SMS, and the patient moves to the next queue without a new token." },
+      { q: "How can a hospital reduce OPD waiting time?", a: "Measure waits by counter and hour first, then fix the biggest causes: late doctor starts, separate payments for each order, morning lab peaks and registration bottlenecks. Pre-registration, ABHA QR check-in and phone updates also reduce crowding." },
+      { q: "Do token display screens need special hardware?", a: "No. Modern queue displays run in a web browser on ordinary smart TVs or low-cost streaming devices. Dedicated wireless token displays are cheap but do not provide reports or phone updates." },
+      { q: "How much does a hospital queue management system cost?", a: "Wireless token displays in India are listed from about ₹1,000 to ₹30,000 per unit. Cloud queue software ranges from a few hundred to over $1,000 a month depending on users and locations, plus SMS fees. A queue module inside the HMS mainly costs configuration and messaging." },
+      { q: "Can hospitals send queue updates on WhatsApp?", a: "Yes, through the WhatsApp Business Platform with pre-approved templates and patient opt-in. Messages should contain token, doctor and room details only, never clinical information." },
+      { q: "Should queue software be standalone or part of the HMS?", a: "Standalone tools are quick to install but force double entry. A queue built into the hospital management system uses registration, appointments, orders and payments to move patients between queues automatically." },
     ],
-    cta: {
-      title: "Calm your waiting areas",
-      text: "We look at where your patients queue today and show how tokens, displays and WhatsApp updates could fit your front desk and OPD.",
-      href: "/healthcare/patient-engagement",
-    },
+    cta: {"title":"Calm your OPD waiting areas","text":"We look at where your patients queue today and show how tokens, displays and WhatsApp updates could fit your front desk and OPD.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "discharge-process-in-hospitals",
     title: "How to Reduce Discharge Time in Hospitals: A Step-by-Step Playbook",
     metaTitle: "How to Reduce Discharge Time in Hospitals",
-    description:
-      "How to reduce discharge time in hospitals: run summaries, clearances, billing and insurance approval in parallel, with a checklist and metrics.",
-    excerpt:
-      "Why patients wait hours after the discharge order, and how to run the summary, clearances, billing and insurance approval in parallel to get them home sooner.",
+    description: "How to reduce discharge time in hospitals: run summaries, clearances, billing and insurance approval in parallel, with a checklist and metrics.",
+    excerpt: "Why patients wait hours after the discharge order, and how to run the summary, clearances, billing and insurance approval in parallel to get them home sooner.",
     category: "Hospital Management",
-    tags: ["Discharge", "IPD", "Billing", "Patient Experience"],
-    keywords: [
-      "how to reduce discharge time in hospitals",
-      "discharge process in hospitals",
-      "hospital discharge management system",
-      "discharge summary software",
-      "discharge turnaround time",
-      "cashless discharge delay",
-      "discharge planning in hospitals",
-      "hospital discharge checklist",
-    ],
+    tags: ["Discharge","IPD","Billing","Patient Experience"],
+    keywords: ["how to reduce discharge time in hospitals","discharge process in hospitals","hospital discharge management system","discharge summary software","discharge turnaround time","cashless discharge delay","discharge planning in hospitals","hospital discharge checklist"],
     date: "2026-08-29",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1600&q=80",
@@ -1966,57 +1659,24 @@ At Algon, we treat discharge as one of the most important stages in a [hospital 
 
 To reduce discharge time in hospitals, stop running the discharge as a sequence. Plan it from admission, make the discharge order visible to every department at once, pre-fill the summary, close clearances in parallel, keep the bill current throughout the stay, and send complete insurance requests early. Measure discharge order to exit every week, and the hours patients spend waiting with their bags packed will steadily come down.`,
     faq: [
-      {
-        q: "Why does hospital discharge take so long?",
-        a: "Mainly because steps run in sequence: the summary, pharmacy returns, department clearances, final bill and insurance approval each start only after the previous one finishes. Running them in parallel cuts most of the delay.",
-      },
-      {
-        q: "How long should a hospital discharge take?",
-        a: "There is no single standard, but many hospitals aim for a cash discharge within a couple of hours of the discharge order. Insured discharges also depend on the insurer's final approval.",
-      },
-      {
-        q: "How long does an insurer have to approve a cashless discharge?",
-        a: "IRDAI's 2024 master circular on health insurance expects insurers to decide on final discharge authorisation within three hours of receiving the hospital's request.",
-      },
-      {
-        q: "What should a discharge summary include?",
-        a: "Reason for admission, significant findings, diagnosis, procedures and treatment, condition at discharge, discharge medications, follow-up instructions and warning signs, and the treating doctor's name and signature.",
-      },
-      {
-        q: "Can AI write discharge summaries?",
-        a: "AI can draft a discharge summary from the inpatient record to save the doctor time, but the treating doctor must review, edit and sign it before it is given to the patient.",
-      },
-      {
-        q: "What is discharge before noon?",
-        a: "It is the share of discharges completed by 12 pm. A higher share frees beds earlier for afternoon admissions and reduces waiting in casualty.",
-      },
+      { q: "Why does hospital discharge take so long?", a: "Mainly because steps run in sequence: the summary, pharmacy returns, department clearances, final bill and insurance approval each start only after the previous one finishes. Running them in parallel cuts most of the delay." },
+      { q: "How long should a hospital discharge take?", a: "There is no single standard, but many hospitals aim for a cash discharge within a couple of hours of the discharge order. Insured discharges also depend on the insurer's final approval." },
+      { q: "How long does an insurer have to approve a cashless discharge?", a: "IRDAI's 2024 master circular on health insurance expects insurers to decide on final discharge authorisation within three hours of receiving the hospital's request." },
+      { q: "What should a discharge summary include?", a: "Reason for admission, significant findings, diagnosis, procedures and treatment, condition at discharge, discharge medications, follow-up instructions and warning signs, and the treating doctor's name and signature." },
+      { q: "Can AI write discharge summaries?", a: "AI can draft a discharge summary from the inpatient record to save the doctor time, but the treating doctor must review, edit and sign it before it is given to the patient." },
+      { q: "What is discharge before noon?", a: "It is the share of discharges completed by 12 pm. A higher share frees beds earlier for afternoon admissions and reduces waiting in casualty." },
     ],
-    cta: {
-      title: "Time your discharges with us",
-      text: "We trace a week of real discharges with your team and show which steps can start earlier or run in parallel.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Time your discharges with us","text":"We trace a week of real discharges with your team and show which steps can start earlier or run in parallel.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "multi-specialty-hospital-management-software",
     title: "Multi Specialty Hospital Management Software: What It Must Handle",
     metaTitle: "Multi Specialty Hospital Management Software Guide",
-    description:
-      "What multi specialty hospital management software must handle: specialty templates, cross-department referrals, doctor payouts and multi-branch operations.",
-    excerpt:
-      "A guide to software for multi-specialty hospitals: one patient record across departments, specialty templates, cross-consults, doctor payouts and multi-branch control.",
+    description: "What multi specialty hospital management software must handle: specialty templates, cross-department referrals, doctor payouts and multi-branch operations.",
+    excerpt: "A guide to software for multi-specialty hospitals: one patient record across departments, specialty templates, cross-consults, doctor payouts and multi-branch control.",
     category: "Hospital Management",
-    tags: ["Multi-Specialty", "Multi-Branch", "HMS", "Hospital Groups"],
-    keywords: [
-      "multi specialty hospital management software",
-      "multispeciality hospital software",
-      "multi specialty hospital management system",
-      "multi branch hospital software",
-      "hospital chain management software",
-      "specialty emr templates",
-      "doctor revenue sharing software",
-      "multi department hospital software",
-    ],
+    tags: ["Multi-Specialty","Multi-Branch","HMS","Hospital Groups"],
+    keywords: ["multi specialty hospital management software","multispeciality hospital software","multi specialty hospital management system","multi branch hospital software","hospital chain management software","specialty emr templates","doctor revenue sharing software","multi department hospital software"],
     date: "2026-08-22",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=1600&q=80",
@@ -2177,36 +1837,14 @@ Multi-specialty hospitals rarely fit a fixed product neatly. Each has its own mi
 
 Multi specialty hospital management software has to do two things at once: give every specialty the tools its doctors need, and hold all of them together in one patient record, one bill and one management view. Get the shared record, referrals, shared resources, doctor payouts and branch structure right, and the departments start working as one hospital rather than a collection of separate clinics under one roof.`,
     faq: [
-      {
-        q: "What is multi specialty hospital management software?",
-        a: "It is hospital software that supports many clinical departments with specialty-specific templates while keeping one patient record, one billing system, shared scheduling and management reporting across all departments and, often, branches.",
-      },
-      {
-        q: "How is multi-specialty HMS different from clinic software?",
-        a: "Clinic software usually serves one or a few doctors with simple OPD and billing. Multi-specialty software must handle many departments, inpatients, internal referrals, shared OTs, complex tariffs, doctor payouts and department-level reporting.",
-      },
-      {
-        q: "Can one HMS manage multiple hospital branches?",
-        a: "Yes, if it is designed for it. Look for central masters with branch-level pricing, one patient ID across branches, branch-level access control, stock transfers and consolidated reporting.",
-      },
-      {
-        q: "How should doctor revenue sharing be handled in hospital software?",
-        a: "Payout rules should be configured in the system and calculated from the same billing and collection data the hospital uses, with clear handling of discounts, insurance deductions and refunds, and statements doctors can view.",
-      },
-      {
-        q: "Do specialty departments need different EMR templates?",
-        a: "Yes. Cardiology, obstetrics, paediatrics, ophthalmology, psychiatry and other specialties record different information. Templates built with each department's doctors are far more likely to be used.",
-      },
-      {
-        q: "Does each hospital branch need its own ABDM registration?",
-        a: "Each branch that is a separate health facility is registered separately on the Health Facility Registry, so the hospital system needs to support multiple facility IDs.",
-      },
+      { q: "What is multi specialty hospital management software?", a: "It is hospital software that supports many clinical departments with specialty-specific templates while keeping one patient record, one billing system, shared scheduling and management reporting across all departments and, often, branches." },
+      { q: "How is multi-specialty HMS different from clinic software?", a: "Clinic software usually serves one or a few doctors with simple OPD and billing. Multi-specialty software must handle many departments, inpatients, internal referrals, shared OTs, complex tariffs, doctor payouts and department-level reporting." },
+      { q: "Can one HMS manage multiple hospital branches?", a: "Yes, if it is designed for it. Look for central masters with branch-level pricing, one patient ID across branches, branch-level access control, stock transfers and consolidated reporting." },
+      { q: "How should doctor revenue sharing be handled in hospital software?", a: "Payout rules should be configured in the system and calculated from the same billing and collection data the hospital uses, with clear handling of discounts, insurance deductions and refunds, and statements doctors can view." },
+      { q: "Do specialty departments need different EMR templates?", a: "Yes. Cardiology, obstetrics, paediatrics, ophthalmology, psychiatry and other specialties record different information. Templates built with each department's doctors are far more likely to be used." },
+      { q: "Does each hospital branch need its own ABDM registration?", a: "Each branch that is a separate health facility is registered separately on the Health Facility Registry, so the hospital system needs to support multiple facility IDs." },
     ],
-    cta: {
-      title: "Map the hand-offs between your departments",
-      text: "We work with your department heads to map referrals, shared resources and billing, and show how one connected system would hold them together.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Map the hand-offs between your departments","text":"We work with your department heads to map referrals, shared resources and billing, and show how one connected system would hold them together.","href":"/healthcare/hospital-management-system"},
   },
 ]
 export default posts

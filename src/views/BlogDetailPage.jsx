@@ -184,7 +184,13 @@ export default function BlogDetailPage({ post, toc, related, more, faq, children
                   <div>
                     <p className="bd-author-name">{post.author.name}</p>
                     <p className="bd-muted bd-small">
-                      <time dateTime={post.date}>{post.dateLabel}</time> · {post.author.role}
+                      <time dateTime={post.date}>{post.dateLabel}</time>
+                      {post.updated && (
+                        <>
+                          {" "}· Updated <time dateTime={post.updated}>{post.updatedLabel}</time>
+                        </>
+                      )}{" "}
+                      · {post.author.role}
                     </p>
                   </div>
                 </div>

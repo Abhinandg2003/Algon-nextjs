@@ -21,6 +21,8 @@ const nextConfig = {
       // Blog posts used numeric URLs (/blogs/1 …); those placeholder posts
       // were replaced, so old links land on the blog index.
       { source: "/blogs/:id(\\d+)", destination: "/blogs", permanent: true },
+      // A URL Google picked up that never existed as a post (Search Console 404)
+      { source: "/blogs/what-is-hospital-management-system", destination: "/blogs/what-is-a-hospital-management-system", permanent: true },
     ];
   },
 };

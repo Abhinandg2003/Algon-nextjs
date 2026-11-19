@@ -4,22 +4,11 @@ const posts = [
     slug: "intelligent-document-processing-vision-ai",
     title: "Intelligent Document Processing with Vision AI: Beyond Classic OCR",
     metaTitle: "Intelligent Document Processing with Vision AI vs OCR",
-    description:
-      "Intelligent document processing has moved from OCR templates to vision-language models. How it works for invoices, KYC and forms, its limits, and how to start.",
-    excerpt:
-      "Vision-language models now read invoices, KYC packs and handwritten forms without templates. Here is what actually changed, where they still fail, and how to build a pipeline you can trust.",
+    description: "Intelligent document processing has moved from OCR templates to vision-language models. How it works for invoices, KYC and forms, its limits, and how to start.",
+    excerpt: "Vision-language models now read invoices, KYC packs and handwritten forms without templates. Here is what actually changed, where they still fail, and how to build a pipeline you can trust.",
     category: "AI & Automation",
-    tags: ["Document AI", "OCR", "Automation", "Vision AI"],
-    keywords: [
-      "intelligent document processing",
-      "intelligent document processing india",
-      "ocr vs ai document extraction",
-      "invoice data extraction ai",
-      "vision language model document extraction",
-      "kyc document automation",
-      "document ai for business",
-      "automated invoice processing",
-    ],
+    tags: ["Document AI","OCR","Automation","Vision AI"],
+    keywords: ["intelligent document processing","intelligent document processing india","ocr vs ai document extraction","invoice data extraction ai","vision language model document extraction","kyc document automation","document ai for business","automated invoice processing"],
     date: "2026-11-06",
     author: "ai",
     image: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1600&q=80",
@@ -156,57 +145,24 @@ Intelligent document processing in 2026 is less about OCR accuracy and more abou
 
 Start with one document family, measure on your own data, keep humans on the exceptions, and treat the model as a replaceable component. Done that way, IDP is one of the most dependable returns on automation spend available to a business today.`,
     faq: [
-      {
-        q: "What is intelligent document processing?",
-        a: "Intelligent document processing is the automated capture of data from documents such as invoices, KYC files and forms. It combines classification, extraction with AI models, rule-based validation and human review of exceptions, then posts clean data into business systems.",
-      },
-      {
-        q: "Is AI document extraction better than OCR?",
-        a: "For varied layouts, handwriting and tables, vision-language models usually outperform template-based OCR because they understand layout and context. However, they can return plausible but wrong values, so they need validation rules and human review that classic OCR pipelines did not.",
-      },
-      {
-        q: "Can AI extract data from Indian GST invoices accurately?",
-        a: "Yes, GST invoices are a good fit because fields like GSTIN, tax rates and totals can be checked mathematically. Accuracy should be measured on your own supplier invoices, and amounts should always pass deterministic checks before posting.",
-      },
-      {
-        q: "How do you stop AI from making up numbers in documents?",
-        a: "Use a fixed output schema, request confidence and source location for each field, validate totals and formats with code, compare against master data, and route anything that fails or has low confidence to a human reviewer.",
-      },
-      {
-        q: "Is it safe to send KYC documents to a cloud AI service?",
-        a: "It can be, if you have a lawful purpose, a data processing agreement, regional hosting where required, encryption and retention limits. Check where the model itself runs, and consider private deployment for highly sensitive documents.",
-      },
-      {
-        q: "How long does it take to automate invoice processing?",
-        a: "For one document family, a typical project takes roughly two to four months including discovery, build, tuning and a parallel run. Timelines depend on volume, ERP integration and how many document variants you receive.",
-      },
+      { q: "What is intelligent document processing?", a: "Intelligent document processing is the automated capture of data from documents such as invoices, KYC files and forms. It combines classification, extraction with AI models, rule-based validation and human review of exceptions, then posts clean data into business systems." },
+      { q: "Is AI document extraction better than OCR?", a: "For varied layouts, handwriting and tables, vision-language models usually outperform template-based OCR because they understand layout and context. However, they can return plausible but wrong values, so they need validation rules and human review that classic OCR pipelines did not." },
+      { q: "Can AI extract data from Indian GST invoices accurately?", a: "Yes, GST invoices are a good fit because fields like GSTIN, tax rates and totals can be checked mathematically. Accuracy should be measured on your own supplier invoices, and amounts should always pass deterministic checks before posting." },
+      { q: "How do you stop AI from making up numbers in documents?", a: "Use a fixed output schema, request confidence and source location for each field, validate totals and formats with code, compare against master data, and route anything that fails or has low confidence to a human reviewer." },
+      { q: "Is it safe to send KYC documents to a cloud AI service?", a: "It can be, if you have a lawful purpose, a data processing agreement, regional hosting where required, encryption and retention limits. Check where the model itself runs, and consider private deployment for highly sensitive documents." },
+      { q: "How long does it take to automate invoice processing?", a: "For one document family, a typical project takes roughly two to four months including discovery, build, tuning and a parallel run. Timelines depend on volume, ERP integration and how many document variants you receive." },
     ],
-    cta: {
-      title: "Automate your document-heavy workflows",
-      text: "We design document pipelines with validation and review built in, connected to your ERP or hospital system.",
-      href: "/ai-development/workflow-automation",
-    },
+    cta: {"title":"Automate your document-heavy workflows","text":"We design document pipelines with validation and review built in, connected to your ERP or hospital system.","href":"/ai-development/workflow-automation"},
   },
   {
     slug: "rpa-vs-agentic-automation",
     title: "RPA vs Agentic Automation: When to Keep, Upgrade or Replace Your Bots",
     metaTitle: "RPA vs Agentic Automation: Keep, Upgrade or Replace Bots",
-    description:
-      "RPA vs agentic automation: what UiPath, Power Automate and AI agents now do, where bots still win, and a practical framework to keep, upgrade or replace them.",
-    excerpt:
-      "RPA vendors are rebuilding around AI agents. This guide separates what is real from agent washing and gives a clear framework for deciding what to do with your existing bots.",
+    description: "RPA vs agentic automation: what UiPath, Power Automate and AI agents now do, where bots still win, and a practical framework to keep, upgrade or replace them.",
+    excerpt: "RPA vendors are rebuilding around AI agents. This guide separates what is real from agent washing and gives a clear framework for deciding what to do with your existing bots.",
     category: "AI & Automation",
-    tags: ["RPA", "AI Agents", "Automation", "UiPath"],
-    keywords: [
-      "rpa vs agentic automation",
-      "agentic automation",
-      "rpa vs ai agents",
-      "replace rpa bots with ai",
-      "future of rpa",
-      "uipath agentic automation",
-      "power automate computer use",
-      "intelligent automation india",
-    ],
+    tags: ["RPA","AI Agents","Automation","UiPath"],
+    keywords: ["rpa vs agentic automation","agentic automation","rpa vs ai agents","replace rpa bots with ai","future of rpa","uipath agentic automation","power automate computer use","intelligent automation india"],
     date: "2026-11-06",
     author: "ai",
     image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1600&q=80",
@@ -352,57 +308,24 @@ Algon builds this kind of hybrid automation, combining deterministic workflows, 
 
 RPA is not dead, and agents are not magic. The useful question is not "RPA or agents?" but "which step of this process needs determinism, and which needs judgement?" Keep the bots that work, replace screen scraping with APIs wherever you can, and use agents for the messy, exception-heavy work that bots always pushed back to people. Measure everything, and insist on traces and tests before anything goes live.`,
     faq: [
-      {
-        q: "What is the difference between RPA and agentic automation?",
-        a: "RPA follows a fixed script to click through applications and works best on stable, structured tasks. Agentic automation uses an AI model to decide the next step, call tools and handle variable input, which suits exception-heavy or unstructured work.",
-      },
-      {
-        q: "Will AI agents replace RPA?",
-        a: "Not entirely. Rule-based bots remain cheaper and more predictable for stable, high-volume tasks. The trend is toward platforms that orchestrate bots, agents, APIs and human approvals together, with each used where it fits.",
-      },
-      {
-        q: "What is agent washing?",
-        a: "Agent washing is Gartner's term for vendors rebranding existing chatbots, assistants or RPA tools as AI agents without genuine agentic capabilities such as autonomous planning, tool use and recovery from errors.",
-      },
-      {
-        q: "Should I replace my UiPath or Power Automate bots?",
-        a: "Only where it pays off. Keep stable bots, replace screen scraping with APIs where available, wrap exception-heavy bots with an agent for triage, and rebuild only those processes that are mostly judgement or have constantly changing screens.",
-      },
-      {
-        q: "Why do agentic AI projects fail?",
-        a: "Gartner cites rising costs, unclear business value and inadequate risk controls. In practice, projects also fail without evaluation sets, decision tracing, limited permissions and human approval for irreversible actions.",
-      },
-      {
-        q: "How do I measure whether an agent is better than a bot?",
-        a: "Compare cost per successfully completed case, including human time on exceptions, along with error rate, completion rate and time to resolution, measured on the same process before and after.",
-      },
+      { q: "What is the difference between RPA and agentic automation?", a: "RPA follows a fixed script to click through applications and works best on stable, structured tasks. Agentic automation uses an AI model to decide the next step, call tools and handle variable input, which suits exception-heavy or unstructured work." },
+      { q: "Will AI agents replace RPA?", a: "Not entirely. Rule-based bots remain cheaper and more predictable for stable, high-volume tasks. The trend is toward platforms that orchestrate bots, agents, APIs and human approvals together, with each used where it fits." },
+      { q: "What is agent washing?", a: "Agent washing is Gartner's term for vendors rebranding existing chatbots, assistants or RPA tools as AI agents without genuine agentic capabilities such as autonomous planning, tool use and recovery from errors." },
+      { q: "Should I replace my UiPath or Power Automate bots?", a: "Only where it pays off. Keep stable bots, replace screen scraping with APIs where available, wrap exception-heavy bots with an agent for triage, and rebuild only those processes that are mostly judgement or have constantly changing screens." },
+      { q: "Why do agentic AI projects fail?", a: "Gartner cites rising costs, unclear business value and inadequate risk controls. In practice, projects also fail without evaluation sets, decision tracing, limited permissions and human approval for irreversible actions." },
+      { q: "How do I measure whether an agent is better than a bot?", a: "Compare cost per successfully completed case, including human time on exceptions, along with error rate, completion rate and time to resolution, measured on the same process before and after." },
     ],
-    cta: {
-      title: "Modernise your automation estate",
-      text: "We help businesses decide which bots to keep, which to replace with APIs, and where bounded AI agents add real value.",
-      href: "/ai-development/ai-agent-development",
-    },
+    cta: {"title":"Modernise your automation estate","text":"We help businesses decide which bots to keep, which to replace with APIs, and where bounded AI agents add real value.","href":"/ai-development/ai-agent-development"},
   },
   {
     slug: "process-mining-what-to-automate-first",
     title: "Process Mining: How to Find What to Automate First, Using Your Own Data",
     metaTitle: "Process Mining: Find What to Automate First",
-    description:
-      "Process mining uses your system logs to show how work really flows. Learn event logs, task mining, tools and a method to pick what to automate first.",
-    excerpt:
-      "Most automation backlogs are built on opinions. Process mining replaces them with evidence from your own system logs. Here is how it works and how a mid-sized business can start.",
+    description: "Process mining uses your system logs to show how work really flows. Learn event logs, task mining, tools and a method to pick what to automate first.",
+    excerpt: "Most automation backlogs are built on opinions. Process mining replaces them with evidence from your own system logs. Here is how it works and how a mid-sized business can start.",
     category: "AI & Automation",
-    tags: ["Process Mining", "Automation", "Operations", "Analytics"],
-    keywords: [
-      "process mining",
-      "what is process mining",
-      "process mining vs task mining",
-      "what to automate first",
-      "process mining tools",
-      "event log process mining",
-      "automation opportunity assessment",
-      "object centric process mining",
-    ],
+    tags: ["Process Mining","Automation","Operations","Analytics"],
+    keywords: ["process mining","what is process mining","process mining vs task mining","what to automate first","process mining tools","event log process mining","automation opportunity assessment","object centric process mining"],
     date: "2026-11-06",
     author: "engineering",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&q=80",
@@ -538,57 +461,24 @@ Our [data analysis](/healthcare/health-data-analysis) and [workflow automation](
 
 Process mining turns automation from a matter of opinion into a matter of evidence. With three fields from your existing systems, you can see how work actually flows, where it waits and where it loops. Use that to rank opportunities by volume, effort and risk, fix broken steps before automating them, and mine again afterwards to prove the result. It is one of the cheapest ways to make sure the next automation project is the right one.`,
     faq: [
-      {
-        q: "What is process mining in simple terms?",
-        a: "Process mining uses timestamps from your business systems to reconstruct how each case, such as an order or invoice, actually moved through your process. It reveals real paths, delays, loops and deviations from the intended process.",
-      },
-      {
-        q: "What is the difference between process mining and task mining?",
-        a: "Process mining analyses system event logs to show end-to-end flow. Task mining records user desktop activity to show manual work between systems, such as copying data. Process mining finds where time is lost; task mining shows what people do during that time.",
-      },
-      {
-        q: "What data do I need for process mining?",
-        a: "At minimum, a case ID, an activity name and a timestamp for each event. Extra attributes such as user, branch, amount or customer segment make the analysis far more useful.",
-      },
-      {
-        q: "Is process mining only for large enterprises?",
-        a: "No. Mid-sized businesses can mine a single process using open-source tools like PM4Py or bundled tools like Power Automate Process Mining. The main requirement is reasonably clean system logs.",
-      },
-      {
-        q: "What is object-centric process mining?",
-        a: "Object-centric process mining handles events linked to several objects at once, such as one payment covering several invoices. The OCEL 2.0 standard defines a log format for it, and it gives more accurate maps for order-to-cash and procure-to-pay.",
-      },
-      {
-        q: "Is task mining legal under India's DPDP Act?",
-        a: "Task mining captures employee activity, which can include personal data. You should give clear notice, limit capture to work applications, mask sensitive fields, set retention periods and document the purpose, and take legal advice for your situation.",
-      },
+      { q: "What is process mining in simple terms?", a: "Process mining uses timestamps from your business systems to reconstruct how each case, such as an order or invoice, actually moved through your process. It reveals real paths, delays, loops and deviations from the intended process." },
+      { q: "What is the difference between process mining and task mining?", a: "Process mining analyses system event logs to show end-to-end flow. Task mining records user desktop activity to show manual work between systems, such as copying data. Process mining finds where time is lost; task mining shows what people do during that time." },
+      { q: "What data do I need for process mining?", a: "At minimum, a case ID, an activity name and a timestamp for each event. Extra attributes such as user, branch, amount or customer segment make the analysis far more useful." },
+      { q: "Is process mining only for large enterprises?", a: "No. Mid-sized businesses can mine a single process using open-source tools like PM4Py or bundled tools like Power Automate Process Mining. The main requirement is reasonably clean system logs." },
+      { q: "What is object-centric process mining?", a: "Object-centric process mining handles events linked to several objects at once, such as one payment covering several invoices. The OCEL 2.0 standard defines a log format for it, and it gives more accurate maps for order-to-cash and procure-to-pay." },
+      { q: "Is task mining legal under India's DPDP Act?", a: "Task mining captures employee activity, which can include personal data. You should give clear notice, limit capture to work applications, mask sensitive fields, set retention periods and document the purpose, and take legal advice for your situation." },
     ],
-    cta: {
-      title: "Find your best automation opportunities",
-      text: "We mine your system logs, rank automation candidates by evidence, and build the fixes that pay back first.",
-      href: "/ai-development/workflow-automation",
-    },
+    cta: {"title":"Find your best automation opportunities","text":"We mine your system logs, rank automation candidates by evidence, and build the fixes that pay back first.","href":"/ai-development/workflow-automation"},
   },
   {
     slug: "ai-coding-assistants-for-software-teams",
     title: "AI Coding Assistants in Real Teams: Productivity Evidence and Risks",
     metaTitle: "AI Coding Assistants in Real Teams: Evidence and Risks",
-    description:
-      "AI coding assistants are now standard. What METR, DORA and Veracode research shows on productivity and security, and how teams adopt them safely.",
-    excerpt:
-      "Almost every developer now uses AI, but the productivity evidence is mixed and the security findings are sobering. Here is what the research says and the practices that make AI-assisted development work.",
+    description: "AI coding assistants are now standard. What METR, DORA and Veracode research shows on productivity and security, and how teams adopt them safely.",
+    excerpt: "Almost every developer now uses AI, but the productivity evidence is mixed and the security findings are sobering. Here is what the research says and the practices that make AI-assisted development work.",
     category: "Product Engineering",
-    tags: ["AI Coding", "Developer Productivity", "Code Review", "DevOps"],
-    keywords: [
-      "ai coding assistants",
-      "ai coding assistant productivity",
-      "agentic coding",
-      "ai generated code security",
-      "github copilot coding agent",
-      "ai code review practices",
-      "does ai make developers faster",
-      "ai pair programming for teams",
-    ],
+    tags: ["AI Coding","Developer Productivity","Code Review","DevOps"],
+    keywords: ["ai coding assistants","ai coding assistant productivity","agentic coding","ai generated code security","github copilot coding agent","ai code review practices","does ai make developers faster","ai pair programming for teams"],
     date: "2026-11-06",
     author: "engineering",
     image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=1600&q=80",
@@ -721,57 +611,24 @@ At Algon, our [dedicated teams](/product-engineering/hire-dedicated-teams) and [
 
 AI coding assistants are now standard equipment, and coding agents are rapidly becoming part of the workflow. The research says the gains are real for some tasks and some teams, illusory for others, and that security does not come for free. Teams that benefit are the ones with small batches, strong tests, automated security gates and honest measurement. Adopt the tools, but adopt the discipline with them.`,
     faq: [
-      {
-        q: "Do AI coding assistants make developers more productive?",
-        a: "It depends on the task and the team. A 2025 METR trial found experienced developers were about 19% slower on their own mature repositories, while METR's 2026 update and DORA 2025 suggest gains have grown. Measure your own lead time and failure rates rather than relying on perceived speed.",
-      },
-      {
-        q: "Is AI-generated code secure?",
-        a: "Not by default. Veracode's 2025 study found security flaws in 45% of AI-generated coding tasks, with especially poor results for cross-site scripting and log injection. Use static analysis, dependency scanning and human review on every change.",
-      },
-      {
-        q: "What is agentic coding?",
-        a: "Agentic coding means an AI agent takes a task, plans the work, edits files, runs commands and tests, and iterates until done, often opening a pull request for review. GitHub's Copilot coding agent and terminal-based agents are examples.",
-      },
-      {
-        q: "Should coding agents have access to production?",
-        a: "No. Agents should work in sandboxes and branches, with changes reaching production only through your normal CI/CD pipeline, tests and human approvals.",
-      },
-      {
-        q: "How should code review change with AI?",
-        a: "Keep pull requests small, require tests, automate style and security checks, and focus human review on design, edge cases and security. The person submitting the PR must be able to explain every line.",
-      },
-      {
-        q: "Should I let my outsourcing partner use AI tools?",
-        a: "Yes, with conditions. Ask which tools they use, how your code and data are protected, what review and security gates run, and how they measure quality. Agree these in the contract.",
-      },
+      { q: "Do AI coding assistants make developers more productive?", a: "It depends on the task and the team. A 2025 METR trial found experienced developers were about 19% slower on their own mature repositories, while METR's 2026 update and DORA 2025 suggest gains have grown. Measure your own lead time and failure rates rather than relying on perceived speed." },
+      { q: "Is AI-generated code secure?", a: "Not by default. Veracode's 2025 study found security flaws in 45% of AI-generated coding tasks, with especially poor results for cross-site scripting and log injection. Use static analysis, dependency scanning and human review on every change." },
+      { q: "What is agentic coding?", a: "Agentic coding means an AI agent takes a task, plans the work, edits files, runs commands and tests, and iterates until done, often opening a pull request for review. GitHub's Copilot coding agent and terminal-based agents are examples." },
+      { q: "Should coding agents have access to production?", a: "No. Agents should work in sandboxes and branches, with changes reaching production only through your normal CI/CD pipeline, tests and human approvals." },
+      { q: "How should code review change with AI?", a: "Keep pull requests small, require tests, automate style and security checks, and focus human review on design, edge cases and security. The person submitting the PR must be able to explain every line." },
+      { q: "Should I let my outsourcing partner use AI tools?", a: "Yes, with conditions. Ask which tools they use, how your code and data are protected, what review and security gates run, and how they measure quality. Agree these in the contract." },
     ],
-    cta: {
-      title: "Work with an AI-native engineering team",
-      text: "Our dedicated teams use AI assistants inside strict review, testing and security guardrails, and report real delivery metrics.",
-      href: "/product-engineering/hire-dedicated-teams",
-    },
+    cta: {"title":"Work with an AI-native engineering team","text":"Our dedicated teams use AI assistants inside strict review, testing and security guardrails, and report real delivery metrics.","href":"/product-engineering/hire-dedicated-teams"},
   },
   {
     slug: "whatsapp-commerce-upi-payments-automation",
     title: "WhatsApp Commerce in India: UPI Payments, Flows and Order Automation",
     metaTitle: "WhatsApp Commerce in India: UPI Payments and Flows",
-    description:
-      "How WhatsApp commerce works in India in 2026: in-chat UPI payments, WhatsApp Flows, per-message pricing, AI policy limits and order automation design.",
-    excerpt:
-      "Customers in India already shop and pay in chat. This guide covers the WhatsApp Payments API, Flows, pricing, the 2026 AI chatbot rules and how to build order automation that reconciles cleanly.",
+    description: "How WhatsApp commerce works in India in 2026: in-chat UPI payments, WhatsApp Flows, per-message pricing, AI policy limits and order automation design.",
+    excerpt: "Customers in India already shop and pay in chat. This guide covers the WhatsApp Payments API, Flows, pricing, the 2026 AI chatbot rules and how to build order automation that reconciles cleanly.",
     category: "AI & Automation",
-    tags: ["WhatsApp", "UPI", "Conversational Commerce", "Payments"],
-    keywords: [
-      "whatsapp commerce india",
-      "whatsapp upi payments for business",
-      "whatsapp payments api india",
-      "whatsapp flows",
-      "whatsapp order automation",
-      "conversational commerce india",
-      "whatsapp business api pricing india",
-      "whatsapp catalog and payments",
-    ],
+    tags: ["WhatsApp","UPI","Conversational Commerce","Payments"],
+    keywords: ["whatsapp commerce india","whatsapp upi payments for business","whatsapp payments api india","whatsapp flows","whatsapp order automation","conversational commerce india","whatsapp business api pricing india","whatsapp catalog and payments"],
     date: "2026-11-06",
     author: "engineering",
     image: "https://images.unsplash.com/photo-1556745757-8d76bdb6984b?w=1600&q=80",
@@ -923,57 +780,24 @@ Algon builds WhatsApp commerce and automation on top of [workflow automation](/a
 
 WhatsApp commerce in India is now a real channel with official building blocks: in-chat UPI payments, structured Flows, catalogues and per-message pricing that rewards customer-initiated conversations. The opportunity is large, but the work that decides success is unglamorous: verified payment webhooks, idempotent order handling, clean reconciliation and a tightly scoped assistant that hands off to people. Get those right, and chat becomes one of your most efficient sales channels.`,
     faq: [
-      {
-        q: "Can customers pay with UPI inside WhatsApp?",
-        a: "Yes. In India, businesses on the WhatsApp Business Platform can send order details messages that let customers pay through any UPI app, and through supported payment gateways by cards, net banking and wallets, without leaving the chat.",
-      },
-      {
-        q: "What are WhatsApp Flows?",
-        a: "WhatsApp Flows are multi-screen forms that open inside a chat, with fields, dropdowns and date pickers. They can call your server to fetch dynamic data, such as delivery slots, and are useful for addresses, bookings and lead capture.",
-      },
-      {
-        q: "How much does the WhatsApp Business API cost in India?",
-        a: "Since July 2025, Meta charges per delivered template message, with rates set by country and category (marketing, utility, authentication). Replies within the 24-hour customer service window are free. Check Meta's current rate card, plus provider and gateway fees.",
-      },
-      {
-        q: "Are AI chatbots allowed on WhatsApp Business?",
-        a: "General-purpose AI assistants have not been allowed on the WhatsApp Business Platform since 15 January 2026. Task-specific AI that supports your own business, such as order tracking, product help or bookings, remains allowed.",
-      },
-      {
-        q: "How do I confirm a WhatsApp payment is genuine?",
-        a: "Only mark an order paid after your server receives and verifies the payment gateway's signed webhook or confirms the transaction via the gateway API, checking amount and reference ID. Never rely on screenshots.",
-      },
-      {
-        q: "Do I need GST e-invoices for WhatsApp orders?",
-        a: "If your business is above the GST e-invoicing turnover threshold, B2B invoices need an IRN regardless of the sales channel. B2C orders need proper tax invoices; integrate invoicing into your order flow.",
-      },
+      { q: "Can customers pay with UPI inside WhatsApp?", a: "Yes. In India, businesses on the WhatsApp Business Platform can send order details messages that let customers pay through any UPI app, and through supported payment gateways by cards, net banking and wallets, without leaving the chat." },
+      { q: "What are WhatsApp Flows?", a: "WhatsApp Flows are multi-screen forms that open inside a chat, with fields, dropdowns and date pickers. They can call your server to fetch dynamic data, such as delivery slots, and are useful for addresses, bookings and lead capture." },
+      { q: "How much does the WhatsApp Business API cost in India?", a: "Since July 2025, Meta charges per delivered template message, with rates set by country and category (marketing, utility, authentication). Replies within the 24-hour customer service window are free. Check Meta's current rate card, plus provider and gateway fees." },
+      { q: "Are AI chatbots allowed on WhatsApp Business?", a: "General-purpose AI assistants have not been allowed on the WhatsApp Business Platform since 15 January 2026. Task-specific AI that supports your own business, such as order tracking, product help or bookings, remains allowed." },
+      { q: "How do I confirm a WhatsApp payment is genuine?", a: "Only mark an order paid after your server receives and verifies the payment gateway's signed webhook or confirms the transaction via the gateway API, checking amount and reference ID. Never rely on screenshots." },
+      { q: "Do I need GST e-invoices for WhatsApp orders?", a: "If your business is above the GST e-invoicing turnover threshold, B2B invoices need an IRN regardless of the sales channel. B2C orders need proper tax invoices; integrate invoicing into your order flow." },
     ],
-    cta: {
-      title: "Sell and get paid on WhatsApp",
-      text: "We build WhatsApp commerce with in-chat payments, Flows, order automation and reconciliation that your accounts team can trust.",
-      href: "/ai-development/workflow-automation",
-    },
+    cta: {"title":"Sell and get paid on WhatsApp","text":"We build WhatsApp commerce with in-chat payments, Flows, order automation and reconciliation that your accounts team can trust.","href":"/ai-development/workflow-automation"},
   },
   {
     slug: "ai-customer-support-automation-metrics",
     title: "AI Customer Support Automation: Metrics, Hand-offs and QA That Work",
     metaTitle: "AI Customer Support Automation: Metrics and Hand-offs",
-    description:
-      "AI customer support automation done properly: metrics that matter beyond deflection, hand-off design, QA of AI replies, liability lessons and a rollout plan.",
-    excerpt:
-      "Deflection numbers can hide angry customers. Here is how to measure AI in support honestly, design hand-offs people do not hate, and check AI answers before they cost you.",
+    description: "AI customer support automation done properly: metrics that matter beyond deflection, hand-off design, QA of AI replies, liability lessons and a rollout plan.",
+    excerpt: "Deflection numbers can hide angry customers. Here is how to measure AI in support honestly, design hand-offs people do not hate, and check AI answers before they cost you.",
     category: "AI & Automation",
-    tags: ["Customer Support", "AI Agents", "CX", "Quality Assurance"],
-    keywords: [
-      "ai customer support automation",
-      "ai in customer service",
-      "ai support deflection rate",
-      "chatbot to human handoff",
-      "ai customer service metrics",
-      "qa for ai chatbot answers",
-      "ai helpdesk automation",
-      "customer support ai india",
-    ],
+    tags: ["Customer Support","AI Agents","CX","Quality Assurance"],
+    keywords: ["ai customer support automation","ai in customer service","ai support deflection rate","chatbot to human handoff","ai customer service metrics","qa for ai chatbot answers","ai helpdesk automation","customer support ai india"],
     date: "2026-11-06",
     author: "ai",
     image: "https://images.unsplash.com/photo-1556740758-90de374c12ad?w=1600&q=80",
@@ -1124,57 +948,24 @@ Algon builds support automation using [AI agent development](/ai-development/ai-
 
 AI customer support automation works when it is measured honestly and designed around the customer, not the cost line. Track verified resolution and repeat contacts, not just deflection. Make escalation easy and hand-offs rich. Ground every answer in approved sources and check a sample every week. Start with agent assist, automate the simple intents, and keep people for the conversations that need them. That is how you get the efficiency gains without becoming the next cautionary tale.`,
     faq: [
-      {
-        q: "What is a good deflection rate for an AI support bot?",
-        a: "Deflection alone is a misleading target. Measure verified resolution, meaning no repeat contact on the same issue within a set period, alongside CSAT and repeat contact rate. A lower deflection rate with high verified resolution is better than a high rate with frustrated customers.",
-      },
-      {
-        q: "Is a company liable for what its AI chatbot says?",
-        a: "Generally, yes. In Moffatt v. Air Canada (2024), a Canadian tribunal held the airline responsible for its chatbot's incorrect policy information. Treat AI answers as statements your business makes and ground them in approved sources.",
-      },
-      {
-        q: "When should an AI bot hand off to a human?",
-        a: "On complaints, cancellations, larger refunds, legal or safety topics, vulnerable or high-value customers, negative sentiment, repeated failure on the same issue, or whenever the customer asks for a person.",
-      },
-      {
-        q: "How do you quality-check AI customer service replies?",
-        a: "Ground answers in approved knowledge, run a test set before every change, automatically flag sensitive answers, use model-assisted scoring checked by humans, and review a weekly sample with root-cause tagging.",
-      },
-      {
-        q: "Will AI replace customer service agents?",
-        a: "AI is expected to handle a growing share of common issues, but Gartner predicts half of organisations planning major workforce cuts will abandon them by 2027. Most successful deployments combine automation for simple contacts with better-equipped human agents.",
-      },
-      {
-        q: "What is agent assist?",
-        a: "Agent assist uses AI to help human agents with suggested replies, summaries, tagging and policy checks. The human still sends the answer, which keeps accountability while reducing handling time.",
-      },
+      { q: "What is a good deflection rate for an AI support bot?", a: "Deflection alone is a misleading target. Measure verified resolution, meaning no repeat contact on the same issue within a set period, alongside CSAT and repeat contact rate. A lower deflection rate with high verified resolution is better than a high rate with frustrated customers." },
+      { q: "Is a company liable for what its AI chatbot says?", a: "Generally, yes. In Moffatt v. Air Canada (2024), a Canadian tribunal held the airline responsible for its chatbot's incorrect policy information. Treat AI answers as statements your business makes and ground them in approved sources." },
+      { q: "When should an AI bot hand off to a human?", a: "On complaints, cancellations, larger refunds, legal or safety topics, vulnerable or high-value customers, negative sentiment, repeated failure on the same issue, or whenever the customer asks for a person." },
+      { q: "How do you quality-check AI customer service replies?", a: "Ground answers in approved knowledge, run a test set before every change, automatically flag sensitive answers, use model-assisted scoring checked by humans, and review a weekly sample with root-cause tagging." },
+      { q: "Will AI replace customer service agents?", a: "AI is expected to handle a growing share of common issues, but Gartner predicts half of organisations planning major workforce cuts will abandon them by 2027. Most successful deployments combine automation for simple contacts with better-equipped human agents." },
+      { q: "What is agent assist?", a: "Agent assist uses AI to help human agents with suggested replies, summaries, tagging and policy checks. The human still sends the answer, which keeps accountability while reducing handling time." },
     ],
-    cta: {
-      title: "Build support automation customers do not hate",
-      text: "We design AI support with grounded answers, clean hand-offs and weekly QA, integrated with your helpdesk and order systems.",
-      href: "/ai-development/ai-agent-development",
-    },
+    cta: {"title":"Build support automation customers do not hate","text":"We design AI support with grounded answers, clean hand-offs and weekly QA, integrated with your helpdesk and order systems.","href":"/ai-development/ai-agent-development"},
   },
   {
     slug: "e-invoicing-automation-india-uae",
     title: "E-Invoicing Automation for India and the UAE: GST IRP and Peppol Guide",
     metaTitle: "E-Invoicing Automation for India and UAE (GST, Peppol)",
-    description:
-      "E-invoicing automation for SMBs: India's GST IRP rules and 30-day limit, the UAE Peppol mandate from 2027, and how to automate invoicing and reconciliation.",
-    excerpt:
-      "India's GST e-invoicing is tightening and the UAE mandate starts in January 2027. Here is what each requires, and how to automate invoicing, reporting and reconciliation instead of doing it by hand.",
+    description: "E-invoicing automation for SMBs: India's GST IRP rules and 30-day limit, the UAE Peppol mandate from 2027, and how to automate invoicing and reconciliation.",
+    excerpt: "India's GST e-invoicing is tightening and the UAE mandate starts in January 2027. Here is what each requires, and how to automate invoicing, reporting and reconciliation instead of doing it by hand.",
     category: "AI & Automation",
-    tags: ["E-Invoicing", "GST", "UAE VAT", "Finance Automation"],
-    keywords: [
-      "e-invoicing automation",
-      "gst e-invoice automation",
-      "uae e-invoicing 2027",
-      "uae e-invoicing peppol",
-      "irp e-invoice 30 days limit",
-      "accounts payable automation india",
-      "gst reconciliation automation",
-      "e-invoicing for smb",
-    ],
+    tags: ["E-Invoicing","GST","UAE VAT","Finance Automation"],
+    keywords: ["e-invoicing automation","gst e-invoice automation","uae e-invoicing 2027","uae e-invoicing peppol","irp e-invoice 30 days limit","accounts payable automation india","gst reconciliation automation","e-invoicing for smb"],
     date: "2026-11-06",
     author: "engineering",
     image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1600&q=80",
@@ -1316,57 +1107,24 @@ For hospitals, billing has additional layers such as packages and insurance; our
 
 E-invoicing in India and the UAE is converging on the same message: invoices must be structured, timely and machine-verifiable. India's 30-day reporting limit and the UAE's 2027 Peppol mandate both punish manual, month-end processes. Treat compliance as the first step of finance automation: get invoices flowing cleanly from your system of record, monitor every submission, then automate payables capture and reconciliation on the same foundation.`,
     faq: [
-      {
-        q: "Who must generate GST e-invoices in India?",
-        a: "Businesses whose aggregate turnover exceeded ₹5 crore in any financial year from 2017-18 onward must generate e-invoices for B2B invoices, credit and debit notes, and exports, subject to certain sector exemptions. The threshold applied from 1 August 2023.",
-      },
-      {
-        q: "What is the 30-day limit for e-invoices on the IRP?",
-        a: "From 1 April 2025, taxpayers with aggregate annual turnover of ₹10 crore or more cannot report an invoice to the IRP more than 30 days after its date. The IRP blocks late reporting, so invoicing processes must be timely.",
-      },
-      {
-        q: "When does e-invoicing become mandatory in the UAE?",
-        a: "Under Ministerial Decision 244 of 2025 as amended, businesses with revenue of AED 50 million or more must comply from 1 January 2027, other businesses from 1 July 2027 and government entities from 1 October 2027. A voluntary pilot began on 1 July 2026.",
-      },
-      {
-        q: "What is an Accredited Service Provider in UAE e-invoicing?",
-        a: "An ASP is a provider accredited by the UAE authorities to exchange e-invoices on the Peppol network, validate them and report data to the Federal Tax Authority. Businesses must appoint one before their mandatory date.",
-      },
-      {
-        q: "Does UAE e-invoicing apply to B2C sales?",
-        a: "Under the current decisions, B2C transactions are exempt until further notice. B2B and B2G transactions are in scope, with limited exclusions.",
-      },
-      {
-        q: "Can e-invoicing be automated in Tally or Zoho?",
-        a: "Many accounting systems support Indian e-invoicing directly or through connectors. For more complex setups, multiple entities or UAE Peppol, a separate integration layer with retries, monitoring and reconciliation is often more reliable.",
-      },
+      { q: "Who must generate GST e-invoices in India?", a: "Businesses whose aggregate turnover exceeded ₹5 crore in any financial year from 2017-18 onward must generate e-invoices for B2B invoices, credit and debit notes, and exports, subject to certain sector exemptions. The threshold applied from 1 August 2023." },
+      { q: "What is the 30-day limit for e-invoices on the IRP?", a: "From 1 April 2025, taxpayers with aggregate annual turnover of ₹10 crore or more cannot report an invoice to the IRP more than 30 days after its date. The IRP blocks late reporting, so invoicing processes must be timely." },
+      { q: "When does e-invoicing become mandatory in the UAE?", a: "Under Ministerial Decision 244 of 2025 as amended, businesses with revenue of AED 50 million or more must comply from 1 January 2027, other businesses from 1 July 2027 and government entities from 1 October 2027. A voluntary pilot began on 1 July 2026." },
+      { q: "What is an Accredited Service Provider in UAE e-invoicing?", a: "An ASP is a provider accredited by the UAE authorities to exchange e-invoices on the Peppol network, validate them and report data to the Federal Tax Authority. Businesses must appoint one before their mandatory date." },
+      { q: "Does UAE e-invoicing apply to B2C sales?", a: "Under the current decisions, B2C transactions are exempt until further notice. B2B and B2G transactions are in scope, with limited exclusions." },
+      { q: "Can e-invoicing be automated in Tally or Zoho?", a: "Many accounting systems support Indian e-invoicing directly or through connectors. For more complex setups, multiple entities or UAE Peppol, a separate integration layer with retries, monitoring and reconciliation is often more reliable." },
     ],
-    cta: {
-      title: "Automate e-invoicing and reconciliation",
-      text: "We connect your ERP or billing system to GST IRPs and UAE Peppol providers, with monitoring and reconciliation built in.",
-      href: "/ai-development/workflow-automation",
-    },
+    cta: {"title":"Automate e-invoicing and reconciliation","text":"We connect your ERP or billing system to GST IRPs and UAE Peppol providers, with monitoring and reconciliation built in.","href":"/ai-development/workflow-automation"},
   },
   {
     slug: "internal-ai-knowledge-assistant-for-sops",
     title: "Internal AI Knowledge Assistant: SOPs, HR Policies and Enterprise Search",
     metaTitle: "Internal AI Knowledge Assistant for SOPs and HR",
-    description:
-      "How to build an internal AI knowledge assistant for SOPs, HR and enterprise search: permission-aware retrieval, oversharing risks, evaluation and rollout steps.",
-    excerpt:
-      "An internal AI assistant is only as safe as your permissions and only as good as your documents. Here is how to build one employees trust, without leaking salaries or stale policies.",
+    description: "How to build an internal AI knowledge assistant for SOPs, HR and enterprise search: permission-aware retrieval, oversharing risks, evaluation and rollout steps.",
+    excerpt: "An internal AI assistant is only as safe as your permissions and only as good as your documents. Here is how to build one employees trust, without leaking salaries or stale policies.",
     category: "AI & Automation",
-    tags: ["Enterprise Search", "RAG", "Knowledge Management", "HR"],
-    keywords: [
-      "internal ai knowledge assistant",
-      "ai assistant for sops",
-      "enterprise ai search",
-      "hr policy chatbot",
-      "ai knowledge base for employees",
-      "permission aware rag",
-      "copilot oversharing",
-      "internal chatbot for company documents",
-    ],
+    tags: ["Enterprise Search","RAG","Knowledge Management","HR"],
+    keywords: ["internal ai knowledge assistant","ai assistant for sops","enterprise ai search","hr policy chatbot","ai knowledge base for employees","permission aware rag","copilot oversharing","internal chatbot for company documents"],
     date: "2026-11-06",
     author: "ai",
     image: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=1600&q=80",
@@ -1503,248 +1261,181 @@ Algon builds custom knowledge assistants through our [RAG development services](
 
 An internal AI knowledge assistant can save every employee time every day, but only if it is built on clean permissions and current documents. Enforce access at retrieval, defend against prompt injection, show sources with every answer, and measure quality with a real test set. Do the unglamorous preparation first, and the assistant becomes the most-used tool in the company rather than its newest data leak.`,
     faq: [
-      {
-        q: "What is an internal AI knowledge assistant?",
-        a: "It is an AI tool that answers employee questions using your own documents, such as SOPs, HR policies and manuals, usually through retrieval-augmented generation with citations to the source documents.",
-      },
-      {
-        q: "Can an AI assistant expose confidential company data?",
-        a: "Yes, if permissions are loose. Assistants surface anything the user technically has access to, including files shared too broadly. Audit and fix oversharing, and enforce permissions at retrieval, before rollout.",
-      },
-      {
-        q: "Is Microsoft 365 Copilot safe for HR documents?",
-        a: "It respects existing permissions, so safety depends on how well your SharePoint and OneDrive permissions are managed. Microsoft publishes an oversharing blueprint and tools such as Restricted Content Discovery to help.",
-      },
-      {
-        q: "How do you stop an AI assistant from giving outdated policy answers?",
-        a: "Archive superseded documents, assign owners and review dates, tag documents by department and location, and show the source and last-reviewed date with every answer.",
-      },
-      {
-        q: "What is permission-aware RAG?",
-        a: "Permission-aware RAG filters retrieved content by the user's identity and group memberships before the model sees it, so answers are built only from documents the user is allowed to access.",
-      },
-      {
-        q: "Should we build a custom assistant or use Copilot or Gemini?",
-        a: "If you already use Microsoft 365 or Google Workspace, their assistants are a sensible starting point after a permissions clean-up. Custom assistants make sense for specific workflows, multiple sources, data residency needs or tighter cost control.",
-      },
+      { q: "What is an internal AI knowledge assistant?", a: "It is an AI tool that answers employee questions using your own documents, such as SOPs, HR policies and manuals, usually through retrieval-augmented generation with citations to the source documents." },
+      { q: "Can an AI assistant expose confidential company data?", a: "Yes, if permissions are loose. Assistants surface anything the user technically has access to, including files shared too broadly. Audit and fix oversharing, and enforce permissions at retrieval, before rollout." },
+      { q: "Is Microsoft 365 Copilot safe for HR documents?", a: "It respects existing permissions, so safety depends on how well your SharePoint and OneDrive permissions are managed. Microsoft publishes an oversharing blueprint and tools such as Restricted Content Discovery to help." },
+      { q: "How do you stop an AI assistant from giving outdated policy answers?", a: "Archive superseded documents, assign owners and review dates, tag documents by department and location, and show the source and last-reviewed date with every answer." },
+      { q: "What is permission-aware RAG?", a: "Permission-aware RAG filters retrieved content by the user's identity and group memberships before the model sees it, so answers are built only from documents the user is allowed to access." },
+      { q: "Should we build a custom assistant or use Copilot or Gemini?", a: "If you already use Microsoft 365 or Google Workspace, their assistants are a sensible starting point after a permissions clean-up. Custom assistants make sense for specific workflows, multiple sources, data residency needs or tighter cost control." },
     ],
-    cta: {
-      title: "Build an assistant your team can trust",
-      text: "We build permission-aware knowledge assistants over your SOPs, policies and systems, with evaluation and audit built in.",
-      href: "/ai-development/rag-development-services",
-    },
+    cta: {"title":"Build an assistant your team can trust","text":"We build permission-aware knowledge assistants over your SOPs, policies and systems, with evaluation and audit built in.","href":"/ai-development/rag-development-services"},
   },
   {
     slug: "webhook-reliability-idempotency-retries",
-    title: "Webhook Reliability: Idempotency, Retries and Observability for Automations",
-    metaTitle: "Webhook Reliability: Idempotency, Retries, Observability",
-    description:
-      "Webhook reliability for business automations: at-least-once delivery, idempotency keys, retries, ordering, signatures, the outbox pattern and observability.",
-    excerpt:
-      "Most broken automations are not AI failures; they are lost, duplicated or out-of-order events. Here is how to design event-driven integrations that survive real-world delivery.",
+    title: "What Is a Webhook? How Webhooks Work, Webhook vs API, and Reliability",
+    metaTitle: "What Is a Webhook? Webhook vs API, Examples, Security",
+    description: "What is a webhook? A plain-English definition, a worked example, webhook vs API vs polling, security, and making webhooks reliable with idempotency and retries.",
+    excerpt: "A webhook is an automatic HTTP message one system sends another when something happens. Here is how webhooks work, how they differ from APIs and polling, and how to make them secure and reliable.",
     category: "Product Engineering",
-    tags: ["Webhooks", "Event-Driven Architecture", "Integration", "Reliability"],
-    keywords: [
-      "webhook reliability",
-      "webhook idempotency",
-      "webhook retries best practices",
-      "event driven architecture for business",
-      "transactional outbox pattern",
-      "webhook signature verification",
-      "at least once delivery",
-      "reliable workflow automation",
-    ],
+    tags: ["Webhooks","API Integration","Automation","Reliability"],
+    keywords: ["what is a webhook","webhook vs api","how do webhooks work","webhook example","webhook vs polling","api integration services","webhook security","webhook idempotency","webhook retries best practices"],
     date: "2026-11-06",
+    updated: "2026-11-19",
     author: "engineering",
     image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1600&q=80",
-    imageAlt: "Rows of servers in a data centre, representing reliable event-driven integrations and webhooks",
-    content: `Webhook reliability decides whether your automations can be trusted. A payment succeeds but the order is never marked paid. A customer is charged twice because a retry ran the same handler again. A shipment update arrives before the order exists and is silently dropped. None of these are exotic bugs; they are what happens when event-driven integrations are built as if the network were perfect.
+    imageAlt: "Rows of servers in a data centre, representing webhooks and API integrations passing events between systems",
+    content: `A webhook is an automatic HTTP request that one application sends to another the moment an event happens, such as a payment succeeding or a form being submitted. Instead of your system asking "anything new?" over and over, the other system tells you, in near real time, by posting a small JSON message to a URL you provide.
 
-As businesses connect more systems, payment gateways, WhatsApp, ERPs, CRMs, e-invoicing portals and AI agents, more of their operations run on events passing between services. The patterns that make this reliable are well understood: at-least-once delivery, idempotent handlers, retries with backoff, ordering tolerance, signature verification, the transactional outbox and proper observability.
+Webhooks are how payment gateways, WhatsApp, CRMs, booking tools, hospital lab systems and automation platforms like n8n notify each other. They are simple to set up and easy to get subtly wrong: duplicate deliveries, lost events and forged requests are the usual failures.
 
-This guide explains each pattern in plain terms, with checklists you can hand to your development team or automation vendor.
+This guide explains what a webhook is, walks through a real example, compares webhook vs API vs polling, covers security, and then shows the reliability patterns (idempotency, retries, signatures) that separate a demo from an integration you can trust.
 
-## How webhooks actually behave
+## What is a webhook? A simple definition
 
-A webhook is an HTTP request one system sends to another when something happens. The sender expects a fast 2xx response. If it does not get one, it retries.
+> **Definition:** A webhook is a user-defined HTTP callback: when a specific event occurs in a source system, that system sends an HTTP POST request with details of the event to a pre-registered URL (the webhook endpoint) in another system, which processes it and replies with a success status.
 
-[Stripe's webhook documentation](https://docs.stripe.com/webhooks) is a useful reference because it states the realities explicitly, and most providers behave similarly:
+In simple terms, a webhook is a "reverse API". With a normal API call, your system asks for data. With a webhook, the other system pushes data to you when something changes. That is why webhooks are often called event notifications or push notifications between servers.
 
-- **Retries:** in live mode, Stripe retries failed deliveries for up to three days with exponential backoff.
-- **Duplicates:** endpoints might occasionally receive the same event more than once; Stripe recommends logging processed event IDs and skipping repeats.
-- **No ordering guarantee:** events are not guaranteed to arrive in the order they were generated, so your handler must not depend on order.
-- **Respond quickly:** return a 2xx before any complex logic that might cause a timeout, and process events through an asynchronous queue.
-- **Verify signatures:** each event is signed with HMAC SHA-256 and a timestamp, and libraries reject events older than a tolerance (five minutes by default) to prevent replay.
+The key terms:
 
-That combination, at-least-once, unordered, retried delivery, is the normal case, not the exception. Design for it.
+- **Event:** the thing that happened, for example payment.captured or appointment.booked.
+- **Webhook URL or endpoint:** the HTTPS address on your server that receives the message.
+- **Payload:** the JSON body describing the event, with an event ID, type, timestamp and data.
+- **Signing secret:** a shared secret the sender uses to sign each message so you can prove it is genuine.
 
-> **Key takeaway:** Assume every event can arrive zero, one or several times, in any order. Exactly-once delivery is not something a sender can promise; exactly-once processing is something your receiver has to build.
+## How do webhooks work? Step by step
 
-## Idempotency: the core pattern
+1. **You register an endpoint.** In the provider's dashboard or API, you enter your URL (for example, https://example.com/webhooks/payments) and choose which events you want.
+2. **The provider gives you a secret.** It is used to sign every delivery.
+3. **An event happens.** A customer pays, a lab result is approved, a lead fills a form.
+4. **The provider sends an HTTP POST** to your URL with a JSON payload and signature headers.
+5. **Your endpoint verifies and acknowledges.** It checks the signature, stores the event and returns a 2xx status quickly.
+6. **Your system processes the event** in the background: updates the order, sends a confirmation, writes to the ERP.
+7. **If you do not answer in time, the provider retries.** Timeouts are short: GitHub, for example, expects a 2xx within 10 seconds, according to its [webhook best practices](https://docs.github.com/en/webhooks/using-webhooks/best-practices-for-using-webhooks).
 
-An operation is idempotent if doing it twice has the same effect as doing it once. For webhooks, that means:
+## A worked webhook example: online payment to confirmed order
 
-1. **Pick an idempotency key:** usually the provider's event ID. Where providers may emit two separate events for the same change, combine object ID and event type.
-2. **Record before acting:** insert the key into a processed-events table with a unique constraint, in the same database transaction as the business change.
-3. **Skip duplicates:** if the insert fails because the key exists, return 2xx and do nothing.
-4. **Make downstream calls idempotent too:** when your handler calls another API (issue a refund, create an invoice, send an e-invoice to the IRP), pass an idempotency key derived from the original event so a retry does not create a second refund or a second document.
-5. **Keep keys long enough:** at least as long as the sender's retry window, and longer for manual replays.
+A clinic sells consultation packages online through a payment gateway.
+
+1. The patient pays. The gateway sends a payment.captured webhook to the clinic's endpoint with the payment ID, amount, currency and order reference.
+2. The endpoint verifies the HMAC signature, saves the raw event and returns 200 within milliseconds.
+3. A background worker checks that the amount matches the order, marks the order paid and books the slot.
+4. The worker triggers a WhatsApp confirmation and creates the invoice.
+5. If the gateway does not get the 200 (say the server was restarting), it sends the same event again later. The worker sees the payment ID was already processed and does nothing twice.
+
+Without the webhook, the clinic would need to poll the gateway for every pending order, or a staff member would need to check payments by hand.
+
+## Webhook vs API vs polling vs WebSocket
+
+People often ask "webhook vs API: which is better?" A webhook is actually a kind of API interaction; the difference is who starts the conversation.
+
+| | API call (request-response) | Polling | Webhook | WebSocket |
+|---|---|---|---|---|
+| Who starts it | Your system asks | Your system asks on a timer | Provider pushes on event | Either side, over an open connection |
+| Timing | On demand | Delayed by the interval | Near real time | Real time |
+| Wasted requests | None | Many empty checks | None | Connection kept open |
+| Best for | Fetching or changing data | Systems with no webhooks | Server-to-server events | Live dashboards, chat, UIs |
+| Main risk | Rate limits | Cost and delay | Missed or duplicate events | Connection management |
+
+A quick arithmetic check shows why polling is wasteful. Polling one resource every minute is 1,440 requests a day, most of them returning "nothing new". Watching 500 open orders that way is 720,000 requests a day. A webhook sends one request per real event.
+
+In practice, good integrations use both: webhooks to learn that something changed, and API calls to fetch the authoritative current state before acting. Stripe recommends exactly this for out-of-order events in its [webhook documentation](https://docs.stripe.com/webhooks).
+
+> **Key takeaway:** Use an API when you need data now. Use a webhook when you need to know the moment something changes. Use polling only when the other system offers no webhooks.
+
+## Webhook security: how to trust what arrives
+
+A webhook endpoint is a public URL. Anyone who finds it can send it fake events, such as a forged "payment succeeded". The basics:
+
+- **HTTPS only.** Stripe, for example, requires TLS 1.2 or higher for live webhook endpoints.
+- **Verify the signature** over the raw request body using the signing secret (usually HMAC SHA-256), and compare in constant time.
+- **Reject stale timestamps** to stop replay attacks. Stripe's libraries default to a five-minute tolerance.
+- **Allowlist source IPs** where the provider publishes them.
+- **Rotate secrets** periodically and when staff leave; keep them out of code and URLs.
+- **Confirm high-value actions** with an API call to the source instead of trusting the payload alone.
+
+If you send webhooks to your own customers or partners, consider the open [Standard Webhooks](https://www.standardwebhooks.com/) specification. Its steering committee includes people from Zapier, Twilio, Supabase, ngrok, Kong and Svix, and it standardises signing so receivers do not have to write custom verification for every sender.
+
+## Webhook reliability: idempotency, retries and ordering
+
+Most providers deliver webhooks "at least once". Stripe states that endpoints might occasionally receive the same event more than once, that it retries failed live deliveries for up to three days with exponential backoff, and that it does not guarantee event order. Assume every event can arrive zero, one or several times, in any order.
+
+### Idempotency
+
+An operation is idempotent if doing it twice has the same effect as doing it once.
+
+1. Pick an idempotency key, usually the provider's event ID (GitHub sends it as X-GitHub-Delivery; Stripe as the event ID).
+2. Insert the key into a processed-events table with a unique constraint, in the same database transaction as the business change.
+3. If the key already exists, return 2xx and do nothing.
+4. Pass an idempotency key on downstream calls too (refunds, invoices, e-invoice submissions), so a retry never creates a second one.
 
 | Operation | Naive version | Idempotent version |
 |---|---|---|
-| Mark order paid | Set status and send confirmation | Check event processed; set status only if not already paid; send confirmation once |
-| Add loyalty points | points = points + 100 | Insert a points transaction keyed by event ID |
-| Create shipment | Call courier API | Call with idempotency key; store shipment ID against order |
-| Generate e-invoice | Submit to IRP | Check for existing IRN on invoice before submitting |
+| Mark order paid | Set status, send confirmation | Skip if event ID already processed |
+| Add loyalty points | points = points + 100 | Insert a points row keyed by event ID |
+| Create invoice | Create on every event | Check for an existing invoice per order |
+| Send WhatsApp message | Send on every event | Record message against order; send once |
 
-## Ordering: design for events arriving out of sequence
+### Retries and dead-letter queues
 
-Out-of-order delivery breaks state machines. An "invoice.paid" event can arrive before "invoice.created". Options:
+Separate acceptance from processing: verify, store, return 2xx, then process from a queue. Retry transient failures with exponential backoff and jitter. Send permanent failures to a dead-letter queue, alert a named person, and give operators a replay button.
 
-- **Fetch current state:** treat the event as a notification and fetch the latest object from the source API. Stripe's newer "thin" events are designed around this.
-- **Use versions or timestamps:** ignore updates older than what you already have, using a version number from the source where available rather than coarse timestamps.
-- **Make transitions tolerant:** allow "paid" to be recorded even if "created" has not been processed yet, and reconcile later.
-- **Park and retry:** if a dependency is missing, put the event back on a queue with a delay instead of failing.
+> **Watch out:** Retrying a handler that is not idempotent multiplies the damage. Make handlers idempotent first, then add retries.
 
-## Retries and dead-letter queues
+### Ordering and missed events
 
-On the receiving side, separate acceptance from processing:
+An invoice.paid event can arrive before invoice.created. Treat events as notifications, fetch the current object from the API, ignore updates older than what you hold, and run a daily reconciliation (for example, gateway settlements vs paid orders) to catch anything a webhook missed. When your own system emits events, use the transactional outbox pattern so a database change and its event are never out of step.
 
-1. Verify the signature, store the raw event, return 2xx.
-2. A worker processes events from a queue.
-3. On transient failure (timeout, 5xx from a downstream API), retry with exponential backoff and jitter.
-4. On permanent failure (validation error, missing reference), move the event to a dead-letter queue and alert a person.
-5. Provide a replay tool so an operator can reprocess events after fixing the cause.
+## Webhooks in no-code tools like n8n and Zapier
 
-> **Watch out:** Retrying non-idempotent handlers multiplies damage. Make handlers idempotent first, then add retries.
+n8n, Zapier and Make all offer a webhook trigger node that gives you a URL to paste into the source system. The same rules apply: add a lookup step that skips already-processed event IDs, configure retries, and build an error workflow that alerts someone. For self-hosted n8n in production, use queue mode and a persistent database. Our [n8n workflow automation guide](/blogs/workflow-automation-with-n8n) covers hosting choices. When money or compliance is involved, many teams keep the critical path in tested code and use no-code tools around it.
 
-## Sending events reliably: the transactional outbox
+## What API integration services cover
 
-When your own system emits events, for example "order paid" to fulfilment and accounting, the classic bug is the dual write: you update the database and then publish an event, and a crash between the two loses the event or publishes one for a change that rolled back.
+When companies search for API integration services, they usually need more than one webhook. A typical scope:
 
-The [transactional outbox pattern](https://microservices.io/patterns/data/transactional-outbox) fixes this. Write the business change and an outbox record in the same database transaction. A separate relay reads the outbox and publishes to a queue or webhook, marking records as sent. Because the relay can crash after publishing but before marking, it may publish twice, which is fine because consumers are idempotent.
+- **Mapping:** which events and fields move between which systems, and who owns each record.
+- **Connectors:** API clients and webhook endpoints for each system (payments, CRM, ERP, WhatsApp, e-invoicing, EHR).
+- **Reliability layer:** queues, idempotency, retries, dead-letter handling and reconciliation.
+- **Security:** secrets management, signature checks, least-privilege API keys, audit logs.
+- **Monitoring:** alerts on failures, processing lag and business mismatches, with runbooks.
+- **Healthcare standards** where relevant: HL7 v2 and FHIR R4 interfaces, covered in our [EHR integration guide](/blogs/ehr-integration-guide).
 
-## Standard formats and signatures
+Questions to ask any integration partner: Who owns each integration after go-live? How do you handle duplicate and out-of-order events? How will we know when something fails? Are the code, cloud accounts and secrets in our name? Regional rules matter too: India's DPDP Act, the UAE's data laws and DHA/DOH health rules, GDPR in the UK and EU, and HIPAA in the US all affect where integration logs that contain personal data may live.
 
-Two open efforts reduce custom work:
+## How Algon integrates systems
 
-- **CloudEvents:** a CNCF specification for describing event metadata (source, type, ID, time) consistently across systems. It [graduated within the CNCF in January 2024](https://www.cncf.io/announcements/2024/01/25/cloud-native-computing-foundation-announces-the-graduation-of-cloudevents/) and is supported by major cloud event services.
-- **Standard Webhooks:** an open specification for webhook headers (webhook-id, webhook-timestamp, webhook-signature) and HMAC signing, with libraries in many languages. If you send webhooks to customers or partners, adopting it saves them work.
+Algon is a Kochi-based engineering team building integrations for clients in India, the UAE and the USA. We start by mapping your current process and the events it depends on, then build each connector with the reliability layer included from day one: signature checks, idempotency keys, queues, retries and reconciliation.
 
-Whichever you use, the security basics are the same: HTTPS only, verify signatures over the raw request body, compare signatures in constant time, reject stale timestamps, rotate secrets, and never trust the payload alone for high-value actions; confirm with the source API.
+Every integration has a named owner, from design through monitoring. We work in short cycles, connecting one system at a time so you see a working flow early, and reuse proven modules from earlier builds for payments, messaging and healthcare data. Code, cloud accounts and secrets stay in your name, and our India base overlaps with UAE working hours and part of the US day.
 
-## Observability: knowing when things break
-
-Silent failure is the expensive kind. Instrument every integration:
-
-- **Structured logs** with event ID, type, source, correlation ID and outcome.
-- **Distributed tracing** (OpenTelemetry is the common standard) so one order can be followed across WhatsApp, payment gateway, ERP and courier.
-- **Metrics:** events received, processed, failed, retried, in dead-letter queue, and processing latency.
-- **Business-level checks:** "orders paid in gateway but not in ERP", "invoices approved without IRN after one hour".
-- **Alerts** routed to an owner, with runbooks.
-
-| Signal | Example alert |
-|---|---|
-| Dead-letter queue growth | More than 10 events in 15 minutes |
-| Processing lag | Oldest unprocessed event older than 5 minutes |
-| Signature failures | Spike may mean secret rotation issue or attack |
-| Business mismatch | Gateway successes not matched to orders after 30 minutes |
-| Provider disabled endpoint | Webhook endpoint marked failing by sender |
-
-## Where no-code automation tools fit
-
-Tools like n8n, Zapier and Make are excellent for connecting systems quickly. The same rules apply: check whether the tool deduplicates triggers, configure retries, add an idempotency check (a lookup against a table before acting), and set up error workflows that alert someone. For self-hosted n8n, use queue mode and a persistent database for production. Our [n8n workflow automation guide](/blogs/workflow-automation-with-n8n) covers hosting choices. When volume, money or compliance is involved, consider moving the critical path into code with proper tests, and keep the no-code tool for the surrounding steps.
-
-## Applying this to common Indian and UAE integrations
-
-- **UPI and card payments:** verify gateway signatures and amounts, key on gateway payment ID, reconcile daily. See [WhatsApp commerce and UPI payments](/blogs/whatsapp-commerce-upi-payments-automation).
-- **GST e-invoicing and UAE Peppol:** never submit the same invoice twice; check for an existing IRN or document ID before retrying. See [e-invoicing automation](/blogs/e-invoicing-automation-india-uae).
-- **Hospital integrations:** lab results, PACS and insurance updates have the same delivery issues; our [HL7 and FHIR integration guide](/blogs/hl7-fhir-integration-guide) covers healthcare messaging.
-- **AI agents:** an agent calling tools is just another event producer; give its actions idempotency keys too.
-
-## A worked example: payment to invoice
-
-Consider an order paid by UPI through a payment gateway, which must update the order, generate a GST invoice and notify the customer.
-
-1. The gateway sends a "payment captured" webhook. The endpoint verifies the signature, stores the raw event and returns 200 within milliseconds.
-2. A worker picks up the event. It inserts the gateway's event ID into the processed-events table in the same transaction that marks the order paid and writes an outbox record "order.paid".
-3. If the gateway retries the same event, the insert fails on the unique key, and the worker simply acknowledges it.
-4. The outbox relay publishes "order.paid". The invoicing service consumes it, checks whether an invoice already exists for this order, and only then creates one and requests an IRN, passing the order ID as its own idempotency reference.
-5. The notification service consumes the same event and sends one WhatsApp utility message, recording the message against the order so a replay does not send a second one.
-6. A nightly job compares gateway settlements with paid orders and invoices, and alerts finance to anything unmatched.
-
-Each step can fail and be retried safely. That is the whole point: no step assumes the previous one ran exactly once.
-
-## Checklist for your next integration
-
-1. Endpoint verifies signatures on the raw body and rejects stale timestamps.
-2. Endpoint stores the raw event and returns 2xx quickly.
-3. Processing happens asynchronously from a queue.
-4. Every handler is idempotent with a unique processed-events key.
-5. Downstream API calls carry idempotency keys.
-6. Handlers tolerate out-of-order events.
-7. Retries use backoff with jitter; permanent failures go to a dead-letter queue.
-8. Outgoing events use the transactional outbox.
-9. Logs, traces and metrics carry event and correlation IDs.
-10. Business-level reconciliation runs daily with alerts.
-
-Algon builds integrations this way across [Node.js](/product-engineering/node-js) and [Python](/product-engineering/python) services, on [AWS and cloud](/product-engineering/aws-and-cloud) infrastructure, as part of our [full-stack development](/product-engineering/full-stack-development) work.
+For example, our [admissions follow-up automation](/work/admissions-follow-up-automation) uses event-driven follow-ups that replaced about four hours a day of manual chasing. Inside hospitals, the same patterns connect billing, lab and pharmacy modules, as in the [hospital OS billing, admin and analytics](/work/hospital-os-billing-admin-analytics) build. See our [workflow automation services](/ai-development/workflow-automation) and, for hospitals and clinics, our [healthcare integration services](/healthcare/healthcare-integration).
 
 ## Conclusion
 
-Reliable automation is mostly about handling the boring failures well: duplicates, retries, out-of-order events and silent errors. Build idempotent handlers, separate acceptance from processing, use the outbox for events you send, verify every signature and instrument everything. With those patterns in place, adding the next integration or AI agent becomes routine rather than risky.`,
+A webhook is a simple idea: the system where something happened tells your system immediately, with an HTTP POST. Compared with polling, it is faster and far cheaper; compared with an API call, it reverses who starts the conversation, and the best integrations use both.
+
+Making webhooks dependable is where the work is. Verify every signature, acknowledge fast and process from a queue, make every handler idempotent, retry with backoff, tolerate out-of-order events and reconcile daily. With those habits, connecting the next system or AI agent becomes routine. Related reading: [AI workflow automation tools](/blogs/ai-workflow-automation-tools).`,
     faq: [
-      {
-        q: "What is webhook idempotency?",
-        a: "Webhook idempotency means processing the same event more than once has the same effect as processing it once. It is usually implemented by storing each event ID with a unique constraint and skipping events already processed.",
-      },
-      {
-        q: "Why do I receive duplicate webhooks?",
-        a: "Most providers deliver at least once and retry when they do not receive a timely 2xx response, so the same event can arrive multiple times. Some providers may also generate separate events for the same change.",
-      },
-      {
-        q: "How long do providers retry failed webhooks?",
-        a: "It varies by provider. Stripe, for example, retries live-mode deliveries for up to three days with exponential backoff. Check each provider's documentation and keep idempotency records at least that long.",
-      },
-      {
-        q: "What is the transactional outbox pattern?",
-        a: "It writes a business change and an outgoing event record in the same database transaction, then a separate relay publishes the event. This avoids losing events or publishing events for changes that rolled back.",
-      },
-      {
-        q: "How do I verify a webhook is genuine?",
-        a: "Verify the HMAC signature over the raw request body with the shared secret, compare in constant time, reject old timestamps to prevent replay, use HTTPS, and for high-value actions confirm the state with the provider's API.",
-      },
-      {
-        q: "Are no-code tools like n8n or Zapier reliable for payments?",
-        a: "They can be, with care: add idempotency checks, retries and error alerts. For high-volume or high-value flows, many teams keep the critical path in tested code and use no-code tools for surrounding steps.",
-      },
+      { q: "What is a webhook in simple terms?", a: "A webhook is an automatic message one app sends to another when something happens, like a payment succeeding. The sending app makes an HTTP POST request with the event details to a URL you registered, so you learn about the change immediately without asking." },
+      { q: "What is the difference between a webhook and an API?", a: "With an API call, your system requests data when it wants it. With a webhook, the other system pushes data to you when an event occurs. Webhooks are event-driven and near real time; most good integrations use webhooks for notification and API calls to fetch current state." },
+      { q: "Is a webhook better than polling?", a: "Usually, yes. Polling one resource every minute makes 1,440 requests a day, most returning nothing new, and still lags by up to a minute. A webhook sends one request per real event. Polling remains useful as a fallback or when a system offers no webhooks." },
+      { q: "What is a webhook URL?", a: "A webhook URL, or endpoint, is the HTTPS address on your server where a provider sends event notifications. You register it in the provider's dashboard or API and choose which events should be sent to it." },
+      { q: "How do I secure a webhook?", a: "Use HTTPS, verify the HMAC signature over the raw request body with the shared secret, compare signatures in constant time, reject old timestamps to prevent replay, allowlist provider IPs where published, rotate secrets, and confirm high-value actions with the provider's API." },
+      { q: "Why do I receive duplicate webhooks?", a: "Most providers deliver at least once and retry when they do not get a timely 2xx response, so the same event can arrive several times. Store each event ID with a unique constraint and skip events you have already processed." },
+      { q: "How long do providers retry failed webhooks?", a: "It varies. Stripe retries live-mode deliveries for up to three days with exponential backoff, while GitHub expects a response within 10 seconds and relies on manual redelivery for failures. Check each provider's documentation and keep idempotency records at least as long as its retry window." },
     ],
-    cta: {
-      title: "Make your integrations dependable",
-      text: "We design and build event-driven integrations with idempotency, retries and observability, so your automations do not fail silently.",
-      href: "/product-engineering/full-stack-development",
-    },
+    cta: {"title":"Need your systems talking to each other reliably?","text":"We build API and webhook integrations with signatures, idempotency, retries and monitoring built in, so your automations never fail silently.","href":"/ai-development/workflow-automation"},
   },
   {
     slug: "low-code-ai-app-builders-limits",
     title: "Low-Code and AI App Builders: Where They Work and Where They Break",
     metaTitle: "Low-Code and AI App Builders: Where They Work and Break",
-    description:
-      "Low-code and AI app builders are great for prototypes. Where they work, where they break on security and scale, and when to move to custom code instead.",
-    excerpt:
-      "AI app builders can produce a working app in an afternoon. Here is where that is genuinely useful, the security and scaling failures seen in 2025, and how to decide when to move to custom code.",
+    description: "Low-code and AI app builders are great for prototypes. Where they work, where they break on security and scale, and when to move to custom code instead.",
+    excerpt: "AI app builders can produce a working app in an afternoon. Here is where that is genuinely useful, the security and scaling failures seen in 2025, and how to decide when to move to custom code.",
     category: "Product Engineering",
-    tags: ["Low-Code", "No-Code", "AI App Builders", "MVP"],
-    keywords: [
-      "low code ai app builders",
-      "vibe coding risks",
-      "lovable vs custom development",
-      "no code app limitations",
-      "ai app builder security",
-      "when to move from no code to custom code",
-      "low code vs custom software",
-      "prototype to production app",
-    ],
+    tags: ["Low-Code","No-Code","AI App Builders","MVP"],
+    keywords: ["low code ai app builders","vibe coding risks","lovable vs custom development","no code app limitations","ai app builder security","when to move from no code to custom code","low code vs custom software","prototype to production app"],
     date: "2026-11-06",
     author: "engineering",
     image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1600&q=80",
@@ -1889,36 +1580,14 @@ Algon often takes over AI-built prototypes and turns them into production system
 
 Low-code and AI app builders are excellent at turning ideas into something people can click, quickly and cheaply. They are not, by themselves, a way to build secure, scalable products that handle real money or personal data. Use them for prototypes, internal tools and validation. Put a security review and a human owner in place before real users arrive. And when the signals appear, move the critical parts to engineered code, using the prototype as your best specification.`,
     faq: [
-      {
-        q: "Are AI app builders like Lovable or Bolt safe for production?",
-        a: "They can be part of a production path, but not by default. Generated apps often have weak security defaults such as missing row-level security. Get a security review, separate development and production, and keep secrets server-side before using real data.",
-      },
-      {
-        q: "What is vibe coding?",
-        a: "Vibe coding is building software by describing what you want to an AI tool and accepting the generated code, often without reading it in detail. It is fast for prototypes but risky for production without review and testing.",
-      },
-      {
-        q: "What are the limitations of low-code platforms?",
-        a: "Common limits include complex business logic, performance at scale, integration with specialised systems, platform lock-in and per-user costs that grow with usage. They work best for internal tools and simple apps.",
-      },
-      {
-        q: "When should I move from no-code to custom development?",
-        a: "When the app handles payments or personal data, users grow into the hundreds or thousands, changes keep breaking things, platform fees exceed engineering costs, or customers and investors require security reviews.",
-      },
-      {
-        q: "Can an AI-built prototype be turned into a real product?",
-        a: "Often yes. The validated user flows and parts of the front end can be kept, while the data model, backend and security are rebuilt or hardened by engineers. The prototype serves as a detailed specification.",
-      },
-      {
-        q: "Is low-code cheaper than custom software?",
-        a: "Initially, usually yes. Over time, per-user fees, workarounds and rework can exceed the cost of custom code. Compare total cost over three years, including the cost of migrating off the platform.",
-      },
+      { q: "Are AI app builders like Lovable or Bolt safe for production?", a: "They can be part of a production path, but not by default. Generated apps often have weak security defaults such as missing row-level security. Get a security review, separate development and production, and keep secrets server-side before using real data." },
+      { q: "What is vibe coding?", a: "Vibe coding is building software by describing what you want to an AI tool and accepting the generated code, often without reading it in detail. It is fast for prototypes but risky for production without review and testing." },
+      { q: "What are the limitations of low-code platforms?", a: "Common limits include complex business logic, performance at scale, integration with specialised systems, platform lock-in and per-user costs that grow with usage. They work best for internal tools and simple apps." },
+      { q: "When should I move from no-code to custom development?", a: "When the app handles payments or personal data, users grow into the hundreds or thousands, changes keep breaking things, platform fees exceed engineering costs, or customers and investors require security reviews." },
+      { q: "Can an AI-built prototype be turned into a real product?", a: "Often yes. The validated user flows and parts of the front end can be kept, while the data model, backend and security are rebuilt or hardened by engineers. The prototype serves as a detailed specification." },
+      { q: "Is low-code cheaper than custom software?", a: "Initially, usually yes. Over time, per-user fees, workarounds and rework can exceed the cost of custom code. Compare total cost over three years, including the cost of migrating off the platform." },
     ],
-    cta: {
-      title: "Turn your prototype into a production product",
-      text: "We harden or rebuild AI-built and low-code apps into secure, scalable products, keeping what your users already validated.",
-      href: "/product-engineering/mvp-development",
-    },
+    cta: {"title":"Turn your prototype into a production product","text":"We harden or rebuild AI-built and low-code apps into secure, scalable products, keeping what your users already validated.","href":"/product-engineering/mvp-development"},
   },
 ]
 export default posts

@@ -31,6 +31,7 @@ export async function generateMetadata({ params }) {
     openGraph: {
       ...meta.openGraph,
       publishedTime: post.date,
+      ...(post.updated ? { modifiedTime: post.updated } : {}),
       section: post.category,
       tags: post.tags,
     },
@@ -50,7 +51,7 @@ function postJsonLd(post) {
       mainEntityOfPage: url,
       image: post.image,
       datePublished: post.date,
-      dateModified: post.date,
+      dateModified: post.updated || post.date,
       articleSection: post.category,
       keywords: post.keywords?.join(", "),
       wordCount: post.words,

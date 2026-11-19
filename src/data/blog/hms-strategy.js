@@ -4,21 +4,11 @@ const posts = [
     slug: "nabh-compliant-hospital-management-software",
     title: "NABH Compliant Hospital Management Software: What It Must Do",
     metaTitle: "NABH Compliant Hospital Management Software Guide",
-    description:
-      "What NABH compliant hospital management software must actually do: records, consent, MLC, audit trails and quality indicators, plus a checklist for buyers.",
-    excerpt:
-      "NABH accreditation belongs to hospitals, not software. Here is what NABH standards actually need from your hospital management software, and how to check a vendor's claims.",
+    description: "What NABH compliant hospital management software must actually do: records, consent, MLC, audit trails and quality indicators, plus a checklist for buyers.",
+    excerpt: "NABH accreditation belongs to hospitals, not software. Here is what NABH standards actually need from your hospital management software, and how to check a vendor's claims.",
     category: "Hospital Management",
-    tags: ["NABH", "Accreditation", "HMS", "Quality"],
-    keywords: [
-      "nabh compliant hospital management software",
-      "nabh software for hospitals",
-      "nabh accreditation software",
-      "nabh 6th edition standards",
-      "nabh quality indicators software",
-      "hospital audit trail software",
-      "nabh documentation requirements",
-    ],
+    tags: ["NABH","Accreditation","HMS","Quality"],
+    keywords: ["nabh compliant hospital management software","nabh software for hospitals","nabh accreditation software","nabh 6th edition standards","nabh quality indicators software","hospital audit trail software","nabh documentation requirements"],
     date: "2026-10-30",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1600&q=80",
@@ -166,58 +156,24 @@ NABH compliant hospital management software is not a badge on a brochure. It is 
 
 If you are planning accreditation and want software shaped around your actual NABH documentation, talk to us through the [contact page](/contact).`,
     faq: [
-      {
-        q: "Is there any NABH certified hospital management software?",
-        a: "NABH hospital accreditation is granted to hospitals, not software. Separately, since September 2024 NABH has offered a certification for HIS and EMR products under its Digital Health Standards, at Basic and Advanced levels. A certified product can help, but the hospital still has to meet the accreditation standards itself through its records, consent, audit trails and quality indicators.",
-      },
-      {
-        q: "Which edition of NABH standards applies to hospitals now?",
-        a: "Hospitals are assessed against the 6th edition of the NABH hospital accreditation standards, effective from 1 January 2025 and organised into ten chapters. Always check the NABH website for the latest edition and any updates before you prepare.",
-      },
-      {
-        q: "Does NABH require an electronic medical record?",
-        a: "NABH does not mandate a specific EMR product. It requires complete, authenticated, retrievable and secure medical records. An EMR makes these requirements much easier to meet and audit, but well-run paper records can also be compliant.",
-      },
-      {
-        q: "What quality indicators can hospital software calculate automatically?",
-        a: "Common ones include time for initial assessment, OPD waiting time, medication errors, consent completeness, return to ICU, infection rates and discharge turnaround time, provided the underlying data is captured in structured fields.",
-      },
-      {
-        q: "How should MLC cases be handled in hospital software?",
-        a: "The system should assign an MLC number, record police intimation details, restrict access to authorised staff, keep a register, and log every view or edit in an audit trail so the record can be produced intact if required.",
-      },
-      {
-        q: "How long before an NABH assessment should we implement software?",
-        a: "Ideally six months or more, so that the system holds enough clean data to show consistent practice and quality indicator trends by the time assessors arrive.",
-      },
+      { q: "Is there any NABH certified hospital management software?", a: "NABH hospital accreditation is granted to hospitals, not software. Separately, since September 2024 NABH has offered a certification for HIS and EMR products under its Digital Health Standards, at Basic and Advanced levels. A certified product can help, but the hospital still has to meet the accreditation standards itself through its records, consent, audit trails and quality indicators." },
+      { q: "Which edition of NABH standards applies to hospitals now?", a: "Hospitals are assessed against the 6th edition of the NABH hospital accreditation standards, effective from 1 January 2025 and organised into ten chapters. Always check the NABH website for the latest edition and any updates before you prepare." },
+      { q: "Does NABH require an electronic medical record?", a: "NABH does not mandate a specific EMR product. It requires complete, authenticated, retrievable and secure medical records. An EMR makes these requirements much easier to meet and audit, but well-run paper records can also be compliant." },
+      { q: "What quality indicators can hospital software calculate automatically?", a: "Common ones include time for initial assessment, OPD waiting time, medication errors, consent completeness, return to ICU, infection rates and discharge turnaround time, provided the underlying data is captured in structured fields." },
+      { q: "How should MLC cases be handled in hospital software?", a: "The system should assign an MLC number, record police intimation details, restrict access to authorised staff, keep a register, and log every view or edit in an audit trail so the record can be produced intact if required." },
+      { q: "How long before an NABH assessment should we implement software?", a: "Ideally six months or more, so that the system holds enough clean data to show consistent practice and quality indicator trends by the time assessors arrive." },
     ],
-    cta: {
-      title: "Preparing for NABH?",
-      text: "We build hospital systems around your NABH documentation, so the evidence is created as staff work, not in the last month.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Preparing for NABH?","text":"We build hospital systems around your NABH documentation, so the evidence is created as staff work, not in the last month.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "abdm-integration-hospital-software",
     title: "ABDM Integration for Hospital Software: ABHA, HFR and M1-M3 Explained",
     metaTitle: "ABDM Integration for Hospitals: ABHA, HFR, M1-M3",
-    description:
-      "A practical guide to ABDM integration for hospital software: ABHA creation and linking, HFR, HPR, Scan and Share, M1-M3 milestones and the incentive scheme.",
-    excerpt:
-      "What ABDM integration really involves for a hospital: registries, ABHA, Scan and Share, the M1, M2 and M3 milestones, and how to plan the work.",
+    description: "A practical guide to ABDM integration for hospital software: ABHA creation and linking, HFR, HPR, Scan and Share, M1-M3 milestones and the incentive scheme.",
+    excerpt: "What ABDM integration really involves for a hospital: registries, ABHA, Scan and Share, the M1, M2 and M3 milestones, and how to plan the work.",
     category: "Hospital Management",
-    tags: ["ABDM", "ABHA", "Interoperability", "HMS"],
-    keywords: [
-      "abdm integration",
-      "abdm integration hospital software",
-      "abha integration",
-      "abha number hospital",
-      "abdm m1 m2 m3 milestones",
-      "health facility registry hfr",
-      "healthcare professionals registry hpr",
-      "scan and share abdm",
-      "digital health incentive scheme",
-    ],
+    tags: ["ABDM","ABHA","Interoperability","HMS"],
+    keywords: ["abdm integration","abdm integration hospital software","abha integration","abha number hospital","abdm m1 m2 m3 milestones","health facility registry hfr","healthcare professionals registry hpr","scan and share abdm","digital health incentive scheme"],
     date: "2026-10-22",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1600&q=80",
@@ -362,57 +318,24 @@ ABDM integration is worth doing properly. M1 and Scan and Share can shorten your
 
 Algon builds ABDM-ready flows into the custom [hospital management system](/healthcare/hospital-management-system) projects we deliver from Kochi. If you want to understand what it would take for your hospital, [contact us](/contact) and we can walk through your current registration and records setup.`,
     faq: [
-      {
-        q: "What is ABDM integration in hospital software?",
-        a: "It is the work of connecting hospital software to the Ayushman Bharat Digital Mission so it can create and link ABHA, register as part of HFR, share records with patient consent and, optionally, view records from other facilities.",
-      },
-      {
-        q: "What are M1, M2 and M3 in ABDM?",
-        a: "They are integration milestones. M1 covers ABHA creation, verification and linking. M2 makes the facility a Health Information Provider that links and shares records with consent. M3 makes it a Health Information User that can request and view records.",
-      },
-      {
-        q: "Is ABHA mandatory for patients at a hospital?",
-        a: "ABHA is voluntary for patients. Hospitals should offer to create or link ABHA, but care must not be denied because a patient does not have or does not want one.",
-      },
-      {
-        q: "What is Scan and Share?",
-        a: "A feature where a patient scans a QR code at the hospital using an ABHA-enabled app, sharing their profile so the hospital can register them and issue a token without manual form filling.",
-      },
-      {
-        q: "What is the difference between HFR and HPR?",
-        a: "HFR is the Health Facility Registry, listing verified healthcare facilities. HPR is the Healthcare Professionals Registry, listing verified doctors, nurses and other professionals.",
-      },
-      {
-        q: "How much can a hospital earn under the Digital Health Incentive Scheme?",
-        a: "Incentives depend on the number of eligible digital transactions above a baseline, and the rules and amounts have changed over time. Check the current DHIS guidelines on the official ABDM website for exact figures.",
-      },
+      { q: "What is ABDM integration in hospital software?", a: "It is the work of connecting hospital software to the Ayushman Bharat Digital Mission so it can create and link ABHA, register as part of HFR, share records with patient consent and, optionally, view records from other facilities." },
+      { q: "What are M1, M2 and M3 in ABDM?", a: "They are integration milestones. M1 covers ABHA creation, verification and linking. M2 makes the facility a Health Information Provider that links and shares records with consent. M3 makes it a Health Information User that can request and view records." },
+      { q: "Is ABHA mandatory for patients at a hospital?", a: "ABHA is voluntary for patients. Hospitals should offer to create or link ABHA, but care must not be denied because a patient does not have or does not want one." },
+      { q: "What is Scan and Share?", a: "A feature where a patient scans a QR code at the hospital using an ABHA-enabled app, sharing their profile so the hospital can register them and issue a token without manual form filling." },
+      { q: "What is the difference between HFR and HPR?", a: "HFR is the Health Facility Registry, listing verified healthcare facilities. HPR is the Healthcare Professionals Registry, listing verified doctors, nurses and other professionals." },
+      { q: "How much can a hospital earn under the Digital Health Incentive Scheme?", a: "Incentives depend on the number of eligible digital transactions above a baseline, and the rules and amounts have changed over time. Check the current DHIS guidelines on the official ABDM website for exact figures." },
     ],
-    cta: {
-      title: "Planning ABDM integration?",
-      text: "We build ABHA, Scan and Share and consent-based record sharing into hospital systems, starting with your registration desk.",
-      href: "/healthcare/healthcare-integration",
-    },
+    cta: {"title":"Planning ABDM integration?","text":"We build ABHA, Scan and Share and consent-based record sharing into hospital systems, starting with your registration desk.","href":"/healthcare/healthcare-integration"},
   },
   {
     slug: "hospital-insurance-tpa-claims-management",
     title: "TPA Management in Hospitals: Pre-Auth to Claim Settlement",
     metaTitle: "TPA Management in Hospitals: Pre-Auth to Settlement",
-    description:
-      "A practical guide to TPA management in hospitals: pre-authorisation, enhancements, discharge approval, claim submission, NHCX, PMJAY and cutting denials.",
-    excerpt:
-      "How hospitals can run cashless insurance, TPA and PMJAY claims without delayed discharges, missing documents and unexplained deductions.",
+    description: "A practical guide to TPA management in hospitals: pre-authorisation, enhancements, discharge approval, claim submission, NHCX, PMJAY and cutting denials.",
+    excerpt: "How hospitals can run cashless insurance, TPA and PMJAY claims without delayed discharges, missing documents and unexplained deductions.",
     category: "Hospital Management",
-    tags: ["TPA", "Insurance", "PMJAY", "Billing"],
-    keywords: [
-      "tpa management in hospitals",
-      "hospital insurance claim management",
-      "cashless pre authorization process",
-      "tpa claim submission",
-      "nhcx hospital integration",
-      "pmjay claim process hospital",
-      "insurance desk hospital software",
-      "claim denial management",
-    ],
+    tags: ["TPA","Insurance","PMJAY","Billing"],
+    keywords: ["tpa management in hospitals","hospital insurance claim management","cashless pre authorization process","tpa claim submission","nhcx hospital integration","pmjay claim process hospital","insurance desk hospital software","claim denial management"],
     date: "2026-10-15",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1600&q=80",
@@ -555,57 +478,24 @@ TPA management in hospitals is a pipeline of hand-offs, and it rewards hospitals
 
 Algon builds insurance desks into the hospital operating systems we deliver, so the doctor, billing and insurance teams work from the same claim. If claims are slowing your discharges, [contact us](/contact) and we can map where the time goes.`,
     faq: [
-      {
-        q: "What is TPA management in hospitals?",
-        a: "It is the process of handling cashless insurance claims through third party administrators and insurers, from eligibility check and pre-authorisation to enhancements, discharge approval, claim submission and settlement.",
-      },
-      {
-        q: "How long should cashless pre-authorisation take?",
-        a: "IRDAI's 2024 master circular on health insurance expects insurers to decide on cashless pre-authorisation requests within about an hour and complete final discharge authorisation within three hours, provided the hospital sends complete information.",
-      },
-      {
-        q: "What is NHCX?",
-        a: "The National Health Claims Exchange is a platform developed by the National Health Authority to exchange claim information between hospitals, insurers and TPAs in a standard digital format.",
-      },
-      {
-        q: "Why do insured patients wait so long at discharge?",
-        a: "Usually because the final bill or discharge summary is prepared late, documents are missing, or enhancements were not requested during the stay. Starting discharge preparation the evening before reduces the wait.",
-      },
-      {
-        q: "How are PMJAY claims different from private insurance claims?",
-        a: "PMJAY uses fixed health benefit packages, a dedicated transaction management system for pre-auth and claims, and specific documentation requirements, instead of itemised tariffs and individual TPA portals.",
-      },
-      {
-        q: "What are the most common reasons for claim deductions?",
-        a: "Non-payable items under the policy, room rent capping, charges above the agreed tariff, and missing or inconsistent documents.",
-      },
+      { q: "What is TPA management in hospitals?", a: "It is the process of handling cashless insurance claims through third party administrators and insurers, from eligibility check and pre-authorisation to enhancements, discharge approval, claim submission and settlement." },
+      { q: "How long should cashless pre-authorisation take?", a: "IRDAI's 2024 master circular on health insurance expects insurers to decide on cashless pre-authorisation requests within about an hour and complete final discharge authorisation within three hours, provided the hospital sends complete information." },
+      { q: "What is NHCX?", a: "The National Health Claims Exchange is a platform developed by the National Health Authority to exchange claim information between hospitals, insurers and TPAs in a standard digital format." },
+      { q: "Why do insured patients wait so long at discharge?", a: "Usually because the final bill or discharge summary is prepared late, documents are missing, or enhancements were not requested during the stay. Starting discharge preparation the evening before reduces the wait." },
+      { q: "How are PMJAY claims different from private insurance claims?", a: "PMJAY uses fixed health benefit packages, a dedicated transaction management system for pre-auth and claims, and specific documentation requirements, instead of itemised tariffs and individual TPA portals." },
+      { q: "What are the most common reasons for claim deductions?", a: "Non-payable items under the policy, room rent capping, charges above the agreed tariff, and missing or inconsistent documents." },
     ],
-    cta: {
-      title: "Insurance claims slowing discharge?",
-      text: "We build insurance desks where doctors, billing and the TPA team work from one claim, with every document and deadline visible.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Insurance claims slowing discharge?","text":"We build insurance desks where doctors, billing and the TPA team work from one claim, with every document and deadline visible.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "emr-software-for-hospitals-in-india",
     title: "EMR Software for Hospitals in India: A Practical 2026 Guide",
     metaTitle: "EMR Software for Hospitals in India (2026 Guide)",
-    description:
-      "EMR software in India explained for hospitals: EMR vs paper, templates, MoHFW EHR Standards, ABDM readiness and how to get doctors to actually use it.",
-    excerpt:
-      "What hospital EMR software in India should include, which standards matter, and how to win doctor adoption instead of fighting it.",
+    description: "EMR software in India explained for hospitals: EMR vs paper, templates, MoHFW EHR Standards, ABDM readiness and how to get doctors to actually use it.",
+    excerpt: "What hospital EMR software in India should include, which standards matter, and how to win doctor adoption instead of fighting it.",
     category: "Hospital Management",
-    tags: ["EMR", "EHR", "Doctors", "Standards"],
-    keywords: [
-      "emr software india",
-      "emr software for hospitals",
-      "electronic medical records india",
-      "ehr standards india 2016",
-      "hospital emr system",
-      "emr templates for doctors",
-      "emr vs paper records",
-      "doctor emr adoption",
-    ],
+    tags: ["EMR","EHR","Doctors","Standards"],
+    keywords: ["emr software india","emr software for hospitals","electronic medical records india","ehr standards india 2016","hospital emr system","emr templates for doctors","emr vs paper records","doctor emr adoption"],
     date: "2026-10-08",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1504439468489-c8920d796a29?w=1600&q=80",
@@ -742,56 +632,24 @@ The best EMR software in India for your hospital is not the one with the longest
 
 Algon designs EMR flows as part of the custom [hospital management system](/healthcare/hospital-management-system) projects we build, starting with how your doctors already work. You can see one example in our [patient records and OPD case study](/work/hospital-os-patient-records-opd).`,
     faq: [
-      {
-        q: "What is the difference between EMR and EHR?",
-        a: "An EMR is the clinical record of a patient within one organisation. An EHR is generally designed to be shared across organisations and to follow the patient over time. In India, ABDM links EMR data from many facilities into a shareable health record.",
-      },
-      {
-        q: "Is EMR mandatory for hospitals in India?",
-        a: "There is no general legal mandate for every hospital to use EMR. However, NABH, ABDM, insurers and some state and central schemes increasingly expect digital, structured records, which makes EMR the practical choice.",
-      },
-      {
-        q: "What are the EHR Standards for India?",
-        a: "Guidelines published by the Ministry of Health and Family Welfare, first in 2013 and revised in 2016, recommending standards such as ICD-10, SNOMED CT, LOINC, DICOM and HL7, along with principles for privacy, security and retention.",
-      },
-      {
-        q: "How do we get senior doctors to use EMR?",
-        a: "Build specialty templates with them, start with willing departments, provide assistants or AI documentation support early, make results review faster than paper, and fix their feedback quickly.",
-      },
-      {
-        q: "Can EMR software work without internet?",
-        a: "On-premise EMRs work on the local network without internet. Cloud EMRs need internet, so hospitals should keep a backup connection and paper downtime forms for outages.",
-      },
-      {
-        q: "How long does it take to implement EMR in a hospital?",
-        a: "A phased rollout from OPD to IPD and nursing typically takes several months, depending on the number of specialties, integrations and how much template work is needed.",
-      },
+      { q: "What is the difference between EMR and EHR?", a: "An EMR is the clinical record of a patient within one organisation. An EHR is generally designed to be shared across organisations and to follow the patient over time. In India, ABDM links EMR data from many facilities into a shareable health record." },
+      { q: "Is EMR mandatory for hospitals in India?", a: "There is no general legal mandate for every hospital to use EMR. However, NABH, ABDM, insurers and some state and central schemes increasingly expect digital, structured records, which makes EMR the practical choice." },
+      { q: "What are the EHR Standards for India?", a: "Guidelines published by the Ministry of Health and Family Welfare, first in 2013 and revised in 2016, recommending standards such as ICD-10, SNOMED CT, LOINC, DICOM and HL7, along with principles for privacy, security and retention." },
+      { q: "How do we get senior doctors to use EMR?", a: "Build specialty templates with them, start with willing departments, provide assistants or AI documentation support early, make results review faster than paper, and fix their feedback quickly." },
+      { q: "Can EMR software work without internet?", a: "On-premise EMRs work on the local network without internet. Cloud EMRs need internet, so hospitals should keep a backup connection and paper downtime forms for outages." },
+      { q: "How long does it take to implement EMR in a hospital?", a: "A phased rollout from OPD to IPD and nursing typically takes several months, depending on the number of specialties, integrations and how much template work is needed." },
     ],
-    cta: {
-      title: "Want an EMR your doctors will use?",
-      text: "We build specialty templates with your doctors and connect the EMR to lab, pharmacy, billing and ABDM.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Want an EMR your doctors will use?","text":"We build specialty templates with your doctors and connect the EMR to lab, pharmacy, billing and ABDM.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "hms-vs-emr-vs-hospital-erp",
     title: "HMS vs EMR vs Hospital ERP: Which One Does Your Hospital Need?",
     metaTitle: "HMS vs EMR vs Hospital ERP: What's the Difference?",
-    description:
-      "HMS vs EMR vs hospital ERP explained with a side-by-side table: what each covers, who uses it, how they overlap and which combination suits your hospital.",
-    excerpt:
-      "Three terms, a lot of overlap. A plain comparison of hospital management systems, EMRs and hospital ERPs, and how to decide what you actually need.",
+    description: "HMS vs EMR vs hospital ERP explained with a side-by-side table: what each covers, who uses it, how they overlap and which combination suits your hospital.",
+    excerpt: "Three terms, a lot of overlap. A plain comparison of hospital management systems, EMRs and hospital ERPs, and how to decide what you actually need.",
     category: "Hospital Management",
-    tags: ["HMS", "EMR", "ERP", "Comparison"],
-    keywords: [
-      "hms vs emr",
-      "hospital erp",
-      "hms vs erp",
-      "emr vs hms difference",
-      "hospital erp software india",
-      "hospital information system vs emr",
-      "what is hospital erp",
-    ],
+    tags: ["HMS","EMR","ERP","Comparison"],
+    keywords: ["hms vs emr","hospital erp","hms vs erp","emr vs hms difference","hospital erp software india","hospital information system vs emr","what is hospital erp"],
     date: "2026-10-01",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=1600&q=80",
@@ -915,447 +773,375 @@ The HMS vs EMR vs hospital ERP question has a simple core. EMR is the clinical r
 
 If you are unsure which combination fits your hospital, [talk to us](/contact). We are happy to map your current systems and gaps before you buy anything.`,
     faq: [
-      {
-        q: "What is the difference between HMS and EMR?",
-        a: "An EMR records clinical information such as notes, orders, results and prescriptions. An HMS runs hospital operations such as registration, OPD, IPD, beds, pharmacy, billing and discharge, and usually includes an EMR module.",
-      },
-      {
-        q: "What is a hospital ERP?",
-        a: "A hospital ERP manages back-office functions such as accounts, purchase, inventory, HR, payroll and assets. Some vendors also use the term for an HMS with strong back-office modules, so it is worth clarifying.",
-      },
-      {
-        q: "Does a hospital need both HMS and ERP?",
-        a: "Small hospitals often manage with an HMS and separate accounting software. Larger hospitals and groups usually run an HMS for patient operations and an ERP for finance and HR, integrated with each other.",
-      },
-      {
-        q: "Is HIS the same as HMS?",
-        a: "Hospital information system (HIS) and hospital management system (HMS) are usually used interchangeably in India to describe software that runs hospital operations and patient records.",
-      },
-      {
-        q: "Can one system do EMR, HMS and ERP?",
-        a: "Some products cover all three, but depth varies. It is common for one area, often ERP functions, to be weaker. Check each area against your needs rather than relying on the label.",
-      },
+      { q: "What is the difference between HMS and EMR?", a: "An EMR records clinical information such as notes, orders, results and prescriptions. An HMS runs hospital operations such as registration, OPD, IPD, beds, pharmacy, billing and discharge, and usually includes an EMR module." },
+      { q: "What is a hospital ERP?", a: "A hospital ERP manages back-office functions such as accounts, purchase, inventory, HR, payroll and assets. Some vendors also use the term for an HMS with strong back-office modules, so it is worth clarifying." },
+      { q: "Does a hospital need both HMS and ERP?", a: "Small hospitals often manage with an HMS and separate accounting software. Larger hospitals and groups usually run an HMS for patient operations and an ERP for finance and HR, integrated with each other." },
+      { q: "Is HIS the same as HMS?", a: "Hospital information system (HIS) and hospital management system (HMS) are usually used interchangeably in India to describe software that runs hospital operations and patient records." },
+      { q: "Can one system do EMR, HMS and ERP?", a: "Some products cover all three, but depth varies. It is common for one area, often ERP functions, to be weaker. Check each area against your needs rather than relying on the label." },
     ],
-    cta: {
-      title: "Not sure what your hospital needs?",
-      text: "We map your current systems, data flows and gaps, then recommend whether to extend, integrate or build.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Not sure what your hospital needs?","text":"We map your current systems, data flows and gaps, then recommend whether to extend, integrate or build.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "hospital-management-system-implementation-plan",
-    title: "Hospital Management System Implementation: A 90-Day Plan",
-    metaTitle: "Hospital Management System Implementation: 90-Day Plan",
-    description:
-      "A phased 90-day hospital management system implementation plan: process mapping, data migration, training, parallel run, go-live and the first month after.",
-    excerpt:
-      "A realistic, phase-by-phase plan for rolling out a hospital management system in 90 days, with checklists for data migration, training and go-live.",
+    title: "Hospital Information System (HMIS): Modules, Selection and Implementation",
+    metaTitle: "Hospital Information System (HMIS): Choose and Implement",
+    description: "What a hospital information system (HIS/HMIS) is, its core modules, what to compare when choosing HMIS software, indicative costs and a phased rollout plan.",
+    excerpt: "HIS, HMIS, HMS: what the terms mean, which modules matter, what to compare when choosing HMIS software, and how to implement one without stalling the hospital.",
     category: "Hospital Management",
-    tags: ["Implementation", "HMS", "Go-Live", "Training"],
-    keywords: [
-      "hospital management system implementation",
-      "hms implementation plan",
-      "hospital software rollout",
-      "hms go live checklist",
-      "hospital software data migration",
-      "hospital software training plan",
-      "his implementation steps",
-    ],
+    tags: ["HIS","HMIS","Implementation","Hospital Software"],
+    keywords: ["hospital information system","hmis software","what should organizations compare when choosing hmis software","hospital information system modules","hospital management information system","his implementation plan","hmis implementation process","hospital information system vs emr","hospital information system dubai"],
     date: "2026-09-24",
+    updated: "2026-11-19",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1600&q=80",
-    imageAlt: "Project planning documents and charts on a desk, representing a hospital software implementation plan",
-    content: `Hospital management system implementation fails more often from poor planning than from poor software. The pattern is familiar: a signed contract, a go-live date picked by the vendor, a two-day training, and then weeks of staff working around the system while management wonders why nothing improved.
+    imageAlt: "Project planning documents and charts on a desk, representing the selection and implementation of a hospital information system",
+    content: `A **hospital information system** (HIS) is the software that records and connects everything a hospital does for a patient: registration, consultations, orders, results, medication, beds, billing and reports. HMIS software (hospital management information system) is the same idea with a stronger emphasis on management reporting. Choosing one well means comparing workflow fit, integrations, data ownership, total cost and the vendor's implementation track record, not just the feature list.
 
-A good implementation treats the software as the easy part. The hard parts are agreeing how the hospital will work, cleaning and moving data, training people for the steps they own, and running old and new side by side long enough to trust the new system.
+This guide is for hospital owners, administrators and CIOs who keep meeting the terms HIS, HMIS and HMS in vendor proposals and need a clear path from "which system?" to "it is live and staff trust it". It covers what the terms mean, the modules, what to compare, indicative costs, regional rules in India, the UAE, the US and the UK, and a phased implementation plan.
 
-This guide lays out a phased 90-day plan for a typical 50 to 200 bed hospital. Larger groups and multi-branch rollouts take longer, but the phases are the same.
+If you want the plain definition of hospital management software first, start with [what is a hospital management system](/blogs/what-is-a-hospital-management-system). This post goes further into the HIS/HMIS terminology and the implementation journey.
 
-## Before day one: what must be decided
+## What is a hospital information system?
 
-Three decisions should be made before the project starts, because changing them midway costs weeks.
+> **Definition:** A hospital information system (HIS) is an integrated software platform that captures clinical, administrative and financial data for every patient encounter in a hospital, shares it between departments, and turns it into reports for clinicians and management.
 
-First, appoint a hospital-side project owner with authority. This is usually the medical superintendent, COO or administrator, not the IT head alone. When nursing and billing disagree on a workflow, someone must decide.
+In practice an HIS has three layers. The **clinical layer** holds the patient record: notes, orders, results, prescriptions and nursing charts. The **operational layer** runs the hospital: appointments, queues, beds, OT schedules, pharmacy and stores. The **financial and management layer** turns activity into bills, claims, revenue reports and dashboards. The value of an HIS is the connection between the layers, so a lab order placed in OPD becomes a sample, a result, a charge and a line on the doctor's revenue report without anyone re-typing it.
 
-Second, define scope for go-live. Which modules go live first, and which follow? Trying to launch every module, every integration and every report on day one is the most common cause of delayed go-lives.
+## HIS vs HMIS vs HMS vs EMR: the terminology
 
-Third, agree on success measures. Examples: OPD registration under three minutes, discharge bill ready within an hour of the discharge order, zero paper prescriptions in OPD within 60 days. Without measures, the project ends when the vendor leaves, not when the hospital improves.
+Vendors use these terms loosely, and Google suggestions show buyers are confused by it. Here is how they are usually used:
 
-> **Key takeaway:** A hospital management system implementation is a hospital project with a software component, not a software project with some hospital involvement.
+| Term | Usually means | Main focus |
+|---|---|---|
+| HIS (hospital information system) | The whole integrated hospital platform | Clinical, operational and financial data together |
+| HMIS (hospital management information system) | An HIS with strong management reporting | Operations, billing, MIS reports, dashboards |
+| HMS (hospital management system) | Common Indian term for the same category | Day-to-day hospital operations |
+| EMR / EHR | The clinical record inside or beside the HIS | Notes, orders, results, medication history |
+| Hospital ERP | Back-office systems | Finance, HR, payroll, procurement, assets |
 
-## The 90-day plan at a glance
+Two cautions. First, in public health "HMIS" often means **health** management information system: India's Ministry of Health and Family Welfare runs an HMIS portal through which public facilities report monthly service data ([MoHFW HMIS brief](https://main.mohfw.gov.in/sites/default/files/HMIS%20Brief.pdf)). In the US, "HMIS" also means homeless management information system. Neither is hospital software, so check what a proposal means. Second, the label matters less than the scope list. Our comparison of [HMS vs EMR vs hospital ERP](/blogs/hms-vs-emr-vs-hospital-erp) goes deeper.
+
+## Hospital information system modules
+
+Most hospital information system modules fall into five groups. A 50 to 200 bed hospital usually needs the first three at go-live and adds the rest in phases.
+
+| Group | Typical modules |
+|---|---|
+| Patient access | Registration and UHID, appointments, queue and token, front desk billing |
+| Clinical | OPD consultation, IPD and nursing, OT, emergency, clinical notes and orders, discharge summary |
+| Ancillary | Laboratory (LIS), radiology (RIS/PACS link), pharmacy, blood bank, CSSD, dietary |
+| Finance and admin | IPD billing, packages, insurance/TPA claims, stores and purchase, MIS reports |
+| Connectivity | Lab analyser interfaces, PACS, accounting export, SMS/WhatsApp, national health exchanges |
+
+The full list, module by module, is in our [hospital management system modules](/blogs/hospital-management-system-modules-list) guide. The point here is sequencing: buy or build for the whole map, but switch modules on in an order your staff can absorb.
+
+## What should organizations compare when choosing HMIS software?
+
+Organizations should compare HMIS software on workflow fit, integration, data ownership, compliance with local rules, total cost over five years, and the vendor's ability to implement and support it. Features matter less than most buyers think, because nearly every product has a registration screen and a billing module. What differs is how well those screens match your hospital and how the vendor behaves after the contract is signed.
+
+| Compare | What to ask | How to test it |
+|---|---|---|
+| Workflow fit | Does it follow our admission, discharge and billing flow, or force a new one? | Run three of your real patient journeys in the demo |
+| Clinical usability | How many clicks for an OPD note, an order, a prescription? | Let two doctors and a nurse use the demo for 30 minutes |
+| Integration | Which lab analysers, PACS, accounting and exchanges are already connected? | Ask for a live interface at a reference site |
+| Standards | HL7 v2, FHIR R4, DICOM support? | Ask for interface documentation, not a slide |
+| Data ownership | Can we export all data, in which format, at any time? | Put export rights in the contract |
+| Local compliance | ABDM, NABH, GST, NABIDH/Malaffi, HIPAA, as relevant | Ask for evidence from a live customer in your region |
+| Hosting | Cloud or on-premise, which country, backups where? | Get the data location in writing |
+| Total cost | Licence, users, modules, interfaces, hosting, support, upgrades over 5 years | Build a five-year cost sheet per vendor |
+| Implementation | Who leads on site, for how long, with what plan? | Ask for the plan and the named implementation lead |
+| Support | Response times, local presence, escalation path | Call two reference hospitals and ask about the last outage |
+
+> **Tip:** Score vendors only after scripted demos with your own data. Polished generic demos hide the gaps that hurt in month three.
+
+For a full scoring sheet and demo script, see [how to choose hospital management software](/blogs/how-to-choose-hospital-management-software). If no product fits your specialty, a custom-built system is the alternative worth pricing.
+
+## Regional requirements to check before you choose
+
+An HIS has to work with the regulators and exchanges where the hospital operates.
+
+- **India:** ABDM integration (ABHA creation and linking, sharing records as a health information provider, fetching records with consent, known as milestones M1 to M3), NABH documentation needs, GST billing, and claims workflows for insurers, TPAs and PMJAY. Developers can see sample milestone flows on the [ABDM developer forum](https://devforum.abdm.gov.in/t/sample-videos-for-abdm-integration-milestones/9014). Data protection falls under the DPDP Act 2023 and DPDP Rules 2025.
+- **UAE:** licensing and data rules from DHA in Dubai, DoH in Abu Dhabi and MOHAP for the Northern Emirates, with connection to NABIDH, Malaffi or Riayati respectively. Health data is expected to stay in the country. If you are searching for a hospital information system in Dubai, our [hospital management system in UAE](/blogs/hospital-management-system-in-uae) guide covers the details.
+- **United States:** HIPAA for privacy and security, business associate agreements with the vendor and its cloud provider, and interoperability expectations around FHIR APIs.
+- **United Kingdom:** NHS organisations deploying health IT follow the clinical risk management standards DCB0129 (for manufacturers) and DCB0160 (for deploying organisations), described by [NHS England](https://www.england.nhs.uk/long-read/digital-clinical-safety-assurance/), plus the Data Security and Protection Toolkit and UK GDPR.
+
+## How much does HMIS software cost?
+
+Prices vary widely, so treat these as indicative ranges. They depend on beds, users, modules, integrations, hosting and how much the system must be adapted.
+
+| Option | Indicative cost | Fits |
+|---|---|---|
+| SaaS HMIS, small hospital | USD 150 to 1,500 a month (about ₹13,000 to ₹1.3 lakh; AED 550 to 5,500) | Up to 50 beds, standard workflows |
+| Licensed HIS, mid-size hospital | USD 15,000 to 120,000 upfront plus 15 to 22% yearly support | 50 to 300 beds |
+| Enterprise HIS, large group | Often well above USD 500,000 including implementation | Multi-site, tertiary care |
+| Custom-built hospital system | Depends on scope; priced per module and integration | Specialty hospitals, groups with distinct workflows |
+
+The hidden costs are usually interfaces, data migration, training time and the internal staff hours spent on configuration. Ask every vendor to price these lines separately.
+
+## HIS implementation: a phased plan
+
+An HIS implementation fails more often from poor planning than from poor software. Treat it as a hospital project with a software component. For a 50 to 200 bed hospital, core modules can go live in roughly 90 days if decisions are made early.
 
 | Phase | Days | Main outcome |
 |---|---|---|
-| 1. Discovery and process mapping | 1 to 15 | Agreed workflows, masters list, scope for go-live |
-| 2. Configuration and build | 16 to 40 | System set up with your tariffs, templates, users and rules |
+| 1. Discovery and process mapping | 1 to 15 | Agreed workflows, masters list, go-live scope |
+| 2. Configuration and build | 16 to 40 | Tariffs, templates, users and rules set up |
 | 3. Data migration and integration | 30 to 55 | Clean masters and patient data loaded, devices connected |
 | 4. Training and testing | 45 to 70 | Staff trained by role, end-to-end scenarios passed |
 | 5. Parallel run and go-live | 70 to 80 | Live use with fallback, issues triaged daily |
 | 6. Stabilisation | 80 to 90 and beyond | Paper retired, reports trusted, measures reviewed |
 
-Phases overlap deliberately. Data cleanup should start while configuration is underway, and training should start before every configuration detail is final.
+### Before day one
 
-## Phase 1: discovery and process mapping (days 1 to 15)
+Appoint a hospital-side project owner with authority, usually the medical superintendent, COO or administrator. Protect a go-live scope and keep a deferred list. Agree success measures, such as OPD registration under three minutes or the discharge bill ready within an hour of the discharge order.
 
-Discovery means walking the hospital, not reading a requirements template. Follow a patient from the gate to discharge and note every form, register, phone call and hand-off. Do the same for a lab sample, a pharmacy indent and an insurance claim.
+### Discovery, configuration and data
 
-Outputs from this phase:
+Walk the hospital: follow a patient from the gate to discharge, a lab sample, a pharmacy indent and an insurance claim, and note every register and hand-off. Then configure tariffs, packages, doctor fees, clinical templates (built with doctors), item masters with batch and expiry, and roles by job.
 
-- A patient journey map for OPD, IPD, emergency and day care
-- A list of every paper register and spreadsheet currently in use
-- Agreed future workflows, with an owner for each step
-- The list of masters needed: departments, doctors, services, tariffs, packages, items, wards and beds
-- A go-live scope and a list of deferred items
-- A list of integrations: lab analysers, PACS, accounting, ABDM, payment gateways
+Clean before you migrate. Bring across the full patient master with UHIDs, recent clinical summaries where export allows, opening stock with batches, and open balances and claims. Keep older history read-only in the old system. Replacing a legacy product? See [migrating from legacy hospital software](/blogs/migrating-from-legacy-hospital-software).
 
-This is also when you discover policy gaps. If two departments price the same procedure differently, the software will force a decision. Better to make it now.
+### Training, testing and go-live
 
-## Phase 2: configuration and build (days 16 to 40)
+1. Train super-users in every department first, then end users in one to two hour sessions on the steps they own.
+2. Test end-to-end scenarios that cross departments, such as an insured emergency admission that goes to OT, ICU and discharge.
+3. Go live for new registrations and admissions from a fixed date, on a low-volume day.
+4. Keep paper downtime forms ready and reconcile collections, stock and admissions daily.
+5. Hold a daily issues meeting for the first two weeks, with the vendor on the floor, including nights.
 
-Configuration turns the agreed workflows into the system. For an off-the-shelf product, this means setting up masters, templates, rules and user roles. For a custom-built system, it also includes building or adapting the screens and logic for your workflows.
+> **Watch out:** Testing individual screens misses the hand-offs between departments, and hand-offs are where most go-live problems appear.
 
-Key items to configure and review:
+### Stabilisation
 
-1. Service and tariff masters, including packages, room categories and insurance tariffs
-2. Doctor masters with consultation fees, schedules and revenue-sharing rules
-3. Clinical templates by specialty, built with the doctors who will use them
-4. Pharmacy and store item masters with units, GST rates, reorder levels and batch tracking
-5. Ward and bed masters, including bed categories and rates
-6. User roles and permissions, designed by job, not by individual
-7. Bill formats, receipts and discharge summary formats with your branding
-8. Approval rules for discounts, refunds and credit
+The first 30 days decide whether the system sticks. Close issues visibly, retire paper registers department by department, and review the success measures at day 90. A stable system is also the right moment to switch on management dashboards.
 
-Review configuration with department heads in short sessions using real cases. A tariff error caught in week four costs minutes. Caught after go-live, it costs patient complaints.
-
-> **Tip:** Keep a single decisions log. Every workflow choice, who made it and why, goes in one place. It saves arguments later.
-
-## Phase 3: data migration and integration (days 30 to 55)
-
-Data migration has two parts: masters and history. Masters (services, items, doctors, tariffs) must be clean and complete before go-live. Patient history is a decision: how much to bring across.
-
-For most hospitals, a sensible approach is:
-
-- Migrate the full patient master with UHIDs so returning patients are recognised
-- Migrate recent clinical summaries, such as last visits and discharge summaries, if the old system allows export
-- Keep older records in the old system in read-only mode or as an archive
-- Migrate opening stock with batches and expiry dates on the go-live date
-- Migrate outstanding balances, advances and open insurance claims
-
-Clean before you migrate. Duplicate patients, items named five different ways and inactive doctors are common. Moving them into a new system just moves the mess. If you are replacing an existing system, our guide on [migrating from legacy hospital software](/blogs/migrating-from-legacy-hospital-software) covers this in detail.
-
-Integration work runs in parallel: lab analysers via interfaces, PACS for imaging, payment gateways, SMS and WhatsApp, accounting exports and ABDM. Test each integration with real samples, not just a successful connection. Our [healthcare integration](/healthcare/healthcare-integration) team typically treats each interface as its own small project with its own test cases.
-
-## Phase 4: training and testing (days 45 to 70)
-
-Train by role, not by module. A front desk executive needs to know registration, appointments, billing for OPD and how to handle exceptions. She does not need a tour of the OT module.
-
-A practical training plan:
-
-- Identify a super-user in every department and train them first, in depth
-- Train end users in short sessions of one to two hours, on the steps they own
-- Use a training environment with realistic data, never the live system
-- Provide one-page quick guides at each workstation, in Malayalam or the local language where helpful
-- Train doctors separately, in small groups or one to one, at times that suit OPD schedules
-- Test understanding with practical exercises, not attendance sheets
-
-Testing should use end-to-end scenarios that cross departments: an insured patient admitted through emergency, taken to OT, transferred to ICU and discharged. A cash OPD patient with lab and pharmacy. A day-care patient with a package. Each scenario should produce the correct bill, records and reports.
-
-> **Watch out:** Testing only individual screens misses the hand-offs, and hand-offs are where most go-live problems appear.
-
-## Phase 5: parallel run and go-live (days 70 to 80)
-
-A parallel run means using the new system for real work while keeping a safety net. In hospitals, a full parallel run where every transaction is entered twice is exhausting and rarely sustainable for more than a few days. A more practical version:
-
-1. Go live on the new system for all new registrations and admissions from a fixed date and time
-2. Keep patients already admitted on the old process until discharge, or migrate them carefully
-3. Keep paper downtime forms ready at every point
-4. Reconcile daily: collections, bills, stock and admissions match between system and reality
-5. Run a daily issues meeting for the first two weeks, with the vendor present
-
-Choose a go-live day with lower volume. Avoid month-end, festival periods and weeks when NABH or audit visits are scheduled. Have the implementation team physically present on the floor for at least the first week, especially at night for IPD and pharmacy.
-
-## Phase 6: stabilisation and the first month after
-
-The first 30 days after go-live decide whether the system sticks. Watch for side registers creeping back, staff sharing logins, and reports that management does not trust.
-
-Practical steps:
-
-- Track open issues and close them visibly, so staff see the system improving
-- Retire paper registers formally, department by department
-- Review the success measures agreed at the start and publish the numbers
-- Turn on reports and dashboards gradually, starting with what management asked for
-- Plan phase two modules or integrations only once the core is stable
-
-This is also the right time to start a [hospital KPIs dashboard](/blogs/hospital-kpis-dashboard), because data from a stable system is data you can act on.
-
-### Measuring whether it worked
-
-At day 90, go back to the success measures agreed before the project began and compare them with the baseline. A short review meeting with department heads should answer a few direct questions. Is OPD registration faster than before? How long does a discharge bill take now? How many paper registers are still in use, and why? Are charges being missed, judged by comparing pharmacy issues and lab orders against billed items? Do management reports match the finance team's numbers?
-
-Where the answer is disappointing, look for the cause in the workflow before blaming the software. A slow discharge is often a late discharge summary or a pharmacy return that nobody owns, not a slow screen. Fix the hand-off, assign the owner, and measure again in 30 days. Hospitals that run this review honestly tend to get more value in the second quarter after go-live than in the first, because the system is now shaping the process instead of only recording it.
-
-## Common reasons implementations slip
-
-Delays are normal. Large delays usually have one of a few causes:
+## Why HMIS implementations slip
 
 | Cause | Prevention |
 |---|---|
-| No decision-maker on the hospital side | Appoint a project owner with authority before kickoff |
+| No decision-maker on the hospital side | Appoint a project owner before kickoff |
 | Scope grows during build | Keep a deferred list and protect go-live scope |
 | Masters not ready | Start tariff and item cleanup in week one |
 | Doctors not involved in templates | Build templates with doctors, not for them |
-| Integrations underestimated | Test each device and system interface early |
+| Integrations underestimated | Test each device and interface early with real samples |
 | Training squeezed at the end | Start super-user training by day 45 |
 
-If you are still choosing a system, factor implementation capability into your decision. Our guide on [how to choose hospital management software](/blogs/how-to-choose-hospital-management-software) includes questions to ask vendors about their rollout approach.
+> **Key takeaway:** The best hospital information system on paper still fails if nobody owns the hand-offs between departments.
+
+## How Algon builds and implements hospital information systems
+
+Algon builds custom hospital systems, which we call hospital operating systems, rather than selling a fixed product. Each one is shaped around how the hospital already runs and reuses proven modules from earlier builds, so the hospital is not paying to start from zero.
+
+The work starts with a bottleneck review: we map the patient journey with your team and agree a named owner for every step, from front desk to follow-up. We then build in short cycles, starting with the stage that hurts most, so staff see working software regularly. The new system runs in parallel with existing registers until each department trusts it, and training is by role. Our team is based in Kochi, India, with working-hour overlap for clients in the UAE and the US, and code, hosting and accounts are set up in the client's name.
+
+For a real example, see the [hospital operating system for a specialty mental-health hospital](/work/hospital-os-patient-records-opd): 50+ modules built in three months, from patient records and OPD to inpatient care, pharmacy, lab and billing. More on our approach: [hospital management system development](/healthcare/hospital-management-system) and [healthcare integration](/healthcare/healthcare-integration).
 
 ## Conclusion
 
-A 90-day hospital management system implementation is realistic for a mid-sized hospital if decisions are made early, scope is protected, masters are cleaned before migration, training is by role, and go-live is followed by a disciplined month of stabilisation. Software matters, but the plan matters more.
-
-Algon implements custom [hospital management system](/healthcare/hospital-management-system) projects with our team on the floor through go-live, using the same phased approach. If you want a plan shaped around your hospital, [contact us](/contact).`,
+A hospital information system connects the clinical record, daily operations and the hospital's finances. Whether a vendor calls it HIS, HMIS or HMS, judge it on workflow fit, integration, data ownership, local compliance, five-year cost and the people who will implement it. Then run the implementation as a hospital project: an owner with authority, protected scope, clean masters, role-based training and a disciplined first month after go-live.`,
     faq: [
-      {
-        q: "How long does hospital management system implementation take?",
-        a: "For a 50 to 200 bed hospital, a phased implementation of core modules typically takes around three months. Multi-branch groups, heavy customisation or many integrations can extend this.",
-      },
-      {
-        q: "Should we go live with all modules at once?",
-        a: "Usually not. Go live with core modules such as registration, OPD, IPD, billing and pharmacy, then add others once the core is stable. A big-bang launch of everything increases risk.",
-      },
-      {
-        q: "How much historical data should we migrate?",
-        a: "Migrate the full patient master, recent clinical summaries where possible, opening stock and open financial balances. Older records can stay in the old system as a read-only archive.",
-      },
-      {
-        q: "What is a parallel run in hospital software implementation?",
-        a: "A period where the new system is used for live work while fallback processes and daily reconciliation are kept in place, so problems can be caught without disrupting patient care.",
-      },
-      {
-        q: "Who should lead the implementation from the hospital side?",
-        a: "A senior administrator with decision-making authority, such as the medical superintendent or COO, supported by super-users from each department.",
-      },
-      {
-        q: "How should doctors be trained on new hospital software?",
-        a: "In small groups or one to one, at times that fit OPD schedules, focused on their own workflows, with templates they helped design and support on the floor during the first weeks.",
-      },
+      { q: "What is a hospital information system?", a: "A hospital information system (HIS) is an integrated software platform that records clinical, administrative and financial data for every patient encounter and shares it across departments. It typically covers registration, OPD, IPD, nursing, lab, pharmacy, billing and management reports." },
+      { q: "What is the difference between HIS and HMIS?", a: "They describe the same category of hospital software. HMIS (hospital management information system) usually stresses management reporting and operations, while HIS is the broader term for the whole integrated platform. In public health, HMIS can also mean a government health management information system, which is not hospital software." },
+      { q: "What should organizations compare when choosing HMIS software?", a: "Compare workflow fit using your own patient journeys, clinical usability, integrations with lab, PACS and national exchanges, standards support such as HL7 and FHIR, data ownership and export rights, local compliance, hosting location, five-year total cost, and the vendor's implementation and support capacity." },
+      { q: "What are the main modules of a hospital information system?", a: "Patient access (registration, appointments, queues), clinical (OPD, IPD, nursing, OT, emergency), ancillary (lab, radiology, pharmacy), finance and admin (billing, insurance claims, stores, MIS) and connectivity (device interfaces and health information exchanges)." },
+      { q: "How long does a hospital information system implementation take?", a: "For a 50 to 200 bed hospital, core modules can typically go live in around three months with a phased plan. Multi-site groups, heavy customisation or many integrations take longer." },
+      { q: "How much does HMIS software cost?", a: "Indicatively, SaaS products for small hospitals cost about USD 150 to 1,500 a month, licensed systems for mid-size hospitals USD 15,000 to 120,000 upfront plus yearly support, and enterprise systems far more. Interfaces, data migration and training often add significantly to the total." },
     ],
-    cta: {
-      title: "Planning an HMS rollout?",
-      text: "We implement hospital systems with our team on the floor, from process mapping to the first month after go-live.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Planning a hospital information system?","text":"We map your patient journey, agree an owner for every step, and build and implement the system with you through go-live.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "custom-vs-off-the-shelf-hospital-software",
-    title: "Custom Hospital Management Software vs Off-the-Shelf: Build or Buy?",
-    metaTitle: "Custom vs Off-the-Shelf Hospital Software: Build or Buy",
-    description:
-      "Custom hospital management software or off-the-shelf? A clear build vs buy guide covering fit, total cost of ownership, risk, timelines and the hybrid route.",
-    excerpt:
-      "When a ready-made HMS is the right call, when custom hospital software pays off, and how to compare the real five-year cost of each.",
+    title: "Custom Software vs Off the Shelf: A Build or Buy Guide (Hospital Example)",
+    metaTitle: "Custom Software vs Off the Shelf: Build or Buy Guide",
+    description: "Custom software vs off the shelf: pros and cons, hidden costs, a 5-year cost example and a decision scorecard, worked through for a hospital choosing a system.",
+    excerpt: "When off-the-shelf software is the right call, when custom software pays off, and how the hybrid route works, with a hospital as the worked example.",
     category: "Hospital Management",
-    tags: ["Custom Software", "Build vs Buy", "HMS", "TCO"],
-    keywords: [
-      "custom hospital management software",
-      "custom hospital software development",
-      "off the shelf hospital software",
-      "build vs buy hospital software",
-      "hospital software total cost of ownership",
-      "custom hms development india",
-      "saas hospital management system",
-    ],
+    tags: ["Build vs Buy","Custom Software","Off-the-Shelf","HMS","TCO"],
+    keywords: ["custom software vs off the shelf","off the shelf software vs custom","bespoke software vs off the shelf","custom built vs off the shelf software","off the shelf software pros and cons","build vs buy software","custom hospital management software","commercial off the shelf software vs custom software"],
     date: "2026-09-17",
+    updated: "2026-11-19",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1600&q=80",
-    imageAlt: "Laptop showing code on a desk, representing custom hospital management software development",
-    content: `Custom hospital management software and off-the-shelf products both have a place, and the right choice depends far more on your hospital than on the technology. A 30-bed nursing home with standard workflows is usually well served by a good ready-made product. A multi-specialty group with unusual processes, several branches and existing systems it wants to keep may find that no product fits without painful workarounds.
+    imageAlt: "Laptop showing code on a desk, representing the choice between custom software and off-the-shelf software",
+    content: `Custom software vs off the shelf comes down to one question: is the way you work a source of advantage, or is it standard? If your process is standard, off-the-shelf software is usually cheaper, faster and lower risk. If your process is what makes you different, or no product fits without daily workarounds, custom software tends to pay for itself.
 
-The honest answer to "build or buy?" is often "neither, purely". Many hospitals end up with a configurable core plus custom pieces, or a custom system built from proven, reusable modules rather than from scratch.
+Most organisations end up somewhere in between: they buy the commodity parts, such as accounting or email, and build or extend the parts that are specific to them. This guide gives you the definitions, an honest comparison, the hidden costs on both sides, a five-year cost example and a decision scorecard.
 
-This guide sets out what each option really means, compares them on fit, cost, time and risk, walks through a total cost of ownership view, and gives you a decision checklist.
+We use a hospital as the worked example throughout, because hospitals face this choice in its hardest form: many departments, regulated data, existing equipment and very different ways of working from one hospital to the next. The same logic applies to a logistics company, a school group or a manufacturer.
 
-## What we mean by off-the-shelf and custom
+## Definitions: what off-the-shelf and custom software mean
 
-Off-the-shelf hospital software is a product built once and sold to many hospitals. You configure it with your masters, tariffs and templates, but the workflows are the vendor's. It may be sold as a licence with annual maintenance, or as a SaaS subscription per bed, user or month.
+**Off-the-shelf software** (also called commercial off-the-shelf, or COTS) is a product built once and sold to many customers. You configure it with your settings, users and templates, but the workflows are the vendor's. Today it is usually sold as SaaS, a monthly or yearly subscription, or as a licence with annual maintenance.
 
-Custom hospital management software is built or adapted for your hospital. The workflows, screens, reports and integrations follow how you work. You may own the code, or have a perpetual licence to it, depending on the contract.
+**Custom software** (also called bespoke software) is built or adapted for one organisation. The screens, workflows, reports and integrations follow how you work, and you normally own the code or hold a perpetual licence to it, depending on the contract.
 
-Between the two sits a wide middle ground. Some products allow deep customisation by the vendor. Some development firms, including Algon, build custom systems by assembling proven building blocks from earlier deployments, so the hospital pays mainly for what is genuinely different about it.
+> **Key takeaway:** The real question is how much of your process you will change to fit the software, and how much the software should change to fit you.
 
-> **Key takeaway:** The real question is not custom vs product. It is how much of your hospital's workflow you are willing to change to fit software, and how much the software should change to fit you.
+## Custom software vs off the shelf: side-by-side comparison
 
-## Side-by-side comparison
-
-| Factor | Off-the-shelf HMS | Custom hospital software |
+| Factor | Off-the-shelf software | Custom software |
 |---|---|---|
-| Fit to workflows | Hospital adapts to product | Software adapts to hospital |
-| Time to go live | Weeks to a few months | A few months, longer for large scope |
-| Upfront cost | Lower | Higher |
-| Running cost | Subscription or AMC, rises with beds and users | Hosting, support and enhancements |
-| Changes and new features | On vendor's roadmap, often shared with all clients | On your schedule, paid per change |
-| Integrations | Those the vendor supports | Built to your systems |
-| Ownership of data and code | Data yes, code no | Data yes, code often yes |
-| Vendor dependency | High on one product | Depends on documentation and handover |
-| Risk | Product risk is lower, fit risk is higher | Delivery risk is higher, fit risk is lower |
+| Upfront cost | Low: subscription or licence | High: design and build |
+| Time to start | Days to weeks | Weeks to months |
+| Fit to your process | Partial; you adapt to the product | Close; built around your process |
+| Ongoing cost | Subscription for as long as you use it, often rising | Hosting plus maintenance, often 15-20% of build cost a year |
+| Changes | On the vendor's roadmap, or paid customisation | When you decide, at your cost |
+| Ownership | Vendor owns the product; you rent access | You own the code, per contract |
+| Data access | Through exports and APIs the vendor provides | Full access to your database |
+| Risk | Vendor may raise prices, change or retire features | Depends on the build partner's quality |
+| Support | Vendor helpdesk | Your team or your build partner |
+| Competitive edge | Same tools as your competitors | Can encode what makes you different |
 
-Neither column wins on every row. That is why the decision has to start with your hospital.
+## Off-the-shelf software pros and cons
 
-## When off-the-shelf is the right choice
+**Advantages:**
 
-A ready-made product is usually the better choice when:
+- Fast to start, often within days for simple tools.
+- Lower upfront cost and predictable monthly spend.
+- Tested by many customers, so common bugs are already fixed.
+- Vendor handles hosting, updates and security patches (for SaaS).
+- Good fit when your process is close to industry standard.
 
-- Your hospital is small or mid-sized with standard OPD, IPD, pharmacy and billing workflows
-- You need to go live quickly, for example for a new hospital opening or an accreditation deadline
-- You do not have, and do not want, an internal team to manage a technology partner
-- Your budget is limited and predictable monthly costs suit you
-- The product already has live users with a similar profile, and they are happy
+**Disadvantages:**
 
-Be honest about workarounds, though. If staff will keep side registers because the product does not handle a key process, the "cheaper" option has hidden costs.
+- Your team adapts to the product, and workarounds pile up where it does not fit.
+- Costs scale with users, beds, branches or modules, and rarely fall.
+- Integrations are limited to what the vendor exposes.
+- Changes depend on the vendor's priorities.
+- Switching later means data migration and retraining.
 
-## When custom hospital software pays off
+## Custom software pros and cons
 
-Custom development earns its cost in specific situations:
+**Advantages:**
 
-- Your workflows are a competitive advantage, such as a unique package model, a specialty care pathway or an integrated wellness programme
-- You run several branches or facility types, such as hospital, clinics, labs and pharmacy, and need one system across them
-- You already have systems you want to keep, such as an ERP, lab system or PACS, and need tight integration
-- You need deep reporting and dashboards for owners that products do not offer
-- You want to add AI, such as [clinical documentation AI](/healthcare/clinical-documentation-ai) or automated follow-up, on your own terms
-- You have outgrown a product and are paying more each year for workarounds
+- Built around how your people actually work, so fewer workarounds.
+- You control the roadmap, the data and the integrations.
+- No per-user licence fees, which matters as you grow.
+- Can create a real advantage where your process is your edge.
 
-Our [patient records and OPD case study](/work/hospital-os-patient-records-opd) is one example of a custom system shaped around how a facility already works.
+**Disadvantages:**
 
-> **Watch out:** Custom software is not a cure for unclear processes. If departments cannot agree how a step should work, a developer cannot decide it for them.
+- Higher upfront cost and a longer path to first use.
+- Quality depends heavily on the build partner.
+- You carry maintenance, security and hosting, directly or through a partner.
+- Risk of building features nobody uses if scope is not disciplined.
 
-## Total cost of ownership over five years
+## The hidden costs on both sides
 
-Comparing the first invoice is misleading. A fairer comparison looks at five years, including everything that changes the bill. Figures vary too much between hospitals to quote reliably, so use this as a framework and fill in your own quotes.
+Both options have costs that rarely appear in the first quote.
 
-| Cost item | Off-the-shelf | Custom |
+**Off-the-shelf.** Subscriptions creep. Zylo's 2025 SaaS Management Index found SaaS spend per employee reached $4,830, up 21.9% in a year, and that organisations waste about $21 million a year on unused licences on average ([Zylo, January 2025](https://zylo.com/news/2025-saas-management-index)). Add paid customisation requests, extra modules, integration fees, and the staff time spent on workarounds, such as re-entering data into a spreadsheet the product cannot produce.
+
+**Custom.** The build is the visible cost; running it is the larger one over time. The US Government Accountability Office notes that federal agencies typically spend about 80% of their IT budget of more than $100 billion a year on operating and maintaining existing systems ([GAO-25-107795](https://www.gao.gov/products/gao-25-107795)). Your proportions will differ, but the lesson holds: budget for maintenance, upgrades, hosting, monitoring and security from day one, or custom software becomes the next legacy system.
+
+> **Watch out:** Comparing a year-one subscription with a full custom build is not a fair test. Compare five-year total cost of ownership, including staff time.
+
+## The middle ground: five ways to combine build and buy
+
+Build vs buy software is rarely all or nothing. The practical options form a spectrum:
+
+1. **Configure.** Use a product as-is, with settings, templates and masters.
+2. **Extend.** Use a product's APIs, plug-ins or low-code tools to add what is missing.
+3. **Compose.** Buy commodity parts (accounting, payroll, email) and build the parts specific to you, connected by integrations.
+4. **Custom on proven modules.** A partner assembles your system from building blocks used in earlier projects, so you pay mainly for what is different.
+5. **Custom from scratch.** Everything designed and built for you.
+
+Most organisations do best with options 3 or 4: buy what is standard, build what is yours.
+
+## Worked example: a 100-bed hospital chooses its system
+
+Consider a 100-bed multi-specialty hospital in India with OPD, IPD, pharmacy, lab, two operation theatres and a growing insurance share. It runs a 12-year-old desktop system and a lot of paper.
+
+**Where off-the-shelf fits well:**
+
+- **Accounting and payroll.** Standard processes, mature products, and auditors expect them.
+- **Imaging (PACS).** Specialised, regulated and tied to equipment vendors.
+- **Email, office tools and HR basics.**
+
+**Where off-the-shelf often struggles:**
+
+- **Front desk to discharge workflow.** Every hospital routes patients, approvals and billing a little differently.
+- **Insurance and TPA claims.** Pre-auth, queries and settlement steps vary by payer mix.
+- **Owner dashboards.** The numbers management wants are specific to how the hospital is run.
+- **Integrations** with existing lab analysers, WhatsApp messaging and national systems such as ABDM.
+
+The hospital compares two routes over five years. Figures are illustrative ranges for discussion, not quotes, and use about ₹95 to the US dollar.
+
+| Cost item | Option A: SaaS HMS | Option B: custom on proven modules |
 |---|---|---|
-| Licence or build | Licence fee or setup fee | Development cost, reduced by reusable modules |
-| Recurring fee | Subscription or AMC, often a percentage of licence, rising with users or beds | Hosting and support retainer |
-| Customisation | Change requests at vendor rates, sometimes not possible | Included in build, later changes billed |
-| Integrations | Per interface, if supported | Built as needed |
-| Implementation and training | Usually included or fixed | Usually included |
-| Hardware and hosting | Similar for both | Similar for both |
-| Workarounds and side processes | Staff time, errors, missed charges | Lower if built well |
-| Exit cost | Data export, possibly limited | Lower if code and documentation are handed over |
+| Implementation and data migration | ₹3 lakh | Included in build |
+| Build | None | ₹60 lakh |
+| Subscription (₹1.5 lakh a month) | ₹90 lakh over 5 years | None |
+| Hosting | Included | ₹15 lakh over 5 years |
+| Maintenance and changes | ₹10 lakh of paid customisation | ₹52 lakh (about 17.5% of build a year) |
+| **Five-year total** | **About ₹1.03 crore ($108,000)** | **About ₹1.27 crore ($134,000)** |
 
-Two lines are usually forgotten. The cost of workarounds, meaning staff hours spent on spreadsheets and paper alongside the system, and revenue leakage from charges that are never captured. In a busy hospital, these can outweigh the difference in licence costs. Our guide to [hospital management software price in India](/blogs/hospital-management-software-price-in-india) gives indicative ranges and the factors that drive them.
+On cost alone, the SaaS product wins in this example. The decision changes only if the custom system recovers more than the difference, about ₹24 lakh over five years, through things the product could not do: fewer missed charges at discharge, faster insurance settlement, less re-entry by staff, or reports the owners actually use. For a hospital with standard workflows, it probably will not. For one with unusual processes, several branches or high insurance volume, it often does.
 
-## Risks and how to manage them
+> **Tip:** Before deciding, list the five workarounds your staff would need with the best product. Price each one in staff hours per month. That number is what custom software has to beat.
 
-Each route has its own risks, and each can be managed.
+For product price ranges by hospital size, see our guide to [hospital management software price in India](/blogs/hospital-management-software-price-in-india). For running a structured vendor demo, use our [checklist for choosing hospital management software](/blogs/how-to-choose-hospital-management-software).
 
-For off-the-shelf products, the main risks are poor fit, slow vendor response to changes, and lock-in. Manage them by testing your real scenarios in the demo, speaking to reference hospitals of similar size, and writing data export rights into the contract.
+## A decision scorecard for build vs buy
 
-For custom hospital management software, the main risks are scope creep, delivery delays, and dependence on the developer. Manage them by:
+Score each factor from 1 (favours buying) to 5 (favours building). A total above 30 points towards custom; below 20 points towards off-the-shelf; in between, look at the hybrid options.
 
-1. Choosing a partner with healthcare deployments, not a general web agency learning on your project
-2. Defining go-live scope tightly and phasing the rest
-3. Insisting on regular demos of working software, every two weeks or so
-4. Owning the source code, or having it escrowed, with documentation
-5. Agreeing support response times and an enhancement process before go-live
-6. Making sure security, backups and audit trails are part of the build, not an afterthought
+| Factor | Scores 1 (buy) | Scores 5 (build) |
+|---|---|---|
+| Process | Industry standard | Specific to you and a source of advantage |
+| Fit of best product | Fits 90%+ without workarounds | Needs daily workarounds |
+| Integrations | Few, standard | Many, or with unusual systems |
+| Growth | Stable size | Many more users, sites or branches planned |
+| Data needs | Exports are enough | You need full access for analytics or AI |
+| Timeline | Need it next month | Can phase over months |
+| Internal ownership | Nobody to own a system | A named owner and budget for upkeep |
+| Regulation | Product already certified for your rules | Rules specific to your region or service |
 
-Our guide to the [hospital management system implementation plan](/blogs/hospital-management-system-implementation-plan) applies to both routes.
+The scorecard does not decide for you, but it turns a vague debate into specific disagreements you can resolve.
 
-### What reusable modules change
+## Mistakes to avoid
 
-The old picture of custom software, where a team starts from an empty screen and spends a year building registration and billing, is no longer the only way. Firms that have delivered several hospital systems carry proven building blocks: patient master and registration, appointment and queue logic, OPD consultation flows, IPD admission and bed management, pharmacy dispensing, billing with packages and GST, and standard reports.
+1. Comparing year-one cost instead of five-year cost.
+2. Choosing custom without budgeting for maintenance and an owner.
+3. Choosing a product without testing your hardest workflows in the demo.
+4. Rebuilding commodity functions, such as accounting, that a mature product handles well.
+5. Ignoring data ownership and exit terms in a SaaS contract.
+6. Trying to build every feature in the first release.
 
-Reusing these changes the economics. The hospital pays mainly for configuration and for the parts that are genuinely specific to it, such as a specialty pathway, a branch structure or an integration with an existing system. Delivery risk falls too, because the reused parts have already run in live hospitals and their edge cases are known.
+If you go the custom route, our guide to [custom software development cost](/blogs/custom-software-development-cost) explains what drives the build budget.
 
-When you evaluate a custom proposal, ask which parts are reused and which are new, where the reused parts are running today, and how fixes to shared modules reach your system. A partner who cannot answer clearly is probably building more from scratch than the price suggests.
+## How Algon builds custom software
 
-## The hybrid route
+Algon builds custom systems, mainly for hospitals and clinics in India, the UAE and the USA, using the middle route described above: custom on proven modules. We start by watching how each department works, then assemble the system from building blocks used in earlier hospital builds, and spend the budget on what is specific to you. Each part has a named owner on our side, and we work in short build cycles with a demo at the end of each, so departments see and correct their screens early.
 
-Many hospitals do best with a hybrid. Common patterns:
+We also say when buying is the better call. If a product fits your process, we would rather tell you than build something you do not need. Code, data and hosting accounts are in your name.
 
-- A product for core billing and pharmacy, with custom modules for specialty workflows
-- A custom patient journey layer, front desk to follow-up, integrated with existing lab and accounts systems
-- A product for operations, with custom dashboards and analytics on top
-- Custom [patient engagement](/healthcare/patient-engagement) and automation alongside an existing HMS
-
-Hybrid works when integration is designed properly. Each piece needs a clear owner of each data item, and the connections need monitoring. Our [healthcare software development](/healthcare/healthcare-software-development) team spends much of its effort on these boundaries.
-
-## A decision checklist
-
-Answer these with your management team. Mostly "yes" in the first group points to off-the-shelf; mostly "yes" in the second points to custom or hybrid.
-
-Leaning towards off-the-shelf:
-
-- Are our workflows close to standard hospital practice?
-- Do we need to go live within three months?
-- Are we comfortable changing our processes to fit good software?
-- Is our budget better suited to predictable subscriptions?
-
-Leaning towards custom or hybrid:
-
-- Have we tried products before and kept running on side registers?
-- Do we have several facilities or business lines that must share one patient record?
-- Are there existing systems we want to keep and integrate?
-- Do owners need live dashboards that products do not provide?
-- Do we have a project owner who can work closely with a development partner?
-
-> **Tip:** Run the same three real patient scenarios through every option, product or custom proposal. How each handles them tells you more than any feature list.
+The result is visible in our [hospital operating system case study](/work/hospital-os-patient-records-opd): a system of 50+ modules for a specialty mental-health hospital in Kerala, built in three months, covering records and OPD, [inpatient, pharmacy and lab](/work/hospital-os-ipd-pharmacy-lab), billing and analytics, and a patient portal. If you are weighing options for your hospital, start with our [hospital management system](/healthcare/hospital-management-system) page.
 
 ## Conclusion
 
-Custom hospital management software is not automatically better, and off-the-shelf is not automatically cheaper. Products suit hospitals with standard workflows and a need for speed. Custom or hybrid suits hospitals whose workflows, structure or existing systems make products a poor fit. Compare five-year costs honestly, including workarounds, and choose the option your staff will actually use.
+Custom software vs off the shelf is not a technology choice; it is a choice about your process. Buy where your work is standard, because mature products are cheaper and safer there. Build where your process is your advantage or where no product fits without daily workarounds. Compare five-year costs, include staff time, and consider the hybrid routes before going to either extreme.
 
-Algon builds custom [hospital management system](/healthcare/hospital-management-system) projects from Kochi using reusable modules, and we will tell you if a product would serve you better. If you want a second opinion on build vs buy, [get in touch](/contact).`,
+For a hospital, that usually means buying accounting and imaging, and building or deeply tailoring the patient journey, billing and dashboards. For any business, the scorecard above is a good way to start the conversation.`,
     faq: [
-      {
-        q: "Is custom hospital management software more expensive than off-the-shelf?",
-        a: "The upfront cost is usually higher. Over five years, the gap can narrow or reverse once subscription increases, customisation fees, workarounds and missed charges are counted. Compare total cost of ownership, not the first invoice.",
-      },
-      {
-        q: "How long does it take to build custom hospital software?",
-        a: "A focused core system built from reusable modules can go live in a few months. Larger scopes with many integrations and branches take longer and are best delivered in phases.",
-      },
-      {
-        q: "Do we own the code in custom hospital software?",
-        a: "It depends on the contract. Many custom agreements transfer code ownership or give a perpetual licence. Make this explicit, along with documentation and handover terms.",
-      },
-      {
-        q: "Can off-the-shelf hospital software be customised?",
-        a: "Most products allow configuration of masters, templates and reports. Deeper workflow changes depend on the vendor and may be slow, costly or not possible.",
-      },
-      {
-        q: "What is a hybrid approach to hospital software?",
-        a: "Combining a product for some functions with custom-built modules or integrations for others, such as a product for billing with a custom patient journey layer and dashboards.",
-      },
+      { q: "What is the difference between custom software and off-the-shelf software?", a: "Off-the-shelf software is a product built once and sold to many customers, which you configure but do not change. Custom software is built or adapted for one organisation, so its workflows, reports and integrations follow how that organisation works." },
+      { q: "Is custom software better than off-the-shelf?", a: "Not in general. Off-the-shelf is usually better when your process is standard and you need to start quickly. Custom software is better when your process is a source of advantage, no product fits without workarounds, or you need full control of data and integrations." },
+      { q: "Is off-the-shelf software cheaper than custom software?", a: "Usually in year one, and often over five years for standard needs. Custom software can cost less over time when per-user fees grow, paid customisations pile up, or workarounds cost significant staff time. Compare five-year total cost of ownership." },
+      { q: "What are the disadvantages of off-the-shelf software?", a: "You adapt your process to the product, costs scale with users or modules, integrations are limited to what the vendor offers, changes depend on the vendor's roadmap, and switching later means migrating data and retraining staff." },
+      { q: "Should a hospital buy or build its hospital management system?", a: "A small hospital with standard workflows is usually well served by a good product. Multi-specialty hospitals and groups with unusual processes, several branches or many integrations often benefit from custom software, ideally built from proven modules to control cost and time." },
+      { q: "What is the hybrid approach to build vs buy?", a: "It means buying commodity parts such as accounting and payroll, and building or extending the parts specific to you, connected by integrations. Another hybrid is custom software assembled from a partner's proven modules, so you pay mainly for what is different." },
     ],
-    cta: {
-      title: "Build, buy or both?",
-      text: "We help hospitals compare options honestly, and build custom systems from proven modules when that is the better fit.",
-      href: "/healthcare/healthcare-software-development",
-    },
+    cta: {"title":"Not sure whether to build or buy?","text":"Tell us how your hospital works today. We will show you which parts a product handles well, and which are worth building around your process.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "hospital-kpis-dashboard",
     title: "Hospital KPIs: Key Metrics and Formulas for Your Hospital Dashboard",
     metaTitle: "Hospital KPIs: Metrics, Formulas and Dashboard Guide",
-    description:
-      "The hospital KPIs that matter, with formulas: ALOS, bed occupancy, ARPOB, discharge time, TAT and more, plus how to build a hospital dashboard owners use.",
-    excerpt:
-      "A practical list of hospital KPIs with formulas, data sources and targets to discuss, and how to turn them into a live dashboard for owners and managers.",
+    description: "The hospital KPIs that matter, with formulas: ALOS, bed occupancy, ARPOB, discharge time, TAT and more, plus how to build a hospital dashboard owners use.",
+    excerpt: "A practical list of hospital KPIs with formulas, data sources and targets to discuss, and how to turn them into a live dashboard for owners and managers.",
     category: "Hospital Management",
-    tags: ["KPIs", "Dashboard", "Analytics", "Operations"],
-    keywords: [
-      "hospital kpis",
-      "hospital dashboard",
-      "hospital key performance indicators",
-      "alos formula",
-      "bed occupancy rate formula",
-      "arpob hospital",
-      "hospital management dashboard",
-      "discharge turnaround time",
-    ],
+    tags: ["KPIs","Dashboard","Analytics","Operations"],
+    keywords: ["hospital kpis","hospital dashboard","hospital key performance indicators","alos formula","bed occupancy rate formula","arpob hospital","hospital management dashboard","discharge turnaround time"],
     date: "2026-09-10",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&q=80",
@@ -1502,57 +1288,24 @@ The best hospital KPIs are few, clearly defined, owned by someone, and visible w
 
 Algon builds owner dashboards into the [hospital management system](/healthcare/hospital-management-system) projects we deliver, drawing on events captured as staff work. If you want a dashboard you can trust, [contact us](/contact).`,
     faq: [
-      {
-        q: "What are the most important hospital KPIs?",
-        a: "Bed occupancy, average length of stay, ARPOB, OPD waiting time, discharge turnaround time, lab TAT, accounts receivable days, claim deduction rate, readmission rate and patient satisfaction are a strong core set for most hospitals.",
-      },
-      {
-        q: "How is ALOS calculated?",
-        a: "Average length of stay is total inpatient days in a period divided by the number of discharges in that period. Decide upfront whether to include day care and how to count same-day admissions.",
-      },
-      {
-        q: "What is ARPOB in hospitals?",
-        a: "Average revenue per occupied bed. It is inpatient revenue divided by occupied bed days, showing how much revenue each occupied bed earns per day.",
-      },
-      {
-        q: "How do you calculate bed occupancy rate?",
-        a: "Divide inpatient days in the period by the number of available beds multiplied by days in the period, then multiply by 100 to get a percentage.",
-      },
-      {
-        q: "What should a hospital owner dashboard show?",
-        a: "A small set of numbers for today and this month, such as admissions, occupancy, revenue, collections, pending discharges and alerts, with trends and drill-down to the patients or bills behind each figure.",
-      },
-      {
-        q: "What is a good bed occupancy rate for a hospital?",
-        a: "It depends on specialty mix, emergency load and size. Very high occupancy can cause admission delays. Measure your own baseline and set targets by department rather than copying a single benchmark.",
-      },
+      { q: "What are the most important hospital KPIs?", a: "Bed occupancy, average length of stay, ARPOB, OPD waiting time, discharge turnaround time, lab TAT, accounts receivable days, claim deduction rate, readmission rate and patient satisfaction are a strong core set for most hospitals." },
+      { q: "How is ALOS calculated?", a: "Average length of stay is total inpatient days in a period divided by the number of discharges in that period. Decide upfront whether to include day care and how to count same-day admissions." },
+      { q: "What is ARPOB in hospitals?", a: "Average revenue per occupied bed. It is inpatient revenue divided by occupied bed days, showing how much revenue each occupied bed earns per day." },
+      { q: "How do you calculate bed occupancy rate?", a: "Divide inpatient days in the period by the number of available beds multiplied by days in the period, then multiply by 100 to get a percentage." },
+      { q: "What should a hospital owner dashboard show?", a: "A small set of numbers for today and this month, such as admissions, occupancy, revenue, collections, pending discharges and alerts, with trends and drill-down to the patients or bills behind each figure." },
+      { q: "What is a good bed occupancy rate for a hospital?", a: "It depends on specialty mix, emergency load and size. Very high occupancy can cause admission delays. Measure your own baseline and set targets by department rather than copying a single benchmark." },
     ],
-    cta: {
-      title: "Want a dashboard you can trust?",
-      text: "We build owner dashboards on top of events captured at the point of care, with every number traceable to patients and bills.",
-      href: "/healthcare/health-data-analysis",
-    },
+    cta: {"title":"Want a dashboard you can trust?","text":"We build owner dashboards on top of events captured at the point of care, with every number traceable to patients and bills.","href":"/healthcare/health-data-analysis"},
   },
   {
     slug: "hospital-data-security-dpdp-act",
     title: "DPDP Act for Hospitals: A Practical Data Security Checklist",
     metaTitle: "DPDP Act for Hospitals: Data Security Checklist",
-    description:
-      "What the DPDP Act and DPDP Rules 2025 mean for hospitals: consent, notices, role-based access, audit logs, breach notification, backups and vendor contracts.",
-    excerpt:
-      "A plain guide to the DPDP Act for hospitals, with a practical checklist covering consent, access control, audit logs, breach response and backups.",
+    description: "What the DPDP Act and DPDP Rules 2025 mean for hospitals: consent, notices, role-based access, audit logs, breach notification, backups and vendor contracts.",
+    excerpt: "A plain guide to the DPDP Act for hospitals, with a practical checklist covering consent, access control, audit logs, breach response and backups.",
     category: "Hospital Management",
-    tags: ["DPDP Act", "Data Security", "Privacy", "Compliance"],
-    keywords: [
-      "dpdp act hospitals",
-      "hospital data security",
-      "dpdp act healthcare",
-      "dpdp rules 2025 hospitals",
-      "patient data privacy india",
-      "hospital data breach notification",
-      "hospital software access control",
-      "healthcare data protection india",
-    ],
+    tags: ["DPDP Act","Data Security","Privacy","Compliance"],
+    keywords: ["dpdp act hospitals","hospital data security","dpdp act healthcare","dpdp rules 2025 hospitals","patient data privacy india","hospital data breach notification","hospital software access control","healthcare data protection india"],
     date: "2026-09-03",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1600&q=80",
@@ -1688,56 +1441,24 @@ The DPDP Act asks hospitals to treat patient data with the same discipline they 
 
 Algon builds consent capture, role-based access and audit trails into the [hospital management system](/healthcare/hospital-management-system) projects and [healthcare software development](/healthcare/healthcare-software-development) work we do. If you want a practical review of your current setup, [contact us](/contact).`,
     faq: [
-      {
-        q: "Does the DPDP Act apply to hospitals?",
-        a: "Yes. Hospitals process digital personal data of patients and staff, so they are data fiduciaries under the Digital Personal Data Protection Act, 2023 and the DPDP Rules notified in 2025.",
-      },
-      {
-        q: "When do DPDP obligations apply to hospitals?",
-        a: "The DPDP Rules were notified in November 2025 with a phased rollout. Most core obligations for data fiduciaries apply around 18 months after notification, so hospitals should prepare during 2026.",
-      },
-      {
-        q: "Do hospitals need patient consent under the DPDP Act for treatment emergencies?",
-        a: "No. The Act lists legitimate uses that do not need consent, including responding to a medical emergency involving a threat to life or health. Routine purposes beyond treatment, such as marketing, still need clear consent.",
-      },
-      {
-        q: "How quickly must a hospital report a data breach?",
-        a: "Affected individuals and the Data Protection Board must be informed without delay, with a detailed report to the Board within 72 hours under the DPDP Rules. CERT-In directions separately require many cyber incidents to be reported within six hours.",
-      },
-      {
-        q: "Can a patient ask a hospital to delete their medical records?",
-        a: "Patients can request erasure, but hospitals may retain records where other laws or regulations require it. Data not needed for treatment or legal retention, such as marketing lists, should be deleted on request.",
-      },
-      {
-        q: "What is the penalty for a hospital data breach under the DPDP Act?",
-        a: "Failure to take reasonable security safeguards to prevent a breach can attract penalties of up to ₹250 crore per instance, decided by the Data Protection Board.",
-      },
+      { q: "Does the DPDP Act apply to hospitals?", a: "Yes. Hospitals process digital personal data of patients and staff, so they are data fiduciaries under the Digital Personal Data Protection Act, 2023 and the DPDP Rules notified in 2025." },
+      { q: "When do DPDP obligations apply to hospitals?", a: "The DPDP Rules were notified in November 2025 with a phased rollout. Most core obligations for data fiduciaries apply around 18 months after notification, so hospitals should prepare during 2026." },
+      { q: "Do hospitals need patient consent under the DPDP Act for treatment emergencies?", a: "No. The Act lists legitimate uses that do not need consent, including responding to a medical emergency involving a threat to life or health. Routine purposes beyond treatment, such as marketing, still need clear consent." },
+      { q: "How quickly must a hospital report a data breach?", a: "Affected individuals and the Data Protection Board must be informed without delay, with a detailed report to the Board within 72 hours under the DPDP Rules. CERT-In directions separately require many cyber incidents to be reported within six hours." },
+      { q: "Can a patient ask a hospital to delete their medical records?", a: "Patients can request erasure, but hospitals may retain records where other laws or regulations require it. Data not needed for treatment or legal retention, such as marketing lists, should be deleted on request." },
+      { q: "What is the penalty for a hospital data breach under the DPDP Act?", a: "Failure to take reasonable security safeguards to prevent a breach can attract penalties of up to ₹250 crore per instance, decided by the Data Protection Board." },
     ],
-    cta: {
-      title: "Is your hospital system DPDP-ready?",
-      text: "We review consent flows, access control, audit logs and backups, and build what is missing into your hospital software.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Is your hospital system DPDP-ready?","text":"We review consent flows, access control, audit logs and backups, and build what is missing into your hospital software.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "migrating-from-legacy-hospital-software",
     title: "How to Replace Hospital Software Without Downtime: A Migration Guide",
     metaTitle: "Replace Hospital Software Without Downtime",
-    description:
-      "How to replace hospital software without downtime: when to switch, data migration, cutover planning and keeping the old system available in read-only mode.",
-    excerpt:
-      "A step-by-step guide to migrating from legacy hospital software, from deciding to switch to a cutover that keeps OPD, wards and billing running.",
+    description: "How to replace hospital software without downtime: when to switch, data migration, cutover planning and keeping the old system available in read-only mode.",
+    excerpt: "A step-by-step guide to migrating from legacy hospital software, from deciding to switch to a cutover that keeps OPD, wards and billing running.",
     category: "Hospital Management",
-    tags: ["Migration", "Legacy Software", "HMS", "Cutover"],
-    keywords: [
-      "replace hospital software",
-      "hms migration",
-      "migrating from legacy hospital software",
-      "hospital software data migration",
-      "switch hospital management system",
-      "hospital software cutover plan",
-      "legacy his replacement",
-    ],
+    tags: ["Migration","Legacy Software","HMS","Cutover"],
+    keywords: ["replace hospital software","hms migration","migrating from legacy hospital software","hospital software data migration","switch hospital management system","hospital software cutover plan","legacy his replacement"],
     date: "2026-08-27",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1600&q=80",
@@ -1884,36 +1605,14 @@ You can replace hospital software without stopping the hospital. The keys are de
 
 Algon plans migrations onto the custom [hospital management system](/healthcare/hospital-management-system) builds we deliver, with our team on site through cutover. If your current software is holding you back, [contact us](/contact) and we will help you plan the move.`,
     faq: [
-      {
-        q: "Can we replace hospital software without stopping operations?",
-        a: "Yes. With trial migrations, a low-volume cutover window, paper downtime forms and the old system kept in read-only mode, patient care can continue with only brief system switching time.",
-      },
-      {
-        q: "How long does it take to migrate from legacy hospital software?",
-        a: "For a 50 to 200 bed hospital, around three to four months from discovery to stabilisation is typical. Complex integrations, multiple branches or poor-quality legacy data can extend this.",
-      },
-      {
-        q: "Should we migrate all historical data to the new system?",
-        a: "Usually not. Migrate the patient master, recent clinical summaries, open balances and opening stock. Keep older history in a read-only archive linked by patient ID.",
-      },
-      {
-        q: "What if our old vendor will not give us our data?",
-        a: "Check your contract for data ownership and export rights, request a full export early, and involve legal advice if needed. Patient data belongs to the hospital, not the software vendor.",
-      },
-      {
-        q: "What happens to patients who are admitted during the switch?",
-        a: "Either migrate open admissions with their charges at cutover, with careful reconciliation, or let them complete their stay on the old system while new admissions go to the new one.",
-      },
-      {
-        q: "Is it better to modernise or replace legacy hospital software?",
-        a: "Modernise if your workflows are good and you own the code but the technology is outdated. Replace if the system is unsupported, insecure or no longer fits how the hospital works.",
-      },
+      { q: "Can we replace hospital software without stopping operations?", a: "Yes. With trial migrations, a low-volume cutover window, paper downtime forms and the old system kept in read-only mode, patient care can continue with only brief system switching time." },
+      { q: "How long does it take to migrate from legacy hospital software?", a: "For a 50 to 200 bed hospital, around three to four months from discovery to stabilisation is typical. Complex integrations, multiple branches or poor-quality legacy data can extend this." },
+      { q: "Should we migrate all historical data to the new system?", a: "Usually not. Migrate the patient master, recent clinical summaries, open balances and opening stock. Keep older history in a read-only archive linked by patient ID." },
+      { q: "What if our old vendor will not give us our data?", a: "Check your contract for data ownership and export rights, request a full export early, and involve legal advice if needed. Patient data belongs to the hospital, not the software vendor." },
+      { q: "What happens to patients who are admitted during the switch?", a: "Either migrate open admissions with their charges at cutover, with careful reconciliation, or let them complete their stay on the old system while new admissions go to the new one." },
+      { q: "Is it better to modernise or replace legacy hospital software?", a: "Modernise if your workflows are good and you own the code but the technology is outdated. Replace if the system is unsupported, insecure or no longer fits how the hospital works." },
     ],
-    cta: {
-      title: "Stuck on legacy hospital software?",
-      text: "We plan and run hospital software migrations with trial runs, reconciliation and our team on site through cutover.",
-      href: "/product-engineering/application-modernization",
-    },
+    cta: {"title":"Stuck on legacy hospital software?","text":"We plan and run hospital software migrations with trial runs, reconciliation and our team on site through cutover.","href":"/product-engineering/application-modernization"},
   },
 ]
 export default posts
