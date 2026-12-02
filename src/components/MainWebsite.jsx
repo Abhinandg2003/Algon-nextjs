@@ -90,7 +90,7 @@ const SLIDES = [
     muxmob: "Z9H02Sp013c3gOQ300VxEVhBmZwtJDQzMjUdVT515Kxsus", // Mux: "medical-mobile"
     video: "/videos/algonhero-4.mp4",
     videomob:"/videos/algon-hero-4mobile.mp4",
-    headline: "Flawless Medical\nSoftwares",
+    headline: "Run the hospital.\nNot the software.",
     sub: "Digital. Physical. Boundless.",
     accent: "rgba(80,120,255,0.9)",
   },
@@ -100,7 +100,7 @@ const SLIDES = [
     muxmob: "BuIFnBRJO8wleS01LB7FQm02x8Mf2xs02TW7gdv02CzArq8", // Mux: "team-mobile"
     video: "/videos/hero-2-comp-comp.mp4",
     videomob:"/videos/hero-2-comp-comp-mob.mp4",
-    headline: "Managed Engineering\nServices",
+    headline: "Hire an outcome.\nNot a headcount.",
     sub: "Every pixel, intentional.",
     accent: "rgba(255,80,120,0.9)",
   },
@@ -110,7 +110,7 @@ const SLIDES = [
     muxmob: "FOcj2X4UGnVnUYTTO02EgMDNI008mbscprnT7il4cJQX4", // Mux: "graph-mobile"
     video: "/videos/hero-4-comp-comp.mp4",
     videomob:"/videos/hero-4-comp-comp-mob.mp4",
-    headline: "AI that Actually\nWorks",
+    headline: "AI with a job.\nNot a demo.",
     sub: "We just build it first.",
     accent: "rgba(80,220,180,0.9)",
   },
