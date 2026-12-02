@@ -832,168 +832,147 @@ A laboratory information system earns its value in two places: barcoding that ti
   },
   {
     slug: "operation-theatre-management-software",
-    title: "Operation Theatre Management System: Scheduling, Safety and Consumables",
-    metaTitle: "Operation Theatre Management System: OT Guide",
-    description: "An operation theatre management system guide: OT scheduling, pre-op readiness, the WHO surgical safety checklist, implants, consumables and OT utilisation.",
-    excerpt: "How OT management software keeps theatres on schedule and safe: booking, pre-op readiness, WHO checklist, implant and consumable tracking, and utilisation reports.",
+    title: "Operating Theatre Management Software: Analytics and What to Record",
+    metaTitle: "Operating Theatre Management Software and Analytics",
+    description: "Operating theatre management software: the OT timestamps to record, first-case start, turnover and utilisation definitions, a worked example and HMS must-haves.",
+    excerpt: "Theatre analytics is arithmetic on timestamps. Here are the times an OT module must capture, the standard KPI definitions, a worked one-day example and what to demand from an HMS.",
     category: "Hospital Management",
-    tags: ["Operation Theatre","OT Scheduling","Patient Safety","HMS"],
-    keywords: ["operation theatre management system","ot management software","ot scheduling software","surgery scheduling system","who surgical safety checklist software","ot consumables tracking","implant tracking hospital","ot utilisation report"],
+    tags: ["Operation Theatre","OT Analytics","Turnover Time","Patient Safety","HMS"],
+    keywords: ["operating theatre management software","operating theatre analytics software","operating theatre analytics","hospital theatre timer program","operation theatre management software","ot management system","operation theatre scheduling software","ot turnover time","first case on-time start"],
     date: "2026-09-26",
+    updated: "2026-12-01",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1551076805-e1869033e561?w=1600&q=80",
     imageAlt: "Surgical team at work in a hospital operation theatre",
-    content: `An **operation theatre management system** plans and records everything around a surgery: booking the theatre, making sure the patient is ready, running the safety checklist, recording the anaesthesia and surgery notes, tracking implants and consumables, and sending the charges to the bill. Done well, it keeps theatres running on time and makes every surgery traceable.
+    content: `Operating theatre management software does two jobs: it schedules cases, and it records what actually happened to each one as timestamps. Theatre analytics is arithmetic on those timestamps. First-case on-time start, turnover time, utilisation and cancellation rates are only as trustworthy as the seven or eight times the OT module captures for every case.
 
-The operation theatre is one of the most expensive spaces in a hospital, and one of the hardest to coordinate. A single delayed first case can push every surgery that day into the evening. A missing consent form, an unavailable implant or a pending pre-anaesthetic check can cancel a case after the patient has fasted all night.
+An operation theatre management system (OT management system) is software that books theatre sessions and cases, tracks pre-operative readiness, records the safety checklist, anaesthesia and operation notes, implants and consumables, and computes performance measures from case times.
 
-This guide explains what OT management software should cover, how to schedule theatres realistically, how to build the WHO Surgical Safety Checklist into the workflow, how to track implants and consumables, and which OT metrics are worth reviewing every week.
+## The timestamps every case needs
 
-## Why OT schedules slip
+A "hospital theatre timer program" is, underneath, one table of events: case ID, event code, time, recorded by. The definitions below come from Ontario Health's [Surgical Efficiency Targets Program data guide](https://hsihelp.ontariohealth.ca/hsi/assets/misc_doc/Sx/SETP_Data%20Standardization%20Guide_v10.pdf) (SETP), which also states the validation rules a clean dataset needs. Procedure start and finish follow the US Association of Anesthesia Clinical Directors (AACD) glossary as reproduced by the CDC's NHSN.
 
-Most OT delays are not caused by the surgery itself. They come from coordination failures before and between cases.
-
-- The first case starts late because the patient, the surgeon or the anaesthetist is not ready at the scheduled time.
-- Pre-anaesthetic check (PAC) results or blood investigations are pending on the morning of surgery.
-- Consent is incomplete or the site is not marked.
-- The implant or special instrument set is not available or not sterilised.
-- Turnover between cases takes longer than planned because cleaning and set-up are not coordinated.
-- Emergency cases are inserted without a clear rule for bumping elective cases.
-
-Each of these is visible in advance if the information is in one place. That is the main job of an OT system.
-
-> **Key takeaway:** Most OT cancellations on the day of surgery are predictable the day before. Software should surface them while there is still time to fix them.
-
-## What an operation theatre management system should cover
-
-The OT module touches surgeons, anaesthetists, OT nurses, ward nurses, CSSD, stores, pharmacy and billing. A connected system gives each of them the part they need.
-
-| Stage | What the system handles | Typical owner |
+| Timestamp | Definition | Recorded by |
 |---|---|---|
-| Booking | Surgery request, procedure, surgeon, theatre, date and time | Surgeon's team or OT coordinator |
-| Pre-op readiness | PAC, investigations, consent, site marking, fasting, blood | Ward nurse and anaesthetist |
-| Resources | Implants, special instruments, equipment, CSSD sets | OT in-charge and stores |
-| Safety checklist | Sign in, time out, sign out | OT team |
-| Intra-op records | Anaesthesia record, surgery notes, counts, specimens | Anaesthetist, surgeon, scrub nurse |
-| Post-op | Recovery notes, transfer to ward or ICU, post-op orders | Recovery nurse and surgeon |
-| Billing | Procedure, OT time, consumables, implants, package | Billing |
+| Scheduled start | Planned time the patient should be in the room, fixed at booking | Scheduler |
+| Patient in room | Time the patient is in the OR on the day of surgery | Circulating nurse |
+| Anaesthesia start | When the anaesthesia team begins preparing the patient for an anaesthetic in the OR | Anaesthetist |
+| Procedure start | When the procedure begins, for example incision | Scrub nurse or surgeon |
+| Procedure finish | When all instrument and sponge counts are verified correct, any post-operative X-rays to be done in the OR are completed, drains and dressings are secured and the surgeons have finished all procedure-related activity | Scrub nurse |
+| Patient out of room | Time the patient is out of the OR | Circulating nurse |
+| Cleaning start and room ready | Local extra stamps, not required by SETP; they split turnover into clean-up and waiting | OT assistant |
+| Booking time, cancellation time and reason | Needed for add-on and same-day cancellation rates | Scheduler |
 
-## OT scheduling that reflects reality
+Note that "procedure finish" is not the last stitch: it includes verified counts, so a module that will not save the finish time without a count result ties the safety record to the clock.
 
-OT scheduling software is only useful if the schedule is believable. Several design choices make the difference.
+## KPIs computed from the timestamps, with precise definitions
 
-1. **Procedure durations by surgeon:** use each surgeon's historical average for each procedure, not a single standard time.
-2. **Turnover time built in:** add realistic cleaning and set-up time between cases, by theatre and procedure type.
-3. **Block scheduling:** give regular surgeons fixed theatre blocks, and release unused blocks by a set deadline.
-4. **Emergency rules:** decide in advance which theatre takes emergencies and how elective cases are rescheduled.
-5. **Resource conflicts:** warn when two cases on the same day need the same C-arm, laparoscopy tower or instrument set.
-6. **Live status board:** show each theatre's current case, stage and expected finish, visible to wards and families' waiting areas where appropriate.
-
-The live board matters more than it seems. When the ward knows the theatre will be ready in 20 minutes, the next patient is shifted on time instead of when someone phones.
-
-> **Tip:** Measure first-case on-time start separately. It is the single number that most affects the rest of the OT day.
-
-## Pre-op readiness: closing the gaps before surgery
-
-A pre-op readiness checklist in the system turns the night-before scramble into a visible list. For each booked case, the system shows what is done and what is pending.
-
-- Pre-anaesthetic check completed and fitness recorded
-- Required investigations done, with results reviewed
-- Informed consent for surgery and anaesthesia recorded
-- Surgical site marked where applicable
-- Fasting instructions given and confirmed
-- Blood grouping and cross-match, with units reserved if needed
-- Implant and special equipment confirmed available
-- Insurance pre-authorisation approved for insured patients
-
-Send a readiness summary to the OT coordinator the evening before, listing every case with a pending item. That one report prevents many morning cancellations. Insurance approval in particular often sits with a different team; our guide to [TPA claims management](/blogs/hospital-insurance-tpa-claims-management) covers how to keep that on track.
-
-## Building the WHO Surgical Safety Checklist into the workflow
-
-The WHO Surgical Safety Checklist is a widely adopted tool with three pause points: **Sign In** before induction of anaesthesia, **Time Out** before skin incision, and **Sign Out** before the patient leaves the operating room. Each pause point confirms specific items, such as patient identity, procedure and site, anaesthesia safety checks, allergies, antibiotic prophylaxis, imaging availability, and instrument, sponge and needle counts.
-
-On paper, the checklist is often filled in after the fact. In software, it can be part of the flow.
-
-1. The system will not move the case to "induction" until Sign In items are confirmed.
-2. Time Out shows the patient, procedure and site from the booking, so the team confirms against the record rather than memory.
-3. Sign Out records counts, specimen labelling and any equipment issues, with names of the team members confirming.
-4. Each confirmation is timestamped and attributed, creating an audit trail.
-
-Many hospitals adapt the checklist to local practice, which WHO encourages. Keep the adaptations in the system configuration so they apply consistently. NABH standards also expect documented safe surgery practices, and a timestamped checklist is strong evidence. See our post on [NABH compliant hospital management software](/blogs/nabh-compliant-hospital-management-software).
-
-> **Watch out:** A checklist that can be ticked in bulk after surgery is not a safety tool. Make each pause point happen at its moment, on a screen inside the theatre.
-
-## Implants, consumables and CSSD tracking
-
-OT consumables and implants are a large share of surgical cost, and a frequent source of billing disputes and stock loss.
-
-| Item type | What to track | Why |
+| KPI | Definition | Source and target |
 |---|---|---|
-| Implants | Make, model, batch or lot, serial number, sticker, patient | Traceability for recalls and claims |
-| High-value consumables | Item, quantity, batch, case | Cost and billing accuracy |
-| Routine consumables | Standard kits per procedure, plus extras | Consumption control |
-| Instrument sets | CSSD cycle, sterilisation date, set ID, case | Infection control |
-| Drugs and anaesthesia agents | Issue, use, return, narcotic records | Compliance and cost |
+| First-case on-time start | First cases with the patient in room no more than 5 minutes after scheduled start, divided by all first cases (weekdays; add-ons and emergency priorities excluded) | SETP; provincial best-practice target 85% |
+| Turnover time | Next patient in room minus current patient out of room, same room; SETP leaves gaps over 60 minutes out of the average | SETP |
+| In-room utilisation | In-room minutes plus average turnover per case, divided by adjusted available minutes | SETP; target 90 to 100% (7 am to 4 pm) |
+| Touch-time utilisation (NHS) | Anaesthesia start to patient leaving theatre, summed over a list, divided by available session time; capped counts only time inside the planned session | GIRFT high-volume low-complexity programme; 85% target by 2024/25 |
+| Same-day cancellation rate | Same-day cancellations divided by cases plus same-day cancellations; in-room cancellations are tracked separately | SETP; target 5% |
+| Add-on share | Cases booked on the day of surgery divided by all cases | SETP |
+| Case-duration accuracy | Actual in-to-out time within the greater of 15 minutes or 25% of the estimate | SETP |
+| Checklist completion | Cases with the surgical safety checklist completed divided by all cases | SETP; target 100% |
 
-Procedure kits help a lot. Define a standard kit for each common procedure. The OT store issues the kit, the team records extras and returns, and only the actual consumption is charged. For package patients, the system compares actual consumption with the package's allowance. Our [hospital inventory management software](/blogs/hospital-inventory-management-software) guide covers OT stores, consignment implants and reorder levels in more detail.
+> **Watch out:** "Utilisation" has several definitions. A published paper on touch-time utilisation [calls it a crude measure of productivity](https://pmc.ncbi.nlm.nih.gov/articles/PMC11488670/) that cannot show causes such as anaesthetic-room delays or a missing recovery bed. Pick one definition, print its formula on the dashboard and keep it fixed so trends mean something.
 
-## Intra-op and post-op documentation
+## A worked example: one theatre, four cases, one day
 
-Operation notes and anaesthesia records are clinical and legal documents. The OT system should make them complete without slowing down the team.
+The sample below is ILLUSTRATIVE, not real data. One theatre, booked session 08:00 to 16:00 (480 minutes).
 
-- Structured anaesthesia record: technique, drugs, doses, times, vitals and events.
-- Operation notes from procedure-specific templates, with free text for findings.
-- Specimen records linked to histopathology orders in the lab.
-- Post-op orders that flow directly to the ward's nursing tasks and pharmacy.
-- Recovery room notes and criteria for transfer to ward or ICU.
+| Case | Scheduled | In room | Anaesthesia start | Incision | Procedure finish | Out of room |
+|---|---|---|---|---|---|---|
+| 1 | 08:00 | 08:14 | 08:16 | 08:34 | 09:41 | 09:55 |
+| 2 | 10:15 | 10:28 | 10:30 | 10:47 | 11:52 | 12:08 |
+| 3 | 12:30 | 12:44 | 12:46 | 13:02 | 13:40 | 13:52 |
+| 4 | 14:10 | 14:20 | 14:22 | 14:35 | 15:46 | 16:03 |
 
-Where theatre monitors and anaesthesia machines support data export, vital signs can be captured automatically. That is an integration project in its own right and depends on the equipment. Our [healthcare integration](/healthcare/healthcare-integration) team scopes those connections device by device. Post-op tasks continue in the ward, as described in our [nursing management system](/blogs/nursing-management-system) guide.
+- **First-case on-time start:** the patient was in room 14 minutes after 08:00, so the first case missed the 5-minute rule.
+- **Turnover:** 10:28 minus 09:55 is 33 minutes, 12:44 minus 12:08 is 36 and 14:20 minus 13:52 is 28. The average is (33 + 36 + 28) ÷ 3 = 32.3 minutes.
+- **Utilisation, four ways:** raw in-room time, patient in to patient out with no turnover added, is 372 minutes (101 + 100 + 68 + 103) ÷ 480 = 77.5%. SETP's own in-room utilisation adds the average turnover to every case, so this day would score (372 + 4 × 32.3) ÷ 480 = about 104%, against its 90 to 100% target. Never compare a raw figure with that target. Touch time 364 ÷ 480 = 75.8%. Capped touch time, with case 4 counted only to 16:00, is 361 ÷ 480 = 75.2%. Incision to finish (cutting time) 241 ÷ 480 = 50.2%.
+- **Empty minutes:** from 08:00 to the last patient leaving at 16:03 is 483 minutes, so 483 minus 372 leaves 111 minutes with no patient in the room: 14 from the late start and 97 from turnovers.
 
-## OT metrics worth reviewing weekly
+With the two extra stamps, the turnover splits:
 
-- **First-case on-time start:** share of days the first case starts within an agreed margin.
-- **OT utilisation:** booked or used theatre time as a share of available time.
-- **Turnover time:** time from one patient leaving to the next patient entering.
-- **Same-day cancellations:** count and reasons (patient not fit, not ready, no bed, no implant).
-- **Overruns:** cases running past their scheduled slot, by surgeon and procedure.
-- **Checklist compliance:** cases with all three pause points completed on time.
-- **Consumable variance:** actual versus standard kit consumption per procedure.
+| Gap | Out to cleaning start | Cleaning and set-up | Room ready to next patient in | Total |
+|---|---|---|---|---|
+| Case 1 to 2 | 3 | 18 | 12 | 33 |
+| Case 2 to 3 | 3 | 18 | 15 | 36 |
+| Case 3 to 4 | 2 | 16 | 10 | 28 |
+| All gaps | 8 | 52 | 37 | 97 |
 
-Reasons for cancellation should be picked from a list, not typed freely, so you can count them. Over a few months, they show exactly which process to fix.
+> **Key takeaway:** A raw utilisation figure of 75 to 78% can look acceptable, yet 37 of the 97 turnover minutes (38%) were the room ready and waiting for the patient. That points first at ward or pre-op holding, not cleaning. Only the extra timestamps reveal it.
 
-### OT management software checklist
+## Scheduling rules the software should enforce
 
-- Booking with procedure, surgeon, anaesthetist, theatre and equipment
-- Procedure durations based on history, with turnover time
-- Block scheduling and emergency rules
-- Live theatre status board
-- Pre-op readiness list with an evening-before summary
-- WHO checklist built into the case flow, with timestamps
-- Structured anaesthesia records and operation note templates
-- Implant tracking with batch and serial numbers
-- Procedure kits, extras and returns for consumables
-- CSSD set tracking linked to cases
-- Charges flowing to the bill and package comparison
-- Utilisation, turnover, cancellation and compliance reports
+A schedule is believable only if its inputs are measured. The OT module should:
 
-## Fitting OT software to your hospital
+1. Estimate duration from history per surgeon and procedure, and report accuracy against the SETP tolerance above.
+2. Insert turnover from measured medians per theatre and procedure type, not a flat figure.
+3. Support block time with a release deadline for unused slots.
+4. Flag add-ons and emergencies from the booking time, so they are visible in analytics.
+5. Gate each booked case on readiness the evening before: pre-anaesthetic check, consent, site marking, investigations, blood, implant availability and insurance approval.
+6. Record cancellation reasons from a pick-list that separates controllable causes (SETP lists bed not available, delayed schedule, hospital resources and staff unavailable) from patient factors.
 
-A cataract-focused eye hospital, a cardiac centre and a general multi-specialty hospital run their theatres very differently. Short high-volume lists, long complex cases and mixed emergency and elective workloads each need different scheduling rules.
+Bed availability is the usual hidden constraint; see [IPD and bed management software](/blogs/ipd-and-bed-management-software), and for forecasting see [AI operating theatre scheduling](/blogs/ai-operating-theatre-scheduling).
 
-That is why we treat the OT as one connected part of a wider [hospital management system](/healthcare/hospital-management-system), configured around how your surgeons and OT staff actually work. At Algon, we usually start by following a few real cases from booking to billing, and listing every point where someone had to phone, wait or write something twice.
+## Records the OT module must hold: WHO checklist, counts, consent, anaesthesia, implants
 
-## Conclusion
+| Record | What to capture | Standard |
+|---|---|---|
+| WHO Surgical Safety Checklist | Three timed pauses (sign in, time out, sign out) with the team's names | [WHO checklist](https://www.who.int/teams/integrated-health-services/patient-safety/research/safe-surgery/tool-and-resources), 19 items |
+| Counts | Instrument, sponge and needle count result, tied to procedure finish | WHO sign out; AACD finish definition |
+| Consent | Surgical consent by the surgeon and anaesthesia consent by the anaesthesiologist, before the procedure or induction | NABH 6th edition COP.14.c and COP.13.d |
+| Anaesthesia record | Pre-anaesthesia assessment and documented plan, pre-induction assessment, monitoring, drugs, recovery status and transfer criteria | NABH COP.13 |
+| Operation note | Documented before the patient leaves recovery | NABH COP.14.e |
+| Implants | Batch and serial number in the patient record, the master logbook and the discharge summary; recall process | NABH MOM.10.d and MOM.10.e |
 
-An operation theatre management system earns its place by keeping theatres on schedule and every surgery traceable. Schedule with realistic durations and turnover times, surface pre-op gaps the evening before, build the WHO Surgical Safety Checklist into the case flow, track implants and consumables to the patient, and review a short set of OT metrics every week. The theatre will run on time more often, and the bill will reflect the surgery that actually happened.`,
+The checklist pauses are specific. Sign in covers identity, site, procedure and consent, site marking, the anaesthesia machine and medication check, pulse oximeter, allergy, airway and blood-loss risk. Time out covers introductions, patient, procedure and incision site, antibiotic prophylaxis within 60 minutes, critical events, sterility and imaging. Sign out covers the procedure name, counts, specimen labels, equipment problems and recovery concerns. WHO encourages local additions. Across eight hospitals, a before-and-after study reported inpatient complications falling from 11.0% to 7.0% and deaths from 1.5% to 0.8% after the checklist was introduced ([Haynes et al., NEJM 2009](https://pubmed.ncbi.nlm.nih.gov/19144931/)); it was not a randomised trial. The record types above map to the [NABH 6th edition](https://portal.nabh.co/images/Standards/NABH%20Hospital%20Accreditation%20Standard%206th%20Edition%20January%202025.pdf) chapters on anaesthesia, surgery and implants; read the current manual for the exact wording.
+
+## Consumables and implants
+
+Define a standard kit per procedure, record extras and returns when the case closes, and charge actual consumption against the package allowance. Scan implant lot and serial numbers at the case and link them to the patient, bill and discharge summary. [Hospital inventory management software](/blogs/hospital-inventory-management-software) covers OT stores, consignment stock and reorder levels.
+
+## What to demand from an HMS OT module
+
+1. A raw event export (case, event, time, user) through an API or database view, not only dashboards.
+2. Timestamps entered at the moment on a theatre screen, with late entries flagged and every edit audit-trailed.
+3. Sequence validation that rejects impossible orders, such as incision before patient in room.
+4. Counts required before procedure finish is saved, and checklist pauses that cannot be ticked in bulk.
+5. Pick-list reasons for delays and cancellations.
+6. Add-on and emergency flags set at booking.
+7. A definitions screen showing the formula behind every KPI.
+8. Implant lot and serial linked to patient, bill and discharge summary.
+9. One synchronised clock across all devices.
+10. A feed into your [hospital KPI dashboard](/blogs/hospital-kpis-dashboard) and, as data grows, a [hospital data warehouse](/blogs/hospital-data-warehouse-design).
+
+## How Algon builds OT modules
+
+We build the OT module as one connected part of the [hospital management system](/healthcare/hospital-management-system), configured around how your surgeons and OT staff work. We start by following a few real cases from booking to billing and listing every point where someone had to phone, wait or write something twice. Then we build in short cycles you can see early, on proven building blocks from earlier deployments, with a named owner for every hand-off and the code and accounts in your name.
+
+For OT, that means the event table first: timestamps captured on a theatre screen, validated at entry, and designed so the raw events are yours to export. Our [inpatient, pharmacy and lab build for a specialty hospital](/work/hospital-os-ipd-pharmacy-lab) shows how these modules share one patient record. To scope an OT module, start with our [hospital management system service](/healthcare/hospital-management-system).
+
+## What to do next
+
+1. Time 20 consecutive cases by hand, or pull four weeks of HMS data, with the timestamps above.
+2. Choose one utilisation definition and write its formula down.
+3. Compute first-case on-time start and the turnover split, then find your largest block of empty minutes.
+4. Check your HMS OT module against the ten demands above.
+5. Add cleaning-start and room-ready stamps for a month before changing any process.`,
     faq: [
-      { q: "What is an operation theatre management system?", a: "It is software that manages surgery from booking to billing: OT scheduling, pre-op readiness, the surgical safety checklist, anaesthesia and operation records, implants and consumables, post-op orders and charges." },
-      { q: "What are the three phases of the WHO Surgical Safety Checklist?", a: "Sign In before induction of anaesthesia, Time Out before skin incision, and Sign Out before the patient leaves the operating room." },
-      { q: "How do you calculate OT utilisation?", a: "Divide the theatre time used for cases (or booked, depending on your definition) by the total available theatre time in the period, and express it as a percentage. Agree one definition and use it consistently." },
-      { q: "How can a hospital reduce same-day surgery cancellations?", a: "Track pre-op readiness for every booked case and send a summary of pending items, such as PAC, investigations, consent, blood or implants, to the OT coordinator the evening before surgery." },
-      { q: "Why should implants be tracked by batch and serial number?", a: "So every implant can be traced to the patient who received it. This is essential for recalls, insurance claims and billing accuracy." },
-      { q: "Can OT software capture vitals from monitors automatically?", a: "Where the monitors and anaesthesia machines support data export, yes. It requires device-by-device integration, so confirm your equipment's capabilities first." },
+      { q: "What is an operation theatre management system?", a: "It is software that books theatre sessions and cases, tracks pre-operative readiness, records the safety checklist, anaesthesia and operation notes, implants and consumables, and computes performance measures such as first-case start, turnover and utilisation from case timestamps." },
+      { q: "How do you calculate OT turnover time?", a: "Subtract the time the current patient leaves the room from the time the next patient enters the same room. Ontario's SETP programme, for example, averages these gaps and leaves out any over 60 minutes. Add cleaning-start and room-ready stamps to see where the minutes go." },
+      { q: "How is first-case on-time start defined?", a: "Under SETP it is the share of first cases of the day with the patient in the room no more than 5 minutes after the scheduled start, on weekdays, excluding add-ons and emergency priorities. Its provincial best-practice target is 85%." },
+      { q: "How do you calculate OT utilisation?", a: "It depends on the definition. In-room utilisation divides in-room time plus average turnover by available minutes. NHS touch-time utilisation divides anaesthesia start to leaving theatre by session time, and the capped version ignores overruns. Choose one, publish the formula and keep it fixed." },
+      { q: "What timestamps should an OT module record?", a: "Scheduled start, patient in room, anaesthesia start, procedure start, procedure finish, patient out of room, plus booking time, cancellation time and reason. Adding cleaning start and room ready splits turnover into cleaning and waiting." },
+      { q: "What are the three phases of the WHO Surgical Safety Checklist?", a: "Sign in before induction of anaesthesia, time out before skin incision, and sign out before the patient leaves the operating room. The checklist has 19 items, each confirmed verbally by the team, and WHO encourages local additions." },
+      { q: "What good turnover time should we aim for?", a: "There is no single universal benchmark, and results depend on how the interval is defined and on case mix. Measure your own median by theatre and procedure type, then work on the largest component, which is often waiting for the patient rather than cleaning." },
     ],
-    cta: {"title":"Keep your theatres on schedule","text":"We follow real cases from booking to billing with your OT team and show where a connected OT module would prevent delays and cancellations.","href":"/healthcare/hospital-management-system"},
+    cta: {"title":"Get theatre data you can trust","text":"Tell us how your OT runs today. We will map the timestamps and records your HMS needs, and show what analytics they enable.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "nursing-management-system",

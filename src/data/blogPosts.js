@@ -31,6 +31,17 @@ import demandHealthcareAiAndApps from "./blog/demand-healthcare-ai-and-apps"
 import demandAiFundamentals from "./blog/demand-ai-fundamentals"
 import demandAiServices from "./blog/demand-ai-services"
 import demandProductDevelopment from "./blog/demand-product-development"
+import batch4IndiaCompliance from "./blog/batch4-india-compliance"
+import batch4UaeHospitalMoney from "./blog/batch4-uae-hospital-money"
+import batch4ClinicSoftware from "./blog/batch4-clinic-software"
+import batch4HospitalDepth from "./blog/batch4-hospital-depth"
+import batch4HealthInfra from "./blog/batch4-health-infra"
+import batch4HealthAiPayer from "./blog/batch4-health-ai-payer"
+import batch4AiCosts from "./blog/batch4-ai-costs"
+import batch4AiOps from "./blog/batch4-ai-ops"
+import batch4ProductCore from "./blog/batch4-product-core"
+import batch4ProductBusiness from "./blog/batch4-product-business"
+import batch4ProductOps from "./blog/batch4-product-ops"
 
 export const BLOG_CATEGORIES = [
   "Hospital Management",
@@ -70,6 +81,11 @@ const BATCHES = [
   [...hmsGuides, ...hmsModules, ...hmsStrategy, ...clinicAndHealthAi, ...engineeringAndAi],
   [...innovationClinicalAi, ...innovationHospitalOps, ...innovationDigitalHealth, ...innovationAiAgents, ...innovationAutomation],
   [...demandHealthcareSoftware, ...demandHealthcareAiAndApps, ...demandAiFundamentals, ...demandAiServices, ...demandProductDevelopment],
+  [
+    ...batch4IndiaCompliance, ...batch4UaeHospitalMoney, ...batch4ClinicSoftware, ...batch4HospitalDepth,
+    ...batch4HealthInfra, ...batch4HealthAiPayer, ...batch4AiCosts, ...batch4AiOps,
+    ...batch4ProductCore, ...batch4ProductBusiness, ...batch4ProductOps,
+  ],
 ]
 
 export const POSTS = BATCHES.flatMap((batch) =>

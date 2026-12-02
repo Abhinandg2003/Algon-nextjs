@@ -4,22 +4,11 @@ const posts = [
     slug: "ehr-vs-emr-difference",
     title: "EHR vs EMR vs PHR: The Real Difference and Which One You Need",
     metaTitle: "EHR vs EMR vs PHR: The Real Difference Explained",
-    description:
-      "EHR vs EMR explained: what each record holds, who can see it, how PHR, HIS and HMS fit in, and which one a clinic, hospital or multi-site group needs.",
-    excerpt:
-      "An EMR is one practice's digital chart. An EHR follows the patient across providers. Here is the full difference, with PHR, HIS and HMS in the picture, and a decision table by setting.",
+    description: "EHR vs EMR explained: what each record holds, who can see it, how PHR, HIS and HMS fit in, and which one a clinic, hospital or multi-site group needs.",
+    excerpt: "An EMR is one practice's digital chart. An EHR follows the patient across providers. Here is the full difference, with PHR, HIS and HMS in the picture, and a decision table by setting.",
     category: "Healthcare IT",
-    tags: ["EHR", "EMR", "PHR", "Interoperability"],
-    keywords: [
-      "ehr vs emr",
-      "ehr vs emr difference",
-      "emr vs ehr vs phr",
-      "what is ehr in healthcare",
-      "what is emr in healthcare",
-      "ehr vs emr systems",
-      "difference between emr and ehr",
-      "is epic an ehr or emr",
-    ],
+    tags: ["EHR","EMR","PHR","Interoperability"],
+    keywords: ["ehr vs emr","ehr vs emr difference","emr vs ehr vs phr","what is ehr in healthcare","what is emr in healthcare","ehr vs emr systems","difference between emr and ehr","is epic an ehr or emr"],
     date: "2026-11-12",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1600&q=80",
@@ -145,57 +134,24 @@ EMR and EHR describe the same core clinical data. The EMR stays inside one organ
 
 Pick based on where your data must go, not on the label. If your patients, regulators or referral partners need the record outside your walls, you need EHR capability, whatever the product is called.`,
     faq: [
-      {
-        q: "What is the main difference between an EHR and an EMR?",
-        a: "An EMR is a digital chart used inside one practice or hospital. An EHR holds the same clinical data but is built to be shared securely with other providers, labs and the patient, using common standards such as FHIR.",
-      },
-      {
-        q: "Is Epic an EHR or an EMR?",
-        a: "Epic is an EHR. It is certified under the US ONC Health IT Certification Program, exposes FHIR APIs and connects to exchange networks, so its records are designed to move between organisations. Staff often still call it 'the EMR' out of habit.",
-      },
-      {
-        q: "What is a PHR and how is it different from an EHR?",
-        a: "A PHR, or personal health record, is controlled by the patient, who decides what goes into it and who sees it. An EHR is maintained by healthcare providers. A PHR often pulls data from one or more EHRs.",
-      },
-      {
-        q: "Which is better for a small clinic, an EMR or an EHR?",
-        a: "A small clinic with few referrals can do well with a good EMR that has a patient app and export. If you are in a market that requires exchange connections, such as Dubai or Abu Dhabi, or certified technology, as for US Medicare billing, you need EHR capability.",
-      },
-      {
-        q: "Are EHR and EMR the same thing?",
-        a: "They are often used interchangeably, and many products marketed as EMRs can share data today. Strictly, the EHR is the broader, shareable record and the EMR is one organisation's chart.",
-      },
-      {
-        q: "What are examples of EHR and EMR systems?",
-        a: "Epic, Oracle Health, MEDITECH, athenaOne, eClinicalWorks and NextGen are common EHRs in the US. Open-source systems such as OpenMRS-based Bahmni are used in India and other countries. Many clinics run smaller EMRs that add sharing through national exchanges.",
-      },
+      { q: "What is the main difference between an EHR and an EMR?", a: "An EMR is a digital chart used inside one practice or hospital. An EHR holds the same clinical data but is built to be shared securely with other providers, labs and the patient, using common standards such as FHIR." },
+      { q: "Is Epic an EHR or an EMR?", a: "Epic is an EHR. It is certified under the US ONC Health IT Certification Program, exposes FHIR APIs and connects to exchange networks, so its records are designed to move between organisations. Staff often still call it 'the EMR' out of habit." },
+      { q: "What is a PHR and how is it different from an EHR?", a: "A PHR, or personal health record, is controlled by the patient, who decides what goes into it and who sees it. An EHR is maintained by healthcare providers. A PHR often pulls data from one or more EHRs." },
+      { q: "Which is better for a small clinic, an EMR or an EHR?", a: "A small clinic with few referrals can do well with a good EMR that has a patient app and export. If you are in a market that requires exchange connections, such as Dubai or Abu Dhabi, or certified technology, as for US Medicare billing, you need EHR capability." },
+      { q: "Are EHR and EMR the same thing?", a: "They are often used interchangeably, and many products marketed as EMRs can share data today. Strictly, the EHR is the broader, shareable record and the EMR is one organisation's chart." },
+      { q: "What are examples of EHR and EMR systems?", a: "Epic, Oracle Health, MEDITECH, athenaOne, eClinicalWorks and NextGen are common EHRs in the US. Open-source systems such as OpenMRS-based Bahmni are used in India and other countries. Many clinics run smaller EMRs that add sharing through national exchanges." },
     ],
-    cta: {
-      title: "Need records that travel with the patient?",
-      text: "We build and connect hospital and clinic records using HL7 and FHIR, shaped around how your teams already work.",
-      href: "/healthcare/healthcare-integration",
-    },
+    cta: {"title":"Need records that travel with the patient?","text":"We build and connect hospital and clinic records using HL7 and FHIR, shaped around how your teams already work.","href":"/healthcare/healthcare-integration"},
   },
   {
     slug: "healthcare-app-development-cost",
     title: "Healthcare App Development Cost in 2026: Real Ranges by App Type",
     metaTitle: "Healthcare App Development Cost in 2026 (USD, INR, AED)",
-    description:
-      "Healthcare app development cost by app type, in USD, INR and AED: what HIPAA and EHR integration add, team rates by region, hidden costs and how to spend less.",
-    excerpt:
-      "Indicative healthcare app development cost ranges for wellness, telehealth, patient portal, RPM, clinic and EHR builds, plus what compliance, integrations and maintenance really add.",
+    description: "Healthcare app development cost by app type, in USD, INR and AED: what HIPAA and EHR integration add, team rates by region, hidden costs and how to spend less.",
+    excerpt: "Indicative healthcare app development cost ranges for wellness, telehealth, patient portal, RPM, clinic and EHR builds, plus what compliance, integrations and maintenance really add.",
     category: "Product Engineering",
-    tags: ["App Development", "Cost", "HIPAA", "MVP"],
-    keywords: [
-      "healthcare app development cost",
-      "how much does it cost to build a healthcare app",
-      "medical app development cost",
-      "healthcare app development cost in india",
-      "healthcare app development cost in usa",
-      "healthcare mobile app development cost",
-      "custom healthcare app development cost",
-      "hipaa compliant app development cost",
-    ],
+    tags: ["App Development","Cost","HIPAA","MVP"],
+    keywords: ["healthcare app development cost","how much does it cost to build a healthcare app","medical app development cost","healthcare app development cost in india","healthcare app development cost in usa","healthcare mobile app development cost","custom healthcare app development cost","hipaa compliant app development cost"],
     date: "2026-11-12",
     author: "engineering",
     image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1600&q=80",
@@ -334,57 +290,24 @@ Healthcare app development cost depends on the data you touch, the systems you c
 
 Get a feature-level estimate, budget 15 to 30 percent for compliance, and plan for maintenance from day one. The cheapest quote is rarely the cheapest app once it is live.`,
     faq: [
-      {
-        q: "How much does it cost to build a healthcare app in 2026?",
-        a: "Indicative ranges run from about $25,000 to $60,000 for a wellness or booking app, $60,000 to $250,000 for telehealth, patient portal or RPM apps, and $300,000 or more for a clinical platform or custom EHR. Scope, integrations and team location drive the final figure.",
-      },
-      {
-        q: "How much does HIPAA compliance add to app development cost?",
-        a: "Agencies commonly quote 15 to 50 percent. For a well-planned project, 15 to 30 percent is a realistic planning figure, covering risk analysis, encryption, audit logging, BAA-covered hosting, penetration testing and vendor agreements.",
-      },
-      {
-        q: "Is it cheaper to develop a healthcare app in India?",
-        a: "Usually yes. The same scope built by an India-based team often costs 40 to 60 percent less than a US agency quote. The savings hold only if the team has healthcare experience, works in your time zone for part of the day and follows your compliance rules.",
-      },
-      {
-        q: "How long does it take to build a medical app?",
-        a: "A wellness or booking MVP takes about 2 to 4 months. A telehealth or patient portal MVP takes 4 to 6 months, and a clinic EMR or RPM platform 6 to 9 months for a first release. EHR integration approvals often add time.",
-      },
-      {
-        q: "What are the ongoing maintenance costs of a healthcare app?",
-        a: "Plan for about 15 to 25 percent of the build cost each year for fixes, OS updates and security patches, plus hosting, API usage fees, EHR programme fees where they apply, and annual penetration tests.",
-      },
-      {
-        q: "Does EHR integration increase healthcare app cost?",
-        a: "Yes. Each EHR integration typically adds $15,000 to $60,000 for FHIR read and write work, sandbox testing and approvals, and some vendors charge programme fees. Reading data from the EHR instead of copying it can reduce later costs.",
-      },
+      { q: "How much does it cost to build a healthcare app in 2026?", a: "Indicative ranges run from about $25,000 to $60,000 for a wellness or booking app, $60,000 to $250,000 for telehealth, patient portal or RPM apps, and $300,000 or more for a clinical platform or custom EHR. Scope, integrations and team location drive the final figure." },
+      { q: "How much does HIPAA compliance add to app development cost?", a: "Agencies commonly quote 15 to 50 percent. For a well-planned project, 15 to 30 percent is a realistic planning figure, covering risk analysis, encryption, audit logging, BAA-covered hosting, penetration testing and vendor agreements." },
+      { q: "Is it cheaper to develop a healthcare app in India?", a: "Usually yes. The same scope built by an India-based team often costs 40 to 60 percent less than a US agency quote. The savings hold only if the team has healthcare experience, works in your time zone for part of the day and follows your compliance rules." },
+      { q: "How long does it take to build a medical app?", a: "A wellness or booking MVP takes about 2 to 4 months. A telehealth or patient portal MVP takes 4 to 6 months, and a clinic EMR or RPM platform 6 to 9 months for a first release. EHR integration approvals often add time." },
+      { q: "What are the ongoing maintenance costs of a healthcare app?", a: "Plan for about 15 to 25 percent of the build cost each year for fixes, OS updates and security patches, plus hosting, API usage fees, EHR programme fees where they apply, and annual penetration tests." },
+      { q: "Does EHR integration increase healthcare app cost?", a: "Yes. Each EHR integration typically adds $15,000 to $60,000 for FHIR read and write work, sandbox testing and approvals, and some vendors charge programme fees. Reading data from the EHR instead of copying it can reduce later costs." },
     ],
-    cta: {
-      title: "Want a feature-by-feature estimate?",
-      text: "Tell us the workflow your app must support. We will map it, price each part and show where the risk sits.",
-      href: "/healthcare/healthcare-software-development",
-    },
+    cta: {"title":"Want a feature-by-feature estimate?","text":"Tell us the workflow your app must support. We will map it, price each part and show where the risk sits.","href":"/healthcare/healthcare-software-development"},
   },
   {
     slug: "healthcare-software-development-guide",
     title: "Healthcare Software Development: Process, Compliance, Cost and Team Models",
     metaTitle: "Healthcare Software Development: The 2026 Guide",
-    description:
-      "Healthcare software development explained: software types, a compliance-first process, HIPAA, NHS, UAE and India rules, team models, costs and partner choice.",
-    excerpt:
-      "A practical guide to healthcare software development: what you can build, the process that holds up under regulation, rules by region, team models and a partner checklist.",
+    description: "Healthcare software development explained: software types, a compliance-first process, HIPAA, NHS, UAE and India rules, team models, costs and partner choice.",
+    excerpt: "A practical guide to healthcare software development: what you can build, the process that holds up under regulation, rules by region, team models and a partner checklist.",
     category: "Product Engineering",
-    tags: ["Healthcare Software", "Compliance", "Process", "Team Models"],
-    keywords: [
-      "healthcare software development",
-      "healthcare software development services",
-      "medical software development company",
-      "healthcare software development process",
-      "healthcare software development guide",
-      "healthcare software development for startups",
-      "custom healthcare software development",
-      "types of healthcare software",
-    ],
+    tags: ["Healthcare Software","Compliance","Process","Team Models"],
+    keywords: ["healthcare software development","healthcare software development services","medical software development company","healthcare software development process","healthcare software development guide","healthcare software development for startups","custom healthcare software development","types of healthcare software"],
     date: "2026-11-12",
     author: "engineering",
     image: "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=1600&q=80",
@@ -517,240 +440,169 @@ Healthcare software development rewards teams that respect the workflow, the dat
 
 The best predictor of success is not the tech stack. It is whether someone understood how the work really runs before the first screen was drawn.`,
     faq: [
-      {
-        q: "What are the steps in healthcare software development?",
-        a: "A compliance-first process maps the workflow and data, classifies the regulation, designs roles and security, prototypes with clinicians, builds in short cycles, integrates early, tests security and performance, runs in parallel with the old system and then supports the live system.",
-      },
-      {
-        q: "What types of healthcare software are there?",
-        a: "The main types are records and clinical systems (EHR, EMR), operations software (hospital management, billing, pharmacy), patient apps (portals, telehealth), remote monitoring, revenue cycle and payer software, data and AI tools, medical device software and integration software.",
-      },
-      {
-        q: "What regulations apply to healthcare software?",
-        a: "It depends on the market: HIPAA and FDA rules in the US; UK GDPR, NHS DSPT, DTAC and DCB0129 in the UK; the federal health ICT law and emirate standards in the UAE; and the DPDP Act, DPDP Rules 2025 and ABDM in India. Device rules apply if the software diagnoses or recommends treatment.",
-      },
-      {
-        q: "How do I choose a healthcare software development company?",
-        a: "Look for a partner that maps your workflow before quoting, assigns named owners, delivers in short cycles, connects to your existing systems, reuses proven healthcare modules, explains compliance in concrete terms and gives you ownership of code and infrastructure.",
-      },
-      {
-        q: "Should a healthcare startup build an MVP first?",
-        a: "Yes, in most cases. Build one workflow well, with security and audit logging included from the start, and read data from existing EHRs where possible instead of storing new clinical records.",
-      },
-      {
-        q: "How much does healthcare software development cost?",
-        a: "Indicative ranges run from $25,000 to $80,000 for a simple app, $60,000 to $200,000 for telehealth or portals, $120,000 to $350,000 for a clinic EMR and $300,000 or more for a hospital platform. Team location and integrations change costs significantly.",
-      },
+      { q: "What are the steps in healthcare software development?", a: "A compliance-first process maps the workflow and data, classifies the regulation, designs roles and security, prototypes with clinicians, builds in short cycles, integrates early, tests security and performance, runs in parallel with the old system and then supports the live system." },
+      { q: "What types of healthcare software are there?", a: "The main types are records and clinical systems (EHR, EMR), operations software (hospital management, billing, pharmacy), patient apps (portals, telehealth), remote monitoring, revenue cycle and payer software, data and AI tools, medical device software and integration software." },
+      { q: "What regulations apply to healthcare software?", a: "It depends on the market: HIPAA and FDA rules in the US; UK GDPR, NHS DSPT, DTAC and DCB0129 in the UK; the federal health ICT law and emirate standards in the UAE; and the DPDP Act, DPDP Rules 2025 and ABDM in India. Device rules apply if the software diagnoses or recommends treatment." },
+      { q: "How do I choose a healthcare software development company?", a: "Look for a partner that maps your workflow before quoting, assigns named owners, delivers in short cycles, connects to your existing systems, reuses proven healthcare modules, explains compliance in concrete terms and gives you ownership of code and infrastructure." },
+      { q: "Should a healthcare startup build an MVP first?", a: "Yes, in most cases. Build one workflow well, with security and audit logging included from the start, and read data from existing EHRs where possible instead of storing new clinical records." },
+      { q: "How much does healthcare software development cost?", a: "Indicative ranges run from $25,000 to $80,000 for a simple app, $60,000 to $200,000 for telehealth or portals, $120,000 to $350,000 for a clinic EMR and $300,000 or more for a hospital platform. Team location and integrations change costs significantly." },
     ],
-    cta: {
-      title: "Planning a healthcare software build?",
-      text: "We map the workflow and data flows first, then build in short cycles around how your organisation really runs.",
-      href: "/healthcare/healthcare-software-development",
-    },
+    cta: {"title":"Planning a healthcare software build?","text":"We map the workflow and data flows first, then build in short cycles around how your organisation really runs.","href":"/healthcare/healthcare-software-development"},
   },
   {
     slug: "how-to-build-an-ehr-system",
-    title: "How to Build an EHR System: Architecture, Compliance, Cost and Build vs Buy",
-    metaTitle: "How to Build an EHR System: Steps, Cost, Build vs Buy",
-    description:
-      "How to build an EHR system: build vs buy vs certified core plus custom layer, architecture, a minimum viable EHR, ONC certification and custom EHR cost.",
-    excerpt:
-      "Before you build an EHR, decide whether you should. This guide covers the three build options, a reference architecture, the minimum viable EHR, certification and indicative custom EHR costs.",
+    title: "Specialty EHR Development: Psychiatry, Dental, Physio, Dialysis",
+    metaTitle: "Specialty EHR Development: Psychiatry, Dental, Dialysis",
+    description: "Specialty EHR development: what changes in the data model for psychiatry, dental, physiotherapy and dialysis, with FHIR resources, scope in weeks and costs.",
+    excerpt: "How to build an EHR for a specialty: the generic core, then what psychiatry, dental, physiotherapy and dialysis each add, with FHIR resources, regulatory hooks, scope in weeks and costs.",
     category: "Healthcare IT",
-    tags: ["EHR", "Custom Development", "FHIR", "Architecture"],
-    keywords: [
-      "how to build an ehr system",
-      "custom ehr development",
-      "custom ehr development cost",
-      "ehr software development",
-      "emr software development",
-      "how to build an emr system",
-      "ehr cost",
-      "ehr development services",
-    ],
+    tags: ["EHR","Specialty EHR","FHIR","Custom Development"],
+    keywords: ["specialty ehr development","how to build an ehr system","custom ehr development cost","psychiatry emr development","dental ehr development","dialysis ehr software","physiotherapy emr development","ehr system development","build your own ehr"],
     date: "2026-11-12",
+    updated: "2026-12-01",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1504439468489-c8920d796a29?w=1600&q=80",
     imageAlt: "Stethoscope resting on a laptop keyboard, representing building electronic health record software",
-    content: `To build an EHR system, you define the clinical workflows and data you must support, design a coded data model (ideally close to FHIR), build the core modules (patient record, notes, orders, results, medications, scheduling and billing hooks), wrap them in strong security and audit logging, connect labs, pharmacies and payers through standard interfaces, and meet the certification or exchange rules of your market. A focused first release takes 6 to 12 months; a full hospital EHR takes years.
+    content: `A specialty EHR is the generic core every EHR needs plus a thin layer of specialty entities, documents, billing rules, device feeds and regulatory reports, and that layer decides what you build. Psychiatry adds legal status, risk and restraint records. Dental adds a tooth-level chart. Physiotherapy adds a plan of care and session series. Dialysis adds a run sheet, vascular access and monthly quality indicators.
 
-The harder question comes first: should you build one at all? Most organisations that "need an EHR" are better served by buying a proven one or by building a custom layer on top of a certified core. This guide walks through that decision, then the architecture, the minimum viable scope, certification and indicative custom EHR development cost.
+To build one, plan roughly 26 to 40 weeks for a core outpatient EHR and 6 to 18 weeks for each specialty layer on a proven core, and cost it as engineer-weeks times a rate you can source: Clutch lists $25 to $49 an hour for Indian firms and $50 to $99 for US firms. The tables below show what each specialty adds.
 
-## Build vs buy vs certified core plus custom layer
+## The generic core every EHR needs, and when to buy it
 
-There are three realistic paths, not two.
+Whatever the specialty, clinicians expect:
+
+- Demographics, identifiers and consent records
+- A coded problem list, allergies and medications
+- Notes with specialty templates, and orders with results returned to the chart
+- E-prescribing with interaction and allergy checks
+- Scheduling, encounters, charge capture and links to billing
+- Role-based access, an audit trail, break-glass access and reporting
+
+Model the data close to FHIR R4 resources even if storage is relational, and keep the integration engine separate from the core so a failing lab interface never stops charting. Our [HL7 FHIR integration guide](/blogs/hl7-fhir-integration-guide) explains the standards.
 
 | Option | What it means | Best for | Main risk |
 |---|---|---|---|
-| Buy off the shelf | License an existing EHR and configure it | Most hospitals and clinics | Workflows bend to the product; vendor lock-in |
-| Certified core plus custom layer | Use a certified EHR or open-source core for the record, build custom apps and workflows on its APIs | Specialty groups, networks with unusual workflows, health tech firms | Integration depth depends on the core's APIs |
-| Build from scratch | Own the full record, data model and interfaces | Specialty products, new care models, markets without good local options, EHR vendors | Cost, time, certification and long-term maintenance |
+| Buy specialty software | Licence a product built for dental, physio or dialysis | Most practices | Workflows bend to the product |
+| Certified or open core plus a specialty layer | Use an existing core and build the layer below | Groups with unusual workflows | Depth depends on the core's APIs |
+| Build from scratch | Own the data model and interfaces | Product companies, unserved markets | Cost, time and upkeep |
 
-When building from scratch makes sense:
+> **Key takeaway:** Build the specialty layer, not the core, unless the EHR is your product. If a good specialty product exists, buy it. Our guide to [custom vs off-the-shelf hospital software](/blogs/custom-vs-off-the-shelf-hospital-software) covers the trade-offs.
 
-- Your specialty or care model is badly served by general EHRs, for example behavioural health, home care, fertility or a new virtual-first model.
-- You are a product company and the EHR is your product.
-- Your market lacks affordable systems that meet local rules, such as ABDM in India or the UAE exchanges, in the languages your staff need.
+## Psychiatry EHR: legal status, risk and restraint
 
-When it does not: a general hospital in the US that needs certified technology for Medicare programmes will almost always buy. Our post on [custom vs off-the-shelf hospital software](/blogs/custom-vs-off-the-shelf-hospital-software) covers the trade-offs for hospitals in more depth.
+In India the Mental Healthcare Act 2017 shapes the data model. Our guide to [psychiatric hospital management software](/blogs/psychiatric-hospital-management-software-india) goes deeper on records and billing.
 
-> **Key takeaway:** "Build an EHR" often really means "build the workflows our EHR does badly". A custom layer on a solid core gets you there at a fraction of the cost.
+| Area | What changes |
+|---|---|
+| Extra entities | Legal status per admission (independent, minor, supported up to 30 days, supported beyond 30 days), nominated representative, advance directive, risk and observation level, restraint event, ECT course, discharge plan |
+| Documents and consents | Supported admission needs an application by the nominated representative and independent examinations on the day or in the preceding seven days: a psychiatrist plus another professional up to 30 days, two psychiatrists beyond 30 days. ECT is barred without muscle relaxants and anaesthesia, and for minors without guardian consent and Board permission |
+| Billing rules | Long stays cross month-ends, so plan interim bills. In Abu Dhabi, DOH publishes separate inpatient mental-health relative weights under IR-DRG |
+| Devices and labs | Few devices. Lab results for drug-level or blood-count monitoring where the protocol needs them. Assessment scales stored as structured scores |
+| Regulatory hooks | Registration of the mental health establishment. Restraint must be recorded with method, nature, justification and duration, the representative informed within 24 hours, and every instance reported to the Board monthly. In the US, psychotherapy notes kept separate from the record get special HIPAA treatment |
+| FHIR R4 resources | Encounter, EpisodeOfCare, Consent, Flag, RiskAssessment, QuestionnaireResponse with Observation, Procedure, MedicationAdministration, CarePlan |
 
-## Core features an EHR must have
+The India rows come from the [Mental Healthcare Act 2017](https://qps.nhsrcindia.org/sites/default/files/2022-01/THE%20MENTAL%20HEALTHCARE%20ACT%2C%202017.pdf), sections 65, 86 to 90, 95 and 97. The US row is HIPAA's [psychotherapy notes](https://www.hhs.gov/hipaa/for-professionals/faq/does-hipaa-provide-extra-protections-mental-health-information-compared-other-health.html) rule.
 
-Whatever path you take, these are the features clinicians will expect:
+## Dental EHR: the tooth chart is the data model
 
-- Patient demographics, identifiers and consent records
-- Problem list, allergies, medications and immunisations, all coded
-- Clinical notes with templates per specialty
-- Orders for labs, imaging and procedures (CPOE), with results returned to the chart
-- E-prescribing with drug interaction and allergy checks
-- Vitals, flowsheets and nursing documentation for inpatient settings
-- Scheduling and encounter management
-- Charge capture and links to billing
-- Patient portal or app access to results and records
-- Role-based access, audit trail, break-glass access and reporting
+| Area | What changes |
+|---|---|
+| Extra entities | Tooth chart in FDI two-digit notation (permanent 11 to 48; primary 51 to 55, 61 to 65, 71 to 75, 81 to 85), surface-level findings, periodontal chart, phased treatment plan with estimate, lab case with due date, implant and consumable lots, recall |
+| Documents and consents | Treatment-plan estimate and acceptance, procedure consent, radiograph report, prescription |
+| Billing rules | Every line carries a tooth and surface. Multi-visit procedures bill in stages, and estimates are compared with actuals. In the US, CDT codes are copyrighted and software vendors need an ADA licence to embed them |
+| Devices and labs | Intraoral sensors, OPG and CBCT deliver images through DICOM or the maker's own interface, so confirm which with each sensor vendor |
+| Regulatory hooks | India: dental X-ray units need an AERB licence through e-LORA, so hold equipment and licence dates on the asset record |
+| FHIR R4 resources | Condition and Procedure with bodySite, Claim.item.bodySite and subSite, ImagingStudy, ServiceRequest for lab work, Device for implant lots |
 
-## A reference EHR architecture
+In FHIR R4, Claim.item.bodySite carries the tooth and subSite the surface, but both bindings are example strength, so agree codes with each payer. The licensing rule is on the [ADA's commercial-user page](https://www.ada.org/en/publications/ada-store-products/licensing-for-commercial-users), and the India rule is in [AERB's dental e-LORA guidance](https://aerb.gov.in/images/PDF/dentalguidelines05082019.pdf). For features and prices of ready products, read our [dental clinic management software guide](/blogs/dental-clinic-management-software).
 
-A modern EHR is a set of services around a coded clinical data store. This is how the parts usually fit together.
+## Physiotherapy EHR: plan of care, sessions and outcome scores
 
-| Layer | Components | Notes |
-|---|---|---|
-| Clients | Clinician web app, mobile app, patient portal, admin console | Fast, keyboard-friendly screens for clinicians |
-| API and identity | API gateway, SMART on FHIR authorisation, SSO, MFA | One access model for your apps and third parties |
-| Clinical services | Patient, encounter, notes, orders, results, medications, scheduling | Business rules and workflows |
-| Clinical data store | FHIR-shaped resources plus a relational or document store | Coded with SNOMED CT, LOINC, ICD, local drug codes |
-| Terminology service | Code systems, value sets, mappings | Keeps codes consistent across modules |
-| Integration engine | HL7 v2 for labs and devices, FHIR, DICOM links, X12 or national claim formats | Message logs, retries and alerts |
-| Analytics | Reporting copy of the data, quality measures, dashboards | Keep heavy queries off the live store |
-| Platform | Encryption, audit logging, backups, monitoring, in-region hosting | Run under BAA or local data rules |
+| Area | What changes |
+|---|---|
+| Extra entities | Initial assessment (pain, range of motion, strength), outcome measures repeated over time, plan of care with goals and expected visits, session series, home exercise programme, discharge summary |
+| Documents and consents | Initial evaluation, progress reports, plan-of-care sign-off, exercise sheet, consent for manual therapy |
+| Billing rules | Prepaid session packages with balance and expiry, plus per-visit billing. In US Medicare outpatient therapy, a KX modifier threshold applies, set by CMS at $2,480 for physical therapy and speech-language pathology combined in 2026 |
+| Devices and labs | Usually none to integrate. Add sensors or wearables only if outcome scores depend on them |
+| Regulatory hooks | India: physiotherapists are a recognised category under the NCAHP Act 2021, and State Councils keep online registers, so verify each practitioner's registration |
+| FHIR R4 resources | Appointment, CarePlan with Goal, Observation and QuestionnaireResponse for scores, Procedure, ChargeItem and Account for packages |
 
-Two design choices pay off for years. First, model data close to FHIR R4 resources, even if your storage is relational; it makes APIs, exchange and reporting much easier. Our [HL7 FHIR integration guide](/blogs/hl7-fhir-integration-guide) explains the standards. Second, keep the integration engine separate from the core, so a lab interface failing never takes down charting.
+R4 describes an Appointment as a single meeting, so a series of repeating visits needs one Appointment per instance. Your own session-series entity must tie them to the plan of care. The registration rule sits in section 32 of the [NCAHP Act](https://prsindia.org/files/bills_acts/acts_parliament/2021/National%20Commission%20for%20Allied%20and%20Healthcare%20Professions%20Act,%202021.pdf).
 
-## The minimum viable EHR
+## Dialysis EHR: the run sheet, access and quality indicators
 
-A first release should cover one setting end to end rather than every department partly. For an outpatient specialty practice, a minimum viable EHR could be:
+| Area | What changes |
+|---|---|
+| Extra entities | Dialysis prescription (target weight, duration, dialyser, anticoagulation), session run sheet with intradialytic readings, vascular access register, machine and station allocation, dialyser reuse count, water-quality logs, infection status |
+| Documents and consents | Informed consent, procedure safety checklist, monthly lab review, transfer summary for patients dialysing elsewhere |
+| Billing rules | Per-session billing. Under PM-JAY, standalone dialysis centres can be exempt from the 10-bed minimum |
+| Devices and labs | Machine data formats are vendor-specific, so get each maker's interface specification before scoping. Monthly labs arrive from the lab system |
+| Regulatory hooks | India: PMNDP portal registration uses ABHA ID and biometrics, with the ABHA ID used at every session. HBsAg-positive patients need a separate room and machines, with dialysers not reused. Abu Dhabi: DOH requires quarterly Jawda dialysis indicators. US: dialysis facilities report clinical data to CMS through EQRS |
+| FHIR R4 resources | EpisodeOfCare, ServiceRequest, Procedure, Observation, Device and DeviceMetric, MedicationAdministration, Flag for infection precautions |
 
-1. Registration, demographics and consent
-2. Scheduling and check-in
-3. Specialty note templates with coded diagnoses
-4. Medication list and e-prescriptions
-5. Lab orders and results through one lab interface
-6. Patient portal with results and visit summaries
-7. Charge capture exported to billing
-8. Audit logs, role-based access and data export
+The India rows come from the [PMNDP operational guidelines](https://nhsrcindia.org/sites/default/files/2026-07/Operational%20Guidelines%20for%20PMNDP.pdf), which also list dose, catheter and blood-pressure indicators to capture each session or month. The Abu Dhabi indicators are in [DOH's Jawda guidance](https://www.doh.gov.ae/-/media/Feature/Muashir/Jawda/2026/Dialysis-Facilities-Jawda-Guidance_V10_2026.ashx).
 
-Inpatient features (bed management, nursing flowsheets, eMAR, theatre) come later or come from a hospital management system you already run. Our [hospital management system](/healthcare/hospital-management-system) work shows how those modules connect to the record.
+## Where FHIR runs out
 
-## How to build an EHR system step by step
+We checked each resource on the [HL7 R4 specification](https://hl7.org/fhir/R4/resourcelist.html). Five gaps matter for specialty builds:
 
-1. **Discovery (4 - 8 weeks).** Shadow clinicians, map workflows, list data, integrations and rules for each market.
-2. **Regulatory scoping.** Decide whether you need ONC certification, UK assurance (DTAC, DCB0129), UAE exchange connection or ABDM certification, and whether any feature is a medical device.
-3. **Data model and terminology.** Define resources, code systems and value sets before screens.
-4. **Security design.** Roles, permissions, audit events, encryption, key management, break-glass rules and hosting region.
-5. **Build in increments.** Deliver one workflow at a time, with clinicians testing each sprint.
-6. **Integrations.** Labs, pharmacies, imaging, payers and the national or regional exchange.
-7. **Validation.** Functional, security, performance and clinical safety testing; a penetration test before go-live.
-8. **Data migration.** Map and load records from the old system, with reconciliation reports.
-9. **Training and parallel run.** Train each role on the steps it owns, and keep the old system available until staff trust the new one.
-10. **Support and improve.** Monitor, fix, and add features such as [AI clinical documentation](/healthcare/clinical-documentation-ai) once the core data is reliable.
+- **Series of visits.** R4 Appointment has no recurrence element, so physiotherapy courses and thrice-weekly dialysis need your own series entity.
+- **Consent.** The resource covers privacy, treatment, research and advance directives, but its page says only the privacy use case is modelled today. Psychiatric advance directives and ECT consent need profiles or extensions.
+- **Maturity.** RiskAssessment and DeviceMetric are at maturity level 1, Trial Use, so expect change.
+- **Restraint.** R4 has no dedicated restraint resource, so model it as a Procedure with extensions for authorising psychiatrist, justification and duration.
+- **Images.** ImagingStudy refers to DICOM content but does not hold it, so dental and imaging builds still need a storage and WADO-RS layer.
 
-## Does a custom EHR need ONC certification?
+## Scope in weeks and what it costs
 
-In the US, certification under the ONC Health IT Certification Program is voluntary for the software, but practically required if your customers want to use it for CMS programmes that require certified EHR technology. Certification brings real work: under the HTI-1 rule, USCDI version 3 became the baseline data standard from 1 January 2026, as set out in ONC's [HTI-1 overview and key dates](https://www.healthit.gov/sites/default/files/2024-03/Overview-and-Key-Dates-2024_508.pdf), and certified systems must offer standardised FHIR APIs for patient and population access.
+These bands are our planning assumptions, not measured benchmarks. They assume a proven core is already built, a clinical lead available about four hours a week, and no more than one device or portal integration. Add 2 to 4 weeks for each extra one. The formula is: cost = team size × weeks × 40 hours × hourly rate. For rates we use Clutch's 2026 bands of [$25 to $49 an hour](https://clutch.co/developers/pricing) for India-based firms and $50 to $99 for US firms.
 
-Elsewhere the equivalent hurdles differ: ABDM certification and integration in India, NABIDH, Malaffi or Riayati connection in the UAE, and NHS assurance in the UK. Many custom builds avoid certification by being a specialty layer on a certified core.
+| Scope | Team and weeks | Hours | Cost at $25 to $49 | Cost at $50 to $99 |
+|---|---|---|---|---|
+| Core outpatient EHR, one specialty | 5 engineers, 26 to 40 weeks | 5,200 to 8,000 | $130,000 to $392,000 | $260,000 to $792,000 |
+| Psychiatry layer | 4 engineers, 12 to 18 weeks | 1,920 to 2,880 | $48,000 to $141,120 | $96,000 to $285,120 |
+| Dental layer | 4 engineers, 8 to 12 weeks | 1,280 to 1,920 | $32,000 to $94,080 | $64,000 to $190,080 |
+| Physiotherapy layer | 4 engineers, 6 to 10 weeks | 960 to 1,600 | $24,000 to $78,400 | $48,000 to $158,400 |
+| Dialysis layer | 4 engineers, 12 to 18 weeks | 1,920 to 2,880 | $48,000 to $141,120 | $96,000 to $285,120 |
 
-> **Watch out:** Certification is not a one-time task. Criteria change with new rules, and certified products must keep up or lose their status.
+A worked example: a 15-week psychiatry layer with 4 engineers is 4 × 15 × 40 = 2,400 hours. At $25 to $49 that is $60,000 to $117,600 (about ₹56 lakh to ₹111 lakh, or AED 220,000 to AED 432,000). At $50 to $99 it is $120,000 to $237,600. Exchange rates are approximate: ₹94 and AED 3.67 to the dollar.
 
-## Custom EHR development cost
+Running costs come on top. A UAE vendor reports maintenance of 15 to 25% of build cost a year. Certification, data migration, languages and mobile apps add more. For other rate benchmarks, see our guide to [software developer rates by country](/blogs/software-developer-rates-by-country).
 
-These indicative ranges assume an experienced team in a mid-cost region. US-based teams can cost two to three times more.
+> **Watch out:** Integrations, not screens, break these bands. Budget the first device or portal interface at the start, and ask the machine or sensor vendor for its interface specification before you commit to dates.
 
-| Scope | Indicative cost (USD) | Timeline |
-|---|---|---|
-| Custom layer on a certified or open-source core | $80,000 - $250,000 | 4 - 8 months |
-| Minimum viable outpatient EHR (one specialty) | $150,000 - $400,000 | 6 - 12 months |
-| Multi-specialty ambulatory EHR | $400,000 - $1,000,000 | 12 - 24 months |
-| Inpatient hospital EHR | $1,000,000+ | Multi-year, phased |
-| ONC certification effort (if needed) | Adds significant engineering and testing time | 6 - 12 months extra |
+## How Algon builds specialty hospital and clinic systems
 
-What drives custom EHR development cost: number of specialties and settings, integrations, certification, data migration, languages (Arabic, Indian languages), mobile apps and AI features. Ongoing costs typically add 15 to 25 percent of build cost a year. Our [healthcare app development cost](/blogs/healthcare-app-development-cost) guide has feature-level ranges.
+We are a Kochi-based team that builds healthcare software for clients in India, the UAE and the USA. We recommend the smallest build that solves the problem: a specialty layer where a core exists, a full build only where none fits. We start by mapping workflows with your clinicians, name an owner for every step, and connect labs, imaging and, for India, ABDM-ready flows through our [healthcare integration](/healthcare/healthcare-integration) work, using HL7 or FHIR where the other system supports them.
 
-For comparison, buying a commercial EHR for a small practice usually means a per-provider monthly subscription plus implementation fees, while large hospital EHR projects can run into tens of millions. Open-source options such as [Bahmni](https://www.digitalpublicgoods.net/r/bahmni), an OpenMRS-based EMR and hospital system that began in India, can cut licence costs but still need implementation and support.
+We build in short cycles you see early, reuse proven building blocks from earlier deployments, and keep the code and accounts in your name. For a specialty mental-health hospital in Kerala we built 50+ modules in three months, including [records and OPD](/work/hospital-os-patient-records-opd) and [inpatient, pharmacy and lab](/work/hospital-os-ipd-pharmacy-lab). Read about our [healthcare software development](/healthcare/healthcare-software-development) service.
 
-## Common mistakes when building an EHR
+## What to do next
 
-- **Designing screens before the data model.** Leads to free text where codes were needed, and painful reporting later.
-- **Underestimating integration.** Labs, pharmacies and payers often take longer than the core.
-- **Ignoring clinician speed.** Every extra click per patient adds up across a clinic day.
-- **Treating audit as an afterthought.** Retrofitting complete audit trails is costly.
-- **No exit for data.** Customers will ask how to export everything. Plan bulk export from day one.
-
-> **Tip:** Time a real clinician completing the ten most common tasks in your prototype. If any takes longer than in their current system, fix it before adding features.
-
-## How Algon approaches EHR builds
-
-Algon is a Kochi-based team building [healthcare software](/healthcare/healthcare-software-development) for clients in India, the UAE and the USA. For record systems we usually recommend the smallest build that solves the problem: a custom workflow layer where a core exists, a full build only where none fits. We map workflows first, model data close to FHIR, and connect labs, imaging and exchanges through our [healthcare integration](/healthcare/healthcare-integration) work.
-
-## Conclusion
-
-Building an EHR system is achievable, but it is a long commitment. Decide first between buying, a custom layer on a certified core, or a full build. If you build, start with one setting, model the data around FHIR and standard codes, design security and audit before screens, and integrate early.
-
-The best custom EHRs are not the ones with the most modules. They are the ones clinicians finish their day in faster. For a neutral look at existing systems before you decide, see our list of [EHR software examples](/blogs/ehr-software-examples-list).`,
+1. Write the five answers for your specialty: extra entities, documents, billing rules, device feeds and regulatory reports.
+2. Decide whether a specialty product already covers 80% of that list. If it does, buy.
+3. If you build, scope the specialty layer on a core and cost it with the formula above.
+4. Ask each device vendor for its interface specification before you fix dates.
+5. Time a real clinician doing the ten most common tasks in a prototype before adding features.`,
     faq: [
-      {
-        q: "How much does it cost to build a custom EHR?",
-        a: "Indicative ranges are $80,000 to $250,000 for a custom layer on an existing core, $150,000 to $400,000 for a minimum viable outpatient EHR, $400,000 to $1,000,000 for a multi-specialty ambulatory EHR, and more than $1,000,000 for an inpatient hospital EHR. Certification and integrations add cost.",
-      },
-      {
-        q: "How long does it take to develop an EHR system?",
-        a: "A focused first release for one outpatient specialty takes about 6 to 12 months. A multi-specialty ambulatory EHR takes 12 to 24 months, and an inpatient hospital EHR is a multi-year programme delivered in phases.",
-      },
-      {
-        q: "Should I build a custom EHR or buy an off-the-shelf one?",
-        a: "Most hospitals and clinics should buy, or build a custom layer on a certified core. Build from scratch only when your specialty or care model is poorly served, when the EHR is your product, or when no local system meets your rules and languages.",
-      },
-      {
-        q: "What features must an EHR have?",
-        a: "Core features are demographics and consent, coded problem lists, allergies and medications, clinical notes, orders and results, e-prescribing with safety checks, scheduling, charge capture, a patient portal, role-based access, audit trails and data export.",
-      },
-      {
-        q: "Does a custom EHR need ONC certification?",
-        a: "Certification is voluntary for the software, but US customers need certified EHR technology for CMS programmes that require it. Certification involves meeting criteria such as USCDI v3 data and standard FHIR APIs. Outside the US, ABDM, UAE exchange and NHS assurance play a similar role.",
-      },
-      {
-        q: "What technology stack is used to build an EHR?",
-        a: "Common choices are a web frontend in React or Angular, backend services in Java, .NET, Node.js or Python, a FHIR server or FHIR-shaped data store, an integration engine for HL7 v2 and FHIR, and hosting on a cloud region that matches your data rules.",
-      },
+      { q: "How much does it cost to build a custom EHR?", a: "Cost is engineer-weeks times an hourly rate. As an illustration, a 4-engineer, 15-week specialty layer is 2,400 hours, which is $60,000 to $117,600 at Clutch's $25 to $49 band for Indian firms and $120,000 to $237,600 at its $50 to $99 US band. The core EHR beneath it, certification, migration and running costs add more." },
+      { q: "How long does it take to develop an EHR for one specialty?", a: "Our planning bands are 26 to 40 weeks for a focused outpatient core with 5 engineers, plus 6 to 18 weeks for a specialty layer, depending on the specialty and the number of device or portal integrations. These are assumptions, not benchmarks, and each extra integration adds 2 to 4 weeks." },
+      { q: "What changes in the data model for a specialty EHR?", a: "Five things: extra entities (such as legal status, a tooth chart, a plan of care or a dialysis run sheet), required documents and consents, billing rules, device and lab feeds, and regulatory reports. The generic core of patients, encounters, orders, medications and billing stays the same." },
+      { q: "Should I build a specialty EHR or buy specialty software?", a: "Buy if a specialty product already covers most of your entity and workflow list. Build the specialty layer on an existing core when your workflow is unusual, when you run several sites with different rules, or when the EHR is your product." },
+      { q: "Which FHIR resources does a specialty EHR use?", a: "All specialties use Patient, Encounter, Observation, Procedure, MedicationRequest and CarePlan. Psychiatry adds RiskAssessment, Flag and Consent. Dental uses Claim bodySite and subSite and ImagingStudy. Physiotherapy uses Goal and QuestionnaireResponse. Dialysis uses EpisodeOfCare, Device and DeviceMetric." },
+      { q: "Does a custom EHR need ONC certification?", a: "Certification is voluntary for the software, but US customers need certified technology for CMS programmes that require it. ONC's HTI-1 rule added USCDI version 3 and ended USCDI version 1 on 1 January 2026 for certification, and requires a standardised FHIR-based API. Outside the US, ABDM, UAE exchange connections and NHS assurance play a similar role." },
+      { q: "What features must an EHR have?", a: "Demographics and consent, a coded problem list, allergies and medications, notes, orders and results, e-prescribing with safety checks, scheduling, charge capture, role-based access, an audit trail and data export, plus whatever the specialty layer adds." },
     ],
-    cta: {
-      title: "Weighing build vs buy for your EHR?",
-      text: "We help you scope the smallest build that solves the problem, then deliver it in short, testable cycles.",
-      href: "/healthcare/healthcare-software-development",
-    },
+    cta: {"title":"Weighing build vs buy for a specialty EHR?","text":"We help you scope the smallest specialty layer that solves the problem, then deliver it in short, testable cycles.","href":"/healthcare/healthcare-software-development"},
   },
   {
     slug: "hipaa-compliant-app-development",
     title: "HIPAA Compliant App Development: A Practical Checklist for 2026",
     metaTitle: "HIPAA Compliant App Development: 2026 Checklist",
-    description:
-      "HIPAA compliant app development checklist: when HIPAA applies, Security Rule safeguards mapped to features, cloud BAAs, offshore teams and UK, UAE, India rules.",
-    excerpt:
-      "A practical checklist for HIPAA compliant app development: who is covered, safeguards mapped to app features, cloud BAA reality checks, the certification myth and rules for offshore teams.",
+    description: "HIPAA compliant app development checklist: when HIPAA applies, Security Rule safeguards mapped to features, cloud BAAs, offshore teams and UK, UAE, India rules.",
+    excerpt: "A practical checklist for HIPAA compliant app development: who is covered, safeguards mapped to app features, cloud BAA reality checks, the certification myth and rules for offshore teams.",
     category: "Healthcare IT",
-    tags: ["HIPAA", "Compliance", "App Development", "Security"],
-    keywords: [
-      "hipaa compliant app development",
-      "how to make an app hipaa compliant",
-      "hipaa compliance software checklist",
-      "hipaa compliant app development company",
-      "hipaa compliance software requirements",
-      "hipaa compliant mobile app development",
-      "hipaa business associate agreement",
-      "is aws hipaa compliant",
-    ],
+    tags: ["HIPAA","Compliance","App Development","Security"],
+    keywords: ["hipaa compliant app development","how to make an app hipaa compliant","hipaa compliance software checklist","hipaa compliant app development company","hipaa compliance software requirements","hipaa compliant mobile app development","hipaa business associate agreement","is aws hipaa compliant"],
     date: "2026-11-12",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1600&q=80",
@@ -893,57 +745,24 @@ HIPAA compliant app development is mostly disciplined engineering: know whether 
 
 Use the checklist above at design time, not after launch. For the budget side, see our [healthcare app development cost](/blogs/healthcare-app-development-cost) guide.`,
     faq: [
-      {
-        q: "How do I make my app HIPAA compliant?",
-        a: "Do a documented risk analysis, design role-based access, MFA, encryption and audit logging into the app, host PHI only on BAA-covered cloud services, sign BAAs with every vendor that touches PHI, keep PHI out of logs, notifications and analytics, and maintain written policies, training and an incident response plan.",
-      },
-      {
-        q: "Is there an official HIPAA certification for apps?",
-        a: "No. HHS does not certify apps or companies. Third-party assessments such as SOC 2 or HITRUST can show good practice, but HHS's guidance is clear that an outside certification does not prevent it from finding a violation later.",
-      },
-      {
-        q: "Is AWS HIPAA compliant?",
-        a: "AWS offers a business associate addendum through AWS Artifact and lists the services eligible for PHI. Using those services under the BAA is necessary, but you are still responsible for configuring encryption, access, logging and patching correctly.",
-      },
-      {
-        q: "Is Firebase HIPAA compliant?",
-        a: "Only some Google Cloud products are covered by Google's BAA, and several Firebase-branded services have sat outside the covered list. Check Google's current HIPAA covered products page and avoid putting PHI into any service that is not listed.",
-      },
-      {
-        q: "What is a Business Associate Agreement (BAA)?",
-        a: "A BAA is a contract required by HIPAA between a covered entity and a vendor that handles PHI on its behalf, or between a business associate and its subcontractors. It sets out permitted uses, safeguards, breach reporting and data return or destruction.",
-      },
-      {
-        q: "Does my health app need to be HIPAA compliant at all?",
-        a: "Only if a covered entity or business associate is involved, for example a clinic using your app with its patients. A direct-to-consumer app usually falls outside HIPAA but may be covered by the FTC Health Breach Notification Rule and state privacy laws.",
-      },
+      { q: "How do I make my app HIPAA compliant?", a: "Do a documented risk analysis, design role-based access, MFA, encryption and audit logging into the app, host PHI only on BAA-covered cloud services, sign BAAs with every vendor that touches PHI, keep PHI out of logs, notifications and analytics, and maintain written policies, training and an incident response plan." },
+      { q: "Is there an official HIPAA certification for apps?", a: "No. HHS does not certify apps or companies. Third-party assessments such as SOC 2 or HITRUST can show good practice, but HHS's guidance is clear that an outside certification does not prevent it from finding a violation later." },
+      { q: "Is AWS HIPAA compliant?", a: "AWS offers a business associate addendum through AWS Artifact and lists the services eligible for PHI. Using those services under the BAA is necessary, but you are still responsible for configuring encryption, access, logging and patching correctly." },
+      { q: "Is Firebase HIPAA compliant?", a: "Only some Google Cloud products are covered by Google's BAA, and several Firebase-branded services have sat outside the covered list. Check Google's current HIPAA covered products page and avoid putting PHI into any service that is not listed." },
+      { q: "What is a Business Associate Agreement (BAA)?", a: "A BAA is a contract required by HIPAA between a covered entity and a vendor that handles PHI on its behalf, or between a business associate and its subcontractors. It sets out permitted uses, safeguards, breach reporting and data return or destruction." },
+      { q: "Does my health app need to be HIPAA compliant at all?", a: "Only if a covered entity or business associate is involved, for example a clinic using your app with its patients. A direct-to-consumer app usually falls outside HIPAA but may be covered by the FTC Health Breach Notification Rule and state privacy laws." },
     ],
-    cta: {
-      title: "Building an app that will handle PHI?",
-      text: "We design roles, audit logging and BAA-covered hosting in from the first sprint, so compliance is evidence, not a retrofit.",
-      href: "/healthcare/healthcare-software-development",
-    },
+    cta: {"title":"Building an app that will handle PHI?","text":"We design roles, audit logging and BAA-covered hosting in from the first sprint, so compliance is evidence, not a retrofit.","href":"/healthcare/healthcare-software-development"},
   },
   {
     slug: "ehr-software-examples-list",
     title: "EHR Software Examples: Major EHR Systems by Market and Segment",
     metaTitle: "EHR Software Examples: Major EHR Systems Compared",
-    description:
-      "EHR software examples by market and segment: Epic, Oracle Health, MEDITECH, athenahealth, eClinicalWorks and more, plus systems used in the UK, UAE and India.",
-    excerpt:
-      "A neutral overview of the major EHR systems in hospitals and clinics in the US, UK, UAE and India, with market share data, deployment models, API access, and when a custom build makes sense.",
+    description: "EHR software examples by market and segment: Epic, Oracle Health, MEDITECH, athenahealth, eClinicalWorks and more, plus systems used in the UK, UAE and India.",
+    excerpt: "A neutral overview of the major EHR systems in hospitals and clinics in the US, UK, UAE and India, with market share data, deployment models, API access, and when a custom build makes sense.",
     category: "Healthcare IT",
-    tags: ["EHR", "EMR", "Market Overview", "Epic"],
-    keywords: [
-      "ehr software examples",
-      "ehr systems list",
-      "ehr software companies",
-      "emr software list",
-      "ehr systems examples",
-      "ehr system epic",
-      "most common ehr systems",
-      "what ehr do most hospitals use",
-    ],
+    tags: ["EHR","EMR","Market Overview","Epic"],
+    keywords: ["ehr software examples","ehr systems list","ehr software companies","emr software list","ehr systems examples","ehr system epic","most common ehr systems","what ehr do most hospitals use"],
     date: "2026-11-12",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1600&q=80",
@@ -1068,57 +887,24 @@ Epic, Oracle Health and MEDITECH dominate US hospitals; Epic, eClinicalWorks and
 
 When none fits, look first at a custom layer on an existing core before building a new record from scratch. Our [healthcare software development](/healthcare/healthcare-software-development) team can help scope either path.`,
     faq: [
-      {
-        q: "What are the most common EHR systems?",
-        a: "In US hospitals, Epic, Oracle Health and MEDITECH are the most common, followed by TruBridge and Altera. In US physician practices, Epic, eClinicalWorks and athenahealth lead, with NextGen, Greenway and ModMed also widely used.",
-      },
-      {
-        q: "What EHR do most hospitals use?",
-        a: "In the US, Epic is used by about 43.7 percent of acute care hospitals according to KLAS's 2025 estimates, followed by Oracle Health at 21.9 percent and MEDITECH at 14.7 percent. Outside the US the mix varies by country.",
-      },
-      {
-        q: "What is the best EHR for small practices?",
-        a: "There is no single best option. Cloud-based ambulatory EHRs such as athenaOne, eClinicalWorks, NextGen, Greenway and specialty systems like ModMed are common choices. Compare them on specialty fit, total cost, usability, integration access and local support.",
-      },
-      {
-        q: "What EHR software is used in India and the UAE?",
-        a: "India has no dominant vendor: large groups use international or in-house systems, many hospitals use local HMS products with EMR modules, states often use NIC's e-Hospital, and some use open-source Bahmni. In the UAE, Oracle Health is common in large public networks, DHA runs Salama, and all systems connect to NABIDH, Malaffi or Riayati.",
-      },
-      {
-        q: "How much do EHR systems cost?",
-        a: "Costs vary widely. Small practices usually pay a monthly subscription per provider or a percentage of collections, plus implementation. Hospital EHR projects are priced as enterprise licences with large implementation budgets. Open-source systems avoid licence fees but still need implementation and support.",
-      },
-      {
-        q: "Is Epic the same as Oracle Health or Cerner?",
-        a: "No. Epic and Oracle Health are separate companies with competing EHR platforms. Cerner was acquired by Oracle in 2022 and its EHR is now sold as Oracle Health.",
-      },
+      { q: "What are the most common EHR systems?", a: "In US hospitals, Epic, Oracle Health and MEDITECH are the most common, followed by TruBridge and Altera. In US physician practices, Epic, eClinicalWorks and athenahealth lead, with NextGen, Greenway and ModMed also widely used." },
+      { q: "What EHR do most hospitals use?", a: "In the US, Epic is used by about 43.7 percent of acute care hospitals according to KLAS's 2025 estimates, followed by Oracle Health at 21.9 percent and MEDITECH at 14.7 percent. Outside the US the mix varies by country." },
+      { q: "What is the best EHR for small practices?", a: "There is no single best option. Cloud-based ambulatory EHRs such as athenaOne, eClinicalWorks, NextGen, Greenway and specialty systems like ModMed are common choices. Compare them on specialty fit, total cost, usability, integration access and local support." },
+      { q: "What EHR software is used in India and the UAE?", a: "India has no dominant vendor: large groups use international or in-house systems, many hospitals use local HMS products with EMR modules, states often use NIC's e-Hospital, and some use open-source Bahmni. In the UAE, Oracle Health is common in large public networks, DHA runs Salama, and all systems connect to NABIDH, Malaffi or Riayati." },
+      { q: "How much do EHR systems cost?", a: "Costs vary widely. Small practices usually pay a monthly subscription per provider or a percentage of collections, plus implementation. Hospital EHR projects are priced as enterprise licences with large implementation budgets. Open-source systems avoid licence fees but still need implementation and support." },
+      { q: "Is Epic the same as Oracle Health or Cerner?", a: "No. Epic and Oracle Health are separate companies with competing EHR platforms. Cerner was acquired by Oracle in 2022 and its EHR is now sold as Oracle Health." },
     ],
-    cta: {
-      title: "Need your EHR to work with everything else?",
-      text: "We connect existing EHRs to labs, imaging, insurers and messaging, and build custom layers where products leave gaps.",
-      href: "/healthcare/healthcare-integration",
-    },
+    cta: {"title":"Need your EHR to work with everything else?","text":"We connect existing EHRs to labs, imaging, insurers and messaging, and build custom layers where products leave gaps.","href":"/healthcare/healthcare-integration"},
   },
   {
     slug: "revenue-cycle-management-healthcare",
     title: "Revenue Cycle Management in Healthcare: Steps, KPIs, Software and AI",
     metaTitle: "Revenue Cycle Management in Healthcare: Steps & KPIs",
-    description:
-      "Revenue cycle management in healthcare explained: the RCM steps, KPI formulas, RCM software, where AI helps, and how India's TPA and UAE e-claims compare.",
-    excerpt:
-      "What revenue cycle management in healthcare covers, step by step, with KPI formulas, the software that runs it, where automation and AI really help, and the India and UAE equivalents.",
+    description: "Revenue cycle management in healthcare explained: the RCM steps, KPI formulas, RCM software, where AI helps, and how India's TPA and UAE e-claims compare.",
+    excerpt: "What revenue cycle management in healthcare covers, step by step, with KPI formulas, the software that runs it, where automation and AI really help, and the India and UAE equivalents.",
     category: "Healthcare IT",
-    tags: ["RCM", "Medical Billing", "Claims", "KPIs"],
-    keywords: [
-      "revenue cycle management in healthcare",
-      "revenue cycle management healthcare",
-      "rcm process steps",
-      "revenue cycle management software",
-      "ai in revenue cycle management",
-      "rcm in medical billing",
-      "revenue cycle management meaning",
-      "difference between medical billing and rcm",
-    ],
+    tags: ["RCM","Medical Billing","Claims","KPIs"],
+    keywords: ["revenue cycle management in healthcare","revenue cycle management healthcare","rcm process steps","revenue cycle management software","ai in revenue cycle management","rcm in medical billing","revenue cycle management meaning","difference between medical billing and rcm"],
     date: "2026-11-12",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1600&q=80",
@@ -1248,57 +1034,24 @@ Revenue cycle management in healthcare is the full path from appointment to coll
 
 The details differ between US claims, Indian TPAs and UAE e-claims, but the principle is the same everywhere: clean data at the start produces cash at the end.`,
     faq: [
-      {
-        q: "What is revenue cycle management in healthcare?",
-        a: "Revenue cycle management is the end-to-end process that turns patient care into collected payment, covering scheduling, eligibility checks, authorisation, documentation, coding, claims, payment posting, denial management and patient billing.",
-      },
-      {
-        q: "What are the steps of the revenue cycle?",
-        a: "The main steps are pre-registration, eligibility verification, prior authorisation, registration, clinical documentation, charge capture, coding, claim scrubbing and submission, adjudication, payment posting, denial management, patient billing and reporting.",
-      },
-      {
-        q: "What is the difference between medical billing and RCM?",
-        a: "Medical billing covers preparing, submitting and following up on claims. RCM covers the whole cycle, including front-end steps like eligibility and authorisation, the documentation that supports charges, and the analysis of where revenue is lost.",
-      },
-      {
-        q: "How is AI used in revenue cycle management?",
-        a: "AI is used to suggest or automate coding, predict likely denials before submission, assemble prior authorisation documents, draft appeal letters and support documentation. These uses need human review and audit, and work best once the underlying process and data are clean.",
-      },
-      {
-        q: "What is RCM software?",
-        a: "RCM software is the set of tools that run the revenue cycle: practice management or hospital billing systems, clearinghouses, eligibility and authorisation tools, coding aids, denial analytics and patient payment tools. Many EHRs and hospital systems include parts of it.",
-      },
-      {
-        q: "What are the most important RCM KPIs?",
-        a: "Common KPIs are days in accounts receivable, clean claim rate, denial rate, net collection rate, the share of A/R over 90 days, cost to collect and first-pass resolution rate. Track them by payer and department to find root causes.",
-      },
+      { q: "What is revenue cycle management in healthcare?", a: "Revenue cycle management is the end-to-end process that turns patient care into collected payment, covering scheduling, eligibility checks, authorisation, documentation, coding, claims, payment posting, denial management and patient billing." },
+      { q: "What are the steps of the revenue cycle?", a: "The main steps are pre-registration, eligibility verification, prior authorisation, registration, clinical documentation, charge capture, coding, claim scrubbing and submission, adjudication, payment posting, denial management, patient billing and reporting." },
+      { q: "What is the difference between medical billing and RCM?", a: "Medical billing covers preparing, submitting and following up on claims. RCM covers the whole cycle, including front-end steps like eligibility and authorisation, the documentation that supports charges, and the analysis of where revenue is lost." },
+      { q: "How is AI used in revenue cycle management?", a: "AI is used to suggest or automate coding, predict likely denials before submission, assemble prior authorisation documents, draft appeal letters and support documentation. These uses need human review and audit, and work best once the underlying process and data are clean." },
+      { q: "What is RCM software?", a: "RCM software is the set of tools that run the revenue cycle: practice management or hospital billing systems, clearinghouses, eligibility and authorisation tools, coding aids, denial analytics and patient payment tools. Many EHRs and hospital systems include parts of it." },
+      { q: "What are the most important RCM KPIs?", a: "Common KPIs are days in accounts receivable, clean claim rate, denial rate, net collection rate, the share of A/R over 90 days, cost to collect and first-pass resolution rate. Track them by payer and department to find root causes." },
     ],
-    cta: {
-      title: "Losing revenue between discharge and the final bill?",
-      text: "We build hospital systems where charges are captured at source and every billing hand-off has a named owner.",
-      href: "/healthcare/hospital-management-system",
-    },
+    cta: {"title":"Losing revenue between discharge and the final bill?","text":"We build hospital systems where charges are captured at source and every billing hand-off has a named owner.","href":"/healthcare/hospital-management-system"},
   },
   {
     slug: "healthcare-interoperability-standards",
     title: "Healthcare Interoperability Standards: HL7, FHIR, DICOM and SNOMED CT",
     metaTitle: "Healthcare Interoperability Standards Explained",
-    description:
-      "Healthcare interoperability explained: the four levels, key standards (HL7 v2, FHIR, CDA, DICOM, SNOMED CT, LOINC, ICD, IHE) and exchange networks by region.",
-    excerpt:
-      "A clear map of healthcare interoperability: what the four levels mean, which standard does which job, how terminologies fit in, and the national exchange frameworks in the US, UK, UAE and India.",
+    description: "Healthcare interoperability explained: the four levels, key standards (HL7 v2, FHIR, CDA, DICOM, SNOMED CT, LOINC, ICD, IHE) and exchange networks by region.",
+    excerpt: "A clear map of healthcare interoperability: what the four levels mean, which standard does which job, how terminologies fit in, and the national exchange frameworks in the US, UK, UAE and India.",
     category: "Healthcare IT",
-    tags: ["Interoperability", "HL7", "FHIR", "SNOMED CT"],
-    keywords: [
-      "healthcare interoperability",
-      "healthcare interoperability standards",
-      "interoperability in healthcare meaning",
-      "hl7 vs fhir vs dicom",
-      "snomed loinc icd",
-      "health information exchange",
-      "levels of interoperability in healthcare",
-      "what is interoperability in healthcare",
-    ],
+    tags: ["Interoperability","HL7","FHIR","SNOMED CT"],
+    keywords: ["healthcare interoperability","healthcare interoperability standards","interoperability in healthcare meaning","hl7 vs fhir vs dicom","snomed loinc icd","health information exchange","levels of interoperability in healthcare","what is interoperability in healthcare"],
     date: "2026-11-12",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1600&q=80",
@@ -1435,57 +1188,24 @@ Healthcare interoperability is a stack, not a product. HL7 v2 still moves most d
 
 Get identity, codes and governance right, and the message formats are the easy part. For connecting a specific product to a specific EHR, read our [EHR integration guide](/blogs/ehr-integration-guide).`,
     faq: [
-      {
-        q: "What is interoperability in healthcare?",
-        a: "Interoperability in healthcare is the ability of different systems, devices and organisations to exchange health data and use it correctly without manual re-entry or reinterpretation. It depends on shared connections, formats, codes and governance.",
-      },
-      {
-        q: "What are the four levels of interoperability in healthcare?",
-        a: "HIMSS describes foundational (data can be sent), structural (data has a common format), semantic (data uses shared codes so meaning is preserved) and organisational (governance, consent, policy and trust are in place) interoperability.",
-      },
-      {
-        q: "What is the difference between HL7 and FHIR?",
-        a: "HL7 v2 is an older event-based messaging standard used heavily inside hospitals. FHIR, also from HL7, is a newer standard built on web APIs and resources, used for apps, national exchanges and patient access. Most organisations use both.",
-      },
-      {
-        q: "What are SNOMED CT, LOINC and ICD used for?",
-        a: "SNOMED CT codes clinical meaning such as findings and procedures, LOINC codes lab tests and observations, and ICD codes diagnoses for statistics and billing. Using them consistently is what makes exchanged data understandable.",
-      },
-      {
-        q: "Is DICOM part of HL7?",
-        a: "No. DICOM is a separate standard for medical images and imaging communication, maintained by its own standards committee. Systems often use DICOM for images and HL7 or FHIR for orders and reports.",
-      },
-      {
-        q: "What is a health information exchange?",
-        a: "A health information exchange is a network or service that lets organisations share patient records under common rules. Examples include TEFCA networks in the US, NABIDH and Malaffi in the UAE, and the ABDM health information exchange in India.",
-      },
+      { q: "What is interoperability in healthcare?", a: "Interoperability in healthcare is the ability of different systems, devices and organisations to exchange health data and use it correctly without manual re-entry or reinterpretation. It depends on shared connections, formats, codes and governance." },
+      { q: "What are the four levels of interoperability in healthcare?", a: "HIMSS describes foundational (data can be sent), structural (data has a common format), semantic (data uses shared codes so meaning is preserved) and organisational (governance, consent, policy and trust are in place) interoperability." },
+      { q: "What is the difference between HL7 and FHIR?", a: "HL7 v2 is an older event-based messaging standard used heavily inside hospitals. FHIR, also from HL7, is a newer standard built on web APIs and resources, used for apps, national exchanges and patient access. Most organisations use both." },
+      { q: "What are SNOMED CT, LOINC and ICD used for?", a: "SNOMED CT codes clinical meaning such as findings and procedures, LOINC codes lab tests and observations, and ICD codes diagnoses for statistics and billing. Using them consistently is what makes exchanged data understandable." },
+      { q: "Is DICOM part of HL7?", a: "No. DICOM is a separate standard for medical images and imaging communication, maintained by its own standards committee. Systems often use DICOM for images and HL7 or FHIR for orders and reports." },
+      { q: "What is a health information exchange?", a: "A health information exchange is a network or service that lets organisations share patient records under common rules. Examples include TEFCA networks in the US, NABIDH and Malaffi in the UAE, and the ABDM health information exchange in India." },
     ],
-    cta: {
-      title: "Stop retyping data between systems",
-      text: "We connect labs, imaging, insurers and exchanges using HL7, FHIR and simpler interfaces, with logs and alerts on every flow.",
-      href: "/healthcare/healthcare-integration",
-    },
+    cta: {"title":"Stop retyping data between systems","text":"We connect labs, imaging, insurers and exchanges using HL7, FHIR and simpler interfaces, with logs and alerts on every flow.","href":"/healthcare/healthcare-integration"},
   },
   {
     slug: "ehr-integration-guide",
     title: "EHR Integration Guide: Connecting Apps to Epic, Oracle Health and athena",
     metaTitle: "EHR Integration Guide: Epic, Oracle Health, athena",
-    description:
-      "EHR integration guide: Epic, Oracle Health and athenahealth developer programmes, SMART on FHIR, HL7 v2 and integration engines, steps, timelines and pitfalls.",
-    excerpt:
-      "A practical guide to EHR integration: the integration patterns, how Epic, Oracle Health and athenahealth developer access works, integration engine choices, steps, timelines and common pitfalls.",
+    description: "EHR integration guide: Epic, Oracle Health and athenahealth developer programmes, SMART on FHIR, HL7 v2 and integration engines, steps, timelines and pitfalls.",
+    excerpt: "A practical guide to EHR integration: the integration patterns, how Epic, Oracle Health and athenahealth developer access works, integration engine choices, steps, timelines and common pitfalls.",
     category: "Healthcare IT",
-    tags: ["EHR Integration", "Epic", "SMART on FHIR", "HL7"],
-    keywords: [
-      "ehr integration",
-      "ehr integration services",
-      "ehr integration api",
-      "epic integration",
-      "epic fhir api",
-      "integrate app with epic",
-      "cerner oracle health integration",
-      "athenahealth api integration",
-    ],
+    tags: ["EHR Integration","Epic","SMART on FHIR","HL7"],
+    keywords: ["ehr integration","ehr integration services","ehr integration api","epic integration","epic fhir api","integrate app with epic","cerner oracle health integration","athenahealth api integration"],
     date: "2026-11-12",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=1600&q=80",
@@ -1625,229 +1345,135 @@ EHR integration in 2026 means FHIR and SMART on FHIR for apps, HL7 v2 for hospit
 
 Define your data contract, choose the right pattern, start customer conversations early and monitor everything. For the US policy context, including TEFCA and CMS API rules, see our post on [US interoperability in 2026](/blogs/tefca-smart-on-fhir-cms-interoperability-rules).`,
     faq: [
-      {
-        q: "What is EHR integration?",
-        a: "EHR integration connects an application, device or system to an electronic health record so data such as demographics, appointments, notes, orders, results and medications moves automatically, using APIs like FHIR or messaging standards like HL7 v2.",
-      },
-      {
-        q: "How do I integrate my app with Epic?",
-        a: "Register on Epic's developer site (open.epic), build and test against the FHIR sandbox using SMART on FHIR, consider Vendor Services for extra support, complete the hospital's security review, and have each Epic customer approve and enable your app in their environment.",
-      },
-      {
-        q: "Is the Epic FHIR API free?",
-        a: "Access through open.epic, including documentation, the sandbox and standard APIs, has no membership fee. Epic's optional Vendor Services programme is listed at $1,900 a year. Hospitals may have their own costs for enabling and supporting integrations.",
-      },
-      {
-        q: "What is SMART on FHIR?",
-        a: "SMART on FHIR is a standard for launching apps from an EHR or standalone and giving them authorised access to FHIR data, using OAuth 2.0 and OpenID Connect. It lets one app work across different EHRs that support the standard.",
-      },
-      {
-        q: "How long does EHR integration take?",
-        a: "A read-only SMART on FHIR app can work in a sandbox in 4 to 8 weeks, but the first production customer typically takes 3 to 6 months because of approvals and security reviews. Read and write integrations take longer.",
-      },
-      {
-        q: "Do I need an integration engine?",
-        a: "If you connect more than a couple of systems or handle HL7 v2 feeds, yes. An integration engine provides routing, transformation, logging, retries and alerts. Options include Rhapsody, InterSystems products, licensed Mirth Connect, its open forks and cloud FHIR services.",
-      },
+      { q: "What is EHR integration?", a: "EHR integration connects an application, device or system to an electronic health record so data such as demographics, appointments, notes, orders, results and medications moves automatically, using APIs like FHIR or messaging standards like HL7 v2." },
+      { q: "How do I integrate my app with Epic?", a: "Register on Epic's developer site (open.epic), build and test against the FHIR sandbox using SMART on FHIR, consider Vendor Services for extra support, complete the hospital's security review, and have each Epic customer approve and enable your app in their environment." },
+      { q: "Is the Epic FHIR API free?", a: "Access through open.epic, including documentation, the sandbox and standard APIs, has no membership fee. Epic's optional Vendor Services programme is listed at $1,900 a year. Hospitals may have their own costs for enabling and supporting integrations." },
+      { q: "What is SMART on FHIR?", a: "SMART on FHIR is a standard for launching apps from an EHR or standalone and giving them authorised access to FHIR data, using OAuth 2.0 and OpenID Connect. It lets one app work across different EHRs that support the standard." },
+      { q: "How long does EHR integration take?", a: "A read-only SMART on FHIR app can work in a sandbox in 4 to 8 weeks, but the first production customer typically takes 3 to 6 months because of approvals and security reviews. Read and write integrations take longer." },
+      { q: "Do I need an integration engine?", a: "If you connect more than a couple of systems or handle HL7 v2 feeds, yes. An integration engine provides routing, transformation, logging, retries and alerts. Options include Rhapsody, InterSystems products, licensed Mirth Connect, its open forks and cloud FHIR services." },
     ],
-    cta: {
-      title: "Connecting your product to an EHR?",
-      text: "We define the data contract, build the FHIR or HL7 interfaces and monitor every connection so failures never go unnoticed.",
-      href: "/healthcare/healthcare-integration",
-    },
+    cta: {"title":"Connecting your product to an EHR?","text":"We define the data contract, build the FHIR or HL7 interfaces and monitor every connection so failures never go unnoticed.","href":"/healthcare/healthcare-integration"},
   },
   {
     slug: "emr-software-uae",
-    title: "EMR Software in UAE: NABIDH, Malaffi and Riayati Ready Clinics",
-    metaTitle: "EMR Software in UAE: NABIDH, Malaffi, Riayati Guide",
-    description:
-      "EMR software in UAE explained: DHA, DoH and MOHAP licensing, NABIDH, Malaffi and Riayati connection, data residency, Arabic support, clinic vs hospital needs.",
-    excerpt:
-      "What EMR software in the UAE must do in 2026: which health exchange your licence ties you to, data residency rules, ADHICS in Abu Dhabi, Arabic and Emirates ID support, and how clinic needs differ from hospitals.",
+    title: "EMR Software in UAE: Clinic Buyer's Guide With AED Prices",
+    metaTitle: "EMR Software UAE: Clinic Guide, AED Prices, Checklist",
+    description: "Choosing EMR software for a UAE clinic: what DHA, DOH and MOHAP expect, dated AED prices per doctor from public vendor pages, and a 12-question demo checklist.",
+    excerpt: "A buyer's guide for outpatient clinics in the UAE: what a regulated clinic needs from an EMR, how to verify NABIDH-ready claims, dated AED prices per doctor and a demo checklist.",
     category: "Clinic Software",
-    tags: ["UAE", "EMR", "NABIDH", "Malaffi"],
-    keywords: [
-      "emr software in uae",
-      "best emr software in dubai",
-      "emr system uae",
-      "emr software abu dhabi",
-      "ehr uae",
-      "clinic management software dubai",
-      "nabidh integration",
-      "malaffi integration",
-    ],
+    tags: ["UAE","EMR","NABIDH","Malaffi","Clinics"],
+    keywords: ["emr software uae","emr software dubai","best emr software uae","emr software in uae price","emr system uae clinic","emr software abu dhabi","nabidh integration emr","malaffi integration emr","clinic management software dubai"],
     date: "2026-11-12",
+    updated: "2026-12-01",
     author: "healthcare",
     image: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=1600&q=80",
     imageAlt: "Modern hospital building exterior, representing licensed healthcare facilities choosing EMR software in the UAE",
-    content: `EMR software in the UAE has to do more than chart visits. It must connect to the health information exchange that matches your licence (**NABIDH** for Dubai Health Authority facilities, **Malaffi** for Department of Health Abu Dhabi facilities, **Riayati** for facilities under the federal Ministry of Health and Prevention), keep health data inside the UAE, support ICD-10-CM and CPT coding for e-claims, and work in English and Arabic.
+    content: `A clinic in the UAE should choose an EMR on three tests: it connects to the health information exchange for your licensing authority (NABIDH in Dubai, Malaffi in Abu Dhabi, Riayati in the Northern Emirates), it keeps data in the UAE, and its total price is clear. Public prices on vendors' own pages run from AED 99 to AED 300 per practitioner or user per month, but minimum seats, activation fees and contract terms change the real cost.
 
-For clinics, that usually means choosing a cloud EMR that already has a certified exchange connection and local support. For hospitals and groups, it means an EMR inside a wider hospital system, with integration to labs, imaging, pharmacy and insurers. This guide explains the rules, the features to insist on, and how to choose. For the hospital-wide picture, see our guide to [hospital management systems in the UAE](/blogs/hospital-management-system-in-uae).
+This guide covers outpatient clinics only. If you run inpatient beds, see our guide to [hospital management software in the UAE](/blogs/hospital-management-system-in-uae), which holds the hospital price bands.
 
-## Which regulator, which exchange
+## What a regulated UAE clinic needs from its EMR
 
-Your licensing authority decides which exchange your EMR must connect to.
+DHA's Guideline for Electronic Medical Record Transition (HISHD/GD-03, effective 25 September 2024) is written for Dubai facilities replacing an EMR, but it is DHA's own list of what a compliant EMR must do, and a new clinic can use it as a selection test.
 
-| Licensing authority | Where | Health information exchange | What connection means |
-|---|---|---|---|
-| Dubai Health Authority (DHA) | Dubai | NABIDH | DHA has made integration compulsory for licensed facilities; a NABIDH-ready EMR is expected at licensing |
-| Department of Health (DoH) | Abu Dhabi emirate | Malaffi | Every DoH-licensed facility must connect; licence renewal depends on it, with narrow exemptions |
-| Ministry of Health and Prevention (MOHAP) | Northern emirates | Riayati | National platform linking public and private facilities; Emirates Health Services facilities connect through it |
-
-The three exchanges have been linked to each other, so a patient's record can be viewed across emirates with consent. That makes coded, complete data in your EMR more valuable, and gaps more visible.
-
-**NABIDH (Dubai).** DHA launched NABIDH in 2020. By 2025, WAM reported that the platform held [over 10 million medical records across 1,888 healthcare facilities](https://www.wam.ae/en/article/15o5yil-nabidh-platform-holds-over-million-medical-records). DHA publishes NABIDH policies covering data quality, authentication and authorisation, which your EMR vendor should be able to show it meets.
-
-**Malaffi (Abu Dhabi).** Malaffi connection is mandatory for DoH-licensed facilities; as law firm Al Tamimi summarises, [facilities that have not completed connection cannot renew their licence](https://www.tamimi.com/news/malaffi-emr-integration-required-for-all-abu-dhabi-healthcare-facilities), with exemptions only for categories such as military and police facilities. DoH also issues circulars on additional data, such as referrals, that must be sent to Malaffi.
-
-**Riayati (federal).** Riayati is MOHAP's national unified medical record, covering thousands of public and private facilities, mostly in the northern emirates.
-
-> **Key takeaway:** In the UAE, "EMR" in licensing language really means an exchange-connected record. Ask any vendor for proof of a live connection to your emirate's exchange, not a roadmap date.
-
-## Data residency and security rules
-
-Two layers of rules apply.
-
-- **Federal health ICT law.** Federal Law No. 2 of 2019 on the use of ICT in health fields restricts storing, processing or transferring health data outside the UAE. A 2021 ministerial resolution added limited exceptions, which Baker McKenzie lists in its note on [permitted transfers of health data](https://insightplus.bakermckenzie.com/bm/data-technology/united-arab-emirates-health-data-law-permitted-transfers-of-health-data). In practice, plan for EMR hosting in a UAE cloud region or data centre.
-- **Emirate security standards.** In Abu Dhabi, the DoH's ADHICS standard applies to any entity that handles health information, including technology providers, and DoH [launched it with a compliance deadline](https://www.doh.gov.ae/en/news/department-of-health-launches-abu-dhabi-healthcare-information-and-cyber-security) for all facilities. Dubai has its own DHA policies on health data and NABIDH participation.
-
-For a deeper look at hosting choices, see our post on [health data residency in India and the UAE](/blogs/health-data-residency-india-uae-cloud).
-
-## Features UAE EMR software must have
-
-| Feature | Why it matters in the UAE |
-|---|---|
-| Exchange connection (NABIDH, Malaffi or Riayati) | Licensing requirement and continuity of care |
-| UAE hosting | Federal health data law |
-| ICD-10-CM and CPT coding | Required for insurance e-claims |
-| E-claims integration | DHA eClaimLink in Dubai and DoH Shafafiya in Abu Dhabi, plus insurer and TPA portals |
-| Emirates ID capture | Fast, accurate registration and patient matching |
-| Arabic and English | Bilingual patient documents, prescriptions and portal; right-to-left layouts |
-| E-prescriptions | Integration with the emirate's e-prescribing rules and pharmacies |
-| Role-based access and audit logs | ADHICS and DHA policy expectations; insurer audits |
-| Consent handling | Patients can opt out of exchange sharing; the EMR must respect it |
-| Patient engagement | Appointment reminders and results on WhatsApp, SMS or app |
-
-Coding quality deserves attention. UAE insurers reject claims with missing or mismatched diagnosis and procedure codes, and the exchanges receive the same coded data. An EMR that pushes doctors to free text creates both claim denials and poor exchange records.
-
-## Arabic support: what to check
-
-"Arabic support" ranges from a translated menu to a fully bilingual system. Ask to see:
-
-- Patient names stored and printed in both Arabic and English
-- Bilingual prescriptions, sick leave certificates, reports and invoices
-- Right-to-left layouts that do not break tables or forms
-- Arabic patient portal and messages
-- Search that handles Arabic name variations
-
-> **Tip:** Print a prescription, an invoice and a sick leave certificate in Arabic during the demo. Formatting problems show up immediately on paper.
-
-## Clinics vs hospitals: different EMR needs
-
-| Need | Single clinic or small group | Hospital or multi-site group |
+| Requirement | What the DHA guideline says | Status |
 |---|---|---|
-| Deployment | Cloud EMR, vendor-hosted in the UAE | Cloud or private hosting in the UAE, with integration layer |
-| Exchange connection | Vendor's certified connection | Full integration including ADT, results, documents, referrals |
-| Scope | Scheduling, notes, prescriptions, billing, e-claims | EMR plus OPD, IPD, nursing, pharmacy, lab, radiology, OT, billing |
-| Integrations | Lab partner, payment, messaging | Lab analysers, PACS, pharmacy, ERP, multiple insurers |
-| Specialty needs | Dental, dermatology, physiotherapy templates | Many specialties, order sets, inpatient documentation |
-| IT team | Usually none; vendor support matters | Internal IT; needs APIs and admin control |
+| UAE data storage | Vendor stores health information in the UAE under Federal Law No. 2 of 2019, with no cloud provider outside the UAE and DESC-approved or certified cloud | Must |
+| Local representative | Vendor has a locally registered UAE representative who guarantees installation and support | Must |
+| Data-sharing agreement | Facility signs a confidentiality and data-sharing agreement with the vendor | Must |
+| Security assessment | Facility assesses vendor security practices and certifications before migration | Shall |
+| Access and audit | Authentication and authorisation (MFA recommended), audit trail, and a view-only audit position | At minimum |
+| Patient identity | Advanced search, merge and de-merge of medical record numbers | At minimum |
+| Records | Digital archiving for DHA's retention period, and a clinical summary from first visit to latest | At minimum |
+| NABIDH connection | Single sign-on and the capability to integrate with NABIDH | Should |
+| Code sets | Contract makes the vendor responsible for CPT, ICD, SNOMED CT and NABIDH data-standard updates | Recommended |
+| Consent and emergency access | E-consent module, and location-based break-the-glass access | Recommended |
 
-Clinics should favour vendors with live exchange connections, local support and simple pricing. Hospitals should look at how the EMR fits the whole patient journey, from front desk to discharge and follow-up, and how it connects to departmental systems. Specialty clinics such as dental practices have their own needs; our [dental clinic software guide](/blogs/dental-clinic-management-software) covers charting and treatment plans.
+The guideline's source is the [DHA EMR transition guideline](https://www.dha.gov.ae/uploads/072024/EMR%20Transition%20Guidline2024727664.pdf). It also says small facilities should finish a replacement within three months.
 
-## How to choose EMR software in the UAE
+In Abu Dhabi, DOH publishes a [minimum data set](https://www.doh.gov.ae/en/resources/HIE) for Malaffi covering demographics, allergies, problems and lab results, and [ADHICS](https://www.doh.gov.ae/en/news/department-of-health-launches-abu-dhabi-healthcare-information-and-cyber-security) has been mandatory for licensing since 2019. Clinics in the Northern Emirates connect through MOHAP's Riayati, which MOHAP, DOH and DHA agreed in 2023 to [link with Malaffi and NABIDH](https://www.doh.gov.ae/en/news/uae-health-authorities-announce-successful-integration-between-riayati-malaffi-and-nabidh). MOHAP's Riayati page also describes an e-Claims Post Office for insurance claims.
 
-Use this checklist when shortlisting:
+## How to verify a "NABIDH-ready" claim
 
-1. **Licence fit.** Live, certified connection to the exchange for your authority (DHA, DoH or MOHAP).
-2. **Hosting.** UAE data centre or cloud region, in writing.
-3. **Security.** ADHICS alignment for Abu Dhabi; audit logs, MFA and role-based access everywhere.
-4. **Claims.** Built-in e-claims with coding checks, and a record of claim rejection rates from current customers.
-5. **Language.** Real bilingual documents, not just a translated interface.
-6. **Workflows.** Templates for your specialties; fast prescribing and ordering.
-7. **Integration.** APIs or HL7/FHIR interfaces for labs, imaging, pharmacy and messaging.
-8. **Support.** Local or time-zone-aligned support, with named contacts and response times.
-9. **Data exit.** Full export of your records if you change systems.
-10. **References.** Clinics or hospitals of your size, in your emirate.
+Many Dubai EMR homepages say "NABIDH connected", so the badge proves little. One vendor comparison states that DHA publishes no list of connected vendors, which we could not confirm, so ask for evidence tied to your own facility.
 
-> **Watch out:** Ask what happens when the exchange connection fails. A good EMR queues messages, alerts someone and resends; a poor one drops data silently until an audit finds the gap.
+1. **Ask for the artefacts the vendor describes.** One vendor's own page lists a DHA agreement, production IDs from NABIDH, HL7 messages built and tested in staging, and listing on the NABIDH website. Ask to see each for a clinic like yours.
+2. **Ask for the rejection log.** A live connection produces rejected messages. Ask who watches them and how fast they are fixed.
+3. **Ask about leaving.** DHA expects at least one month's notice to the NABIDH team before changing EMR and notice when the old system closes, so your contract must cover cut-over support.
 
-## Implementation plan for a UAE clinic
+For the onboarding steps and what DHA does and does not publish, read [NABIDH integration for Dubai clinics](/blogs/nabidh-integration-dubai-clinic-software) and [is there a DHA-approved EMR list?](/blogs/dha-approved-emr-nabidh-ready). Claims are covered in [UAE claims software: eClaimLink, Shafafiya and the ADOC switch](/blogs/uae-health-claims-eclaimlink-shafafiya-adoc).
 
-A typical clinic EMR rollout, from signed contract to stable use, follows these steps:
+> **Key takeaway:** In the UAE a "NABIDH-ready" badge is a sales claim. Ask for your own clinic's production confirmation and the vendor's rejection log.
 
-1. **Confirm licensing requirements.** Check the latest DHA, DoH or MOHAP circulars that apply to your facility type, including exchange onboarding steps.
-2. **Set up hosting and accounts.** UAE hosting confirmed, user accounts by role, MFA switched on for all staff.
-3. **Configure master data.** Doctors and their licence numbers, services, price lists, insurer contracts, specialty templates and Arabic document formats.
-4. **Connect the exchange.** Complete onboarding and testing with NABIDH, Malaffi or Riayati, and confirm messages are being accepted.
-5. **Connect e-claims and partners.** eClaimLink or Shafafiya, lab partners, payment and messaging.
-6. **Migrate data.** Patient demographics, allergies, problem lists and recent visits from the old system or paper, with checks for duplicates.
-7. **Train by role.** Front desk, nurses, doctors and billing staff each learn the steps they own.
-8. **Go live with support on site or on call.** Watch claim rejections and exchange errors daily for the first month.
+## AED per-doctor prices from public vendor pages
 
-Most single clinics can complete this in four to ten weeks; multi-branch groups take longer because of master data and staff training across sites.
+We read these pages on 1 December 2026. Prices exclude VAT unless stated, and every figure is vendor-published.
 
-## Common mistakes UAE clinics make
+| Vendor | Published price | Minimums and term | What the page says it includes |
+|---|---|---|---|
+| [Clinicea](https://clinicea.com/emr-management-software-dubai) | AED 99 per practitioner per month, a sign-up offer with no end date shown | None stated | NABIDH onboarding, no setup charge, Arabic-English prescriptions. E-claims and hosting location not stated |
+| [ClinicGateway](https://clinicgateway.ae/pricing) | Starter AED 250, Pro AED 299 per practitioner per month | Starter needs at least 10 practitioners | NABIDH and e-claims on every plan, no setup fee. VAT and billing terms not stated |
+| [e& Lite EMR](https://www.eand.ae/en/smb/marketplace/customer-management/emr.html) | AED 300 per user per month, excluding 5% VAT | Up to 5 licences, AED 100 activation per user, 36-month contract, early exit costs 3 months per licence | Variants for Abu Dhabi, Dubai and Northern Emirates. Exchange, e-claims and Arabic not named |
+| [Pabau](https://pabau.com/pricing/) | No UAE price shown | Plans by user count, monthly or annual billing | Pricing page lists UK, US, Canada, Australia and EU regions only |
 
-- **Choosing on price alone,** then paying extra for exchange connection, e-claims and Arabic templates.
-- **Free-text diagnoses** that cause claim rejections and poor exchange data.
-- **Shared logins** at reception, which break audit trails and ADHICS or DHA expectations.
-- **No one owning exchange errors,** so rejected messages pile up unnoticed until an inspection.
-- **Skipping data migration,** leaving doctors without allergy and medication history on day one.
+Pabau's comparison of 22 September 2026 says the AED 99 offer is reduced from AED 199, Clinicea's own NABIDH page shows AED 199 struck through, and ClinicGateway's guide of 15 November 2026 lists Clinicea at AED 199 to 349, so the offer may not last. Both comparers are vendors themselves.
 
-## Indicative costs
+A worked example for a 3-doctor clinic over 36 months, before VAT:
 
-Pricing varies widely and vendors rarely publish it. As a rough planning guide:
+- **Clinicea at the AED 99 offer:** 3 × 99 × 36 = AED 10,692.
+- **ClinicGateway Pro:** 3 × 299 × 36 = AED 32,292. On Starter, the 10-practitioner minimum makes it 10 × 250 × 36 = AED 90,000.
+- **e& Lite:** 3 × 300 × 36 = AED 32,400, plus AED 100 activation for 3 users = AED 32,700. With 5% VAT: AED 34,335.
 
-| Option | Indicative cost |
-|---|---|
-| Cloud clinic EMR subscription | Typically priced per provider per month, plus setup and exchange connection fees |
-| Clinic EMR implementation and data migration | AED 10,000 - 60,000 one-time, depending on data and integrations |
-| Custom EMR layer or clinic system build | AED 150,000 - 600,000 (about $40,000 - $165,000) |
-| Hospital system with EMR and integrations | AED 600,000+ depending on scope, departments and integrations |
+> **Watch out:** Compare the unit. Two vendors bill per practitioner and one per user, so ask whether reception and nursing seats cost extra, and whether messaging, WhatsApp or e-claims have separate charges.
 
-Exchange connection, e-claims integration and Arabic document templates are where hidden costs usually appear, so ask for them as separate line items.
+## Build or buy? A rule for a small UAE clinic
 
-## How Algon approaches UAE projects
+Buy a connected EMR unless one of four triggers applies: a specialty workflow no configuration can cover, several branches or emirates with different rules, a plan to resell the software, or a firm need to own the platform. DHA's guideline itself accepts that some EMRs do not cover every specialty, and says to scope a separate solution and integrate it.
 
-Algon is a Kochi-based team that builds clinic and hospital systems for clients in the UAE, India and the USA, with working-hour overlap with the Gulf. We build [clinic automation](/healthcare/clinic-automation) and [hospital management systems](/healthcare/hospital-management-system) around how each facility already runs, and connect them to exchanges, labs, insurers and messaging through our [healthcare integration](/healthcare/healthcare-integration) work, with UAE hosting and named owners for each step.
+Specialty clinics such as dental practices need charting and treatment-plan features that a general EMR may not cover, and our [dental clinic software guide](/blogs/dental-clinic-management-software) lists them.
 
-## Conclusion
+The numbers favour buying. SISGAIN's published growth-platform band for telemedicine, patient-portal, clinic-management and EHR-integration software is AED 250,000 to 750,000, with a focused MVP at AED 100,000 to 250,000, and Appinventiv's mid-complexity band is AED 367,000 to 735,000. Maintenance runs at 15 to 25% of build cost a year, according to SISGAIN. For the low end of the growth band over three years, the formula is build × (1 + 3 × 15%) to build × (1 + 3 × 25%), so 250,000 × 1.45 to 250,000 × 1.75, or AED 362,500 to AED 437,500, against AED 10,692 to AED 90,000 for the subscriptions above. Even a bare MVP at AED 100,000 and 15% maintenance comes to AED 145,000 over three years. A build must also carry exchange onboarding, code-set updates, a security assessment and DESC-approved hosting.
 
-The best EMR software in the UAE is the one that fits your licence, your specialty and your languages. Confirm a live connection to NABIDH, Malaffi or Riayati, UAE hosting, strong coding for e-claims, real Arabic support and local service before comparing features.
+Our guide to [custom software for a small clinic](/blogs/custom-clinic-software-development-cost) works through the decision in more depth, and our post on [health data residency in India and the UAE](/blogs/health-data-residency-india-uae-cloud) covers hosting.
 
-Clinics should keep it simple: a cloud EMR with a proven exchange connection. Hospitals and groups should treat the EMR as one part of a connected hospital system. If you are new to the terms, our explainer on [EHR vs EMR](/blogs/ehr-vs-emr-difference) and our overview of [healthcare interoperability standards](/blogs/healthcare-interoperability-standards) are good next reads.`,
+## Twelve questions for the demo
+
+1. Show a live NABIDH, Malaffi or Riayati connection for a clinic like mine, and its rejection log.
+2. Where is data hosted, with which cloud provider, and is it DESC-approved for Dubai?
+3. Who is your locally registered representative, and what are support hours in UAE time?
+4. Who updates CPT, ICD-10-CM and SNOMED CT, and is it written into the contract?
+5. Show medical record number search, merge and de-merge, and an audit view that cannot edit records.
+6. Submit, reconcile and resubmit a rejected claim on eClaimLink (Dubai) or Shafafiya (Abu Dhabi).
+7. Print a prescription, invoice and sick-leave certificate in Arabic and English.
+8. Show single sign-on to NABIDH and break-the-glass access.
+9. How do you record consent, including patients who opt out of sharing?
+10. State the price per practitioner or per user, minimum seats, activation fee, contract term, exit fee, VAT and message charges.
+11. Export all my records: in what format, how fast, and what happens to my exchange connection when I leave?
+12. Which security certifications do you hold, and when was your last penetration test?
+
+## How Algon works with UAE clinics
+
+We are not an EMR vendor, so our default advice for a single clinic is to subscribe to a connected EMR and let us automate the work around it. Through our [clinic automation](/healthcare/clinic-automation) work we handle reminders, follow-ups, report delivery and complaint tracking, so the front desk stops chasing, and we connect messaging and other systems through our [healthcare integration](/healthcare/healthcare-integration) work.
+
+Where a group needs a custom system, we build it around how the clinics already run, with integration and testing planned from the first sprint. We are a Kochi-based team with working-hour overlap with the Gulf, we name an owner for every step, and the code and accounts are in your name. For patient reminders and WhatsApp follow-up on top of any EMR, see our [patient engagement](/healthcare/patient-engagement) service.
+
+## What to do next
+
+1. Write down your licensing authority, number of doctors and non-doctor users, and specialties.
+2. Shortlist two vendors and ask each the twelve questions on a screen-share with your own data.
+3. Request a written price for your user count that includes VAT, activation, messaging and exit terms.
+4. Check hosting and the vendor's UAE representative against the DHA guideline.
+5. Compare three-year totals with the formula, not the first-month price.`,
     faq: [
-      {
-        q: "Is EMR mandatory in the UAE?",
-        a: "In practice, yes for licensed facilities. Abu Dhabi requires DoH-licensed facilities to connect to Malaffi for licence renewal, DHA has made NABIDH integration compulsory for its licensed facilities, and Riayati connects facilities under MOHAP. Each requires an EMR that can exchange data.",
-      },
-      {
-        q: "What is NABIDH?",
-        a: "NABIDH is the Dubai Health Authority's health information exchange, launched in 2020, which links patient records across DHA-licensed facilities. WAM reported in 2025 that it held over 10 million records across 1,888 facilities.",
-      },
-      {
-        q: "What is the difference between NABIDH, Malaffi and Riayati?",
-        a: "They are the UAE's three health information exchanges: NABIDH for Dubai (DHA), Malaffi for Abu Dhabi (DoH) and Riayati for the federal system run by MOHAP, mainly in the northern emirates. They have been linked so records can be viewed across emirates.",
-      },
-      {
-        q: "Can UAE patient data be stored on servers outside the UAE?",
-        a: "Generally no. Federal Law No. 2 of 2019 restricts storing, processing or transferring health data outside the UAE, with limited exceptions set by a 2021 ministerial resolution. Most EMR deployments use UAE data centres or cloud regions.",
-      },
-      {
-        q: "What is the best EMR software in Dubai?",
-        a: "There is no single best option. For Dubai, shortlist systems with a live NABIDH connection, UAE hosting, ICD-10-CM and CPT coding with eClaimLink support, real Arabic documents, specialty templates and local support, then check references from clinics of your size.",
-      },
-      {
-        q: "Does EMR software in the UAE need Arabic?",
-        a: "It is strongly recommended. Patients expect Arabic prescriptions, reports and invoices, and names often need to be stored in both Arabic and English. Check right-to-left layouts and printed documents during the demo.",
-      },
+      { q: "What is the best EMR software in Dubai?", a: "There is no single best option. Shortlist systems that show a live NABIDH connection for a clinic like yours, host data in the UAE with a DESC-approved cloud provider, have a locally registered representative, handle eClaimLink submission and print Arabic documents. Then compare three-year prices and call references in your emirate." },
+      { q: "How much does EMR software cost in the UAE?", a: "Public vendor pages show AED 99 to AED 300 per practitioner or user per month. For a 3-doctor clinic over 36 months that is AED 10,692 to AED 32,700 before VAT on per-practitioner pricing, but a 10-practitioner minimum can lift one plan to AED 90,000. Always ask about minimum seats, activation, contract term, exit fees and VAT." },
+      { q: "Is there a list of DHA-approved EMR systems?", a: "We did not find one on the DHA pages we read, and one vendor comparison states that DHA publishes no list of NABIDH-connected vendors. NABIDH connection is tied to your facility, so ask the vendor for your own clinic's production confirmation and its message rejection log." },
+      { q: "Can UAE patient data be stored outside the UAE?", a: "For Dubai facilities, DHA's EMR Transition Guideline says the vendor must store health information in the UAE under Federal Law No. 2 of 2019 and must not use a cloud provider outside the UAE, with DESC-approved or certified providers. Check your own regulator for other emirates." },
+      { q: "Does EMR software in the UAE need Arabic?", a: "We found no regulator page that requires an Arabic interface, but patients expect Arabic prescriptions, invoices and sick-leave certificates. Print each in Arabic and English at the demo and check the right-to-left layout." },
+      { q: "Can a small clinic build its own EMR in the UAE?", a: "It is possible but rarely sensible. SISGAIN's published growth-platform band for clinic software starts at AED 250,000 and its MVP band at AED 100,000, with maintenance of 15 to 25% a year, against AED 10,692 to 90,000 over three years for subscriptions. Build only for a specialty workflow, multi-emirate rules, resale or ownership needs." },
+      { q: "Which EMR suits a clinic in Abu Dhabi?", a: "One that shows a live Malaffi connection, meets ADHICS, and submits claims through Shafafiya. DOH publishes a Malaffi minimum data set for demographics, allergies, problems and lab results, so ask the vendor to show those fields leaving a test record." },
     ],
-    cta: {
-      title: "Running a clinic or hospital in the UAE?",
-      text: "We build clinic and hospital systems with exchange-ready records, UAE hosting and Arabic documents, around how your facility already works.",
-      href: "/healthcare/clinic-automation",
-    },
+    cta: {"title":"Running a clinic in the UAE?","text":"Tell us your emirate and number of doctors, and we will automate reminders, follow-ups and reports around the EMR you choose.","href":"/healthcare/clinic-automation"},
   },
 ]
 export default posts
