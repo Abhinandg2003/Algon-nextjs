@@ -84,18 +84,9 @@ ScrollTrigger.config({ ignoreMobileResize: true }) // add this line
 // videomob: the local files, used for the posters and as the fallback if the
 // stream fails.
 const SLIDES = [
+  
   {
     id: 0,
-    mux: "oPF9Ze4NUz8rdki401cm7lxuCm01HfO02nlw9tG1MiBlgs", // Mux: "medical"
-    muxmob: "Z9H02Sp013c3gOQ300VxEVhBmZwtJDQzMjUdVT515Kxsus", // Mux: "medical-mobile"
-    video: "/videos/algonhero-4.mp4",
-    videomob:"/videos/algon-hero-4mobile.mp4",
-    headline: "Run the hospital.\nNot the software.",
-    sub: "Digital. Physical. Boundless.",
-    accent: "rgba(80,120,255,0.9)",
-  },
-  {
-    id: 1,
     mux: "MVCHJ38Fyqj14Z5ef9vsWQ01mVFcoazN62o4LdhHD9c00", // Mux: "team"
     muxmob: "BuIFnBRJO8wleS01LB7FQm02x8Mf2xs02TW7gdv02CzArq8", // Mux: "team-mobile"
     video: "/videos/hero-2-comp-comp.mp4",
@@ -105,7 +96,7 @@ const SLIDES = [
     accent: "rgba(255,80,120,0.9)",
   },
   {
-    id: 2,
+    id: 1,
     mux: "UL00EGuEx9Ju9p2ov3Ks3cvPGH5elpPe00gV9PvF4evrU", // Mux: "graph"
     muxmob: "FOcj2X4UGnVnUYTTO02EgMDNI008mbscprnT7il4cJQX4", // Mux: "graph-mobile"
     video: "/videos/hero-4-comp-comp.mp4",
@@ -113,6 +104,16 @@ const SLIDES = [
     headline: "AI with a job.\nNot a demo.",
     sub: "We just build it first.",
     accent: "rgba(80,220,180,0.9)",
+  },
+  {
+    id: 2,
+    mux: "oPF9Ze4NUz8rdki401cm7lxuCm01HfO02nlw9tG1MiBlgs", // Mux: "medical"
+    muxmob: "Z9H02Sp013c3gOQ300VxEVhBmZwtJDQzMjUdVT515Kxsus", // Mux: "medical-mobile"
+    video: "/videos/algonhero-4.mp4",
+    videomob:"/videos/algon-hero-4mobile.mp4",
+    headline: "Run the hospital.\nNot the software.",
+    sub: "Digital. Physical. Boundless.",
+    accent: "rgba(80,120,255,0.9)",
   },
 ]
 
